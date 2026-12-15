@@ -1,0 +1,2340 @@
+{
+  "count": 165,
+  "generated_at": "2026-12-15T11:03:46.257227+00:00",
+  "jobs": [
+    {
+      "company": "openai",
+      "description": "About the Team OpenAI’s Enablement team works with customer-facing engineers and their managers across Europe, the Middle East and Africa (EMEA). We turn challenges from customer deployments into practical training, from onboarding to advanced engineering workshops. About the Role You’ll lead technical enablement for Applied AI Engineers across EMEA. Drawing on your own experience deploying AI systems with customers, you’ll teach engineers how to build, evaluate and operate applications using OpenAI models and APIs. In one lab, you might give engineers an application that works well in a demo but fails on a subset of customer requests. You’ll guide them through reproducing the failure in Pyt",
+      "id": "a80bbecfe58031c1",
+      "location": "Not specified",
+      "posted_at": "2026-12-15T10:06:33.555000+00:00",
+      "raw_source_id": "4dc968e0-933f-4081-a84f-c7597e92ad48",
+      "source": "Ashby",
+      "tags": [
+        "FullTime"
+      ],
+      "title": "Technical Enablement Lead, AI Deployment, EMEA",
+      "url": "https://jobs.ashbyhq.com/openai/4dc968e0-933f-4081-a84f-c7597e92ad48"
+    },
+    {
+      "company": "ParetoLabs",
+      "description": "<p>ParetoLabs sucht eine erfahrene Person als <strong>AI Engineer</strong>, die mit uns produktive KI-Anwendungen auf Basis von Large Language Models entwirft, baut und betreibt, von der Architektur über das Backend bis zum Betrieb in der Cloud.</p><p><strong>Anstellung:</strong> Vollzeit (100 %), Start nach Vereinbarung. Arbeitsort ist unser Büro in Zürich.</p><p>Du arbeitest in einem kleinen, erfahrenen Team, übernimmst echte Verantwortung und machst aus den neuesten Entwicklungen der KI zuverlässige Anwendungen, die führende Schweizer Unternehmen täglich nutzen.</p><p><strong>Über ParetoLabs</strong></p><p>ParetoLabs ist ein Zürcher KI-Softwareunternehmen und entwickelt massgeschneiderte ",
+      "id": "6f6b0e51b3aec2e4",
+      "location": "Zürich",
+      "posted_at": "2026-12-15T10:01:04+00:00",
+      "raw_source_id": "",
+      "source": "Arbeitnow",
+      "tags": [
+        "Data Scientist"
+      ],
+      "title": "AI Engineer",
+      "url": "https://www.arbeitnow.ch/jobs/companies/paretolabs/ai-engineer-zurich-243399"
+    },
+    {
+      "company": "Auterion",
+      "description": "<p>As a Forward Deployed Engineer at Auterion, you will build software that runs on real drones. You will take Auterion’s platform into a specific customer program and make it work on their hardware, for their mission, in the field.</p> <p>This is a software engineering role. You will design, write, integrate and debug C++ and Python code on a Linux-based autonomy stack, working with AuterionOS, our operating system for autonomous vehicles, and Skynode, our flight and mission computer running PX4 and AuterionOS. Your work will span autonomy, computer vision, video streaming and long-range radio links, on partner platforms across aerial, maritime and ground vehicles. What sets this role apart",
+      "id": "1b030e0a1e500aae",
+      "location": "Munich",
+      "posted_at": "2026-12-15T09:55:16+00:00",
+      "raw_source_id": "",
+      "source": "Arbeitnow",
+      "tags": [
+        "Engineering"
+      ],
+      "title": "Forward Deployed Engineer",
+      "url": "https://www.arbeitnow.com/jobs/companies/auterion/forward-deployed-engineer-munich-3504"
+    },
+    {
+      "company": "Lilt Corporate",
+      "description": "<h1><strong>About LILT</strong></h1><p style=\"min-height:1.5em\"><strong>AI is changing how the world communicates — and LILT is leading that transformation.</strong></p><p style=\"min-height:1.5em\">We're on a mission to <strong>make the world's information accessible to everyone</strong>, regardless of the language they speak. We use cutting-edge <strong>AI, machine translation, and human-in-the-loop</strong> expertise to translate content faster, more accurately, and more cost-effectively without compromising on brand, voice, or quality.</p><p style=\"min-height:1.5em\"> At LILT, we empower our teammates with leading tools, global collaboration, and growth opportunities to do their best work. ",
+      "id": "77ddc93a65e9a59f",
+      "location": "Remote",
+      "posted_at": "2026-12-15T09:40:13+00:00",
+      "raw_source_id": "",
+      "source": "Arbeitnow",
+      "tags": [
+        "Research"
+      ],
+      "title": "Research Scientist",
+      "url": "https://www.arbeitnow.com/jobs/companies/lilt-corporate/remote-research-scientist-120472"
+    },
+    {
+      "company": "Backmarket",
+      "description": "<h2>Hi, we’re Back Market.</h2><p style=\"min-height:1.5em\">We’re here to help <strong>make tech reliable, affordable, and better than new</strong>. We're a global marketplace for refurbished devices, helping lower our collective environmental impact by providing trustworthy, affordable tech with 92% less carbon emissions than new.</p><p style=\"min-height:1.5em\">Yep, you read that right. Turns out refurbished tech is way better for the planet than new. In fact, With every device purchased on Back Market, our positive impact on the planet grows. From our Customer Care representatives to our software engineer, every individual at Back Market cuts the planet — and consumers — a break. <strong>Ou",
+      "id": "1208c23d2baa4ce6",
+      "location": "Paris",
+      "posted_at": "2026-12-15T09:40:13+00:00",
+      "raw_source_id": "",
+      "source": "Arbeitnow",
+      "tags": [
+        "BUREAU OF TECHNOLOGY"
+      ],
+      "title": "Senior Software Engineer - Circularity Order Lifecycle",
+      "url": "https://www.arbeitnow.fr/jobs/companies/backmarket/senior-software-engineer-circularity-order-lifecycle-paris-211874"
+    },
+    {
+      "company": "Backmarket",
+      "description": "<h2>Hi, we’re Back Market.</h2><p style=\"min-height:1.5em\">We’re here to help <strong>make tech reliable, affordable, and better than new</strong>. We're a global marketplace for refurbished devices, helping lower our collective environmental impact by providing trustworthy, affordable tech with 92% less carbon emissions than new.</p><p style=\"min-height:1.5em\">Yep, you read that right. Turns out refurbished tech is way better for the planet than new. In fact, With every device purchased on Back Market, our positive impact on the planet grows. From our Customer Care representatives to our software engineer, every individual at Back Market cuts the planet — and consumers — a break. <strong>Ou",
+      "id": "4f246ed845ac5dec",
+      "location": "Paris",
+      "posted_at": "2026-12-15T09:40:13+00:00",
+      "raw_source_id": "",
+      "source": "Arbeitnow",
+      "tags": [
+        "BUREAU OF TECHNOLOGY"
+      ],
+      "title": "Experienced Software Engineer - Sales Customer Care",
+      "url": "https://www.arbeitnow.fr/jobs/companies/backmarket/experienced-software-engineer-sales-customer-care-paris-215022"
+    },
+    {
+      "company": "databricks",
+      "description": "<p><strong>REQ ID: CSQ228R12</strong></p> <p><strong>Location: London Hybrid</strong></p> <p><strong>About the Team</strong></p> <p>The FDE (Forward Deployed Engineering) team is a new, strategic initiative sponsored from the CEO and Founders down. Our mission is to win C-suite-sponsored, high-value AI opportunities by selling and delivering <em>outcomes</em>, not just a platform.</p> <p>You will be part of the founding team, embedded with our most strategic customers from the very first sales call, all the way through to a production-ready solution. You will be the \"product manager\" for the customer's problem, responsible for the \"why\" and \"what,\" while our FDEs (Engineers) will be your par",
+      "id": "59b6267f32c889e5",
+      "location": "London, United Kingdom",
+      "posted_at": "2026-12-15T09:21:44+00:00",
+      "raw_source_id": "8969713002",
+      "source": "Greenhouse",
+      "tags": [
+        "Professional Services Operations"
+      ],
+      "title": "Deployment Strategist",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8969713002"
+    },
+    {
+      "company": "stripe",
+      "description": "<p>Stripe is looking for an exceptional transactional lawyer to join our commercial legal team supporting our fast growing business in APAC.&nbsp;</p> <p>Stripe is a global technology company that builds infrastructure for online commerce with a mission to increase the GDP of the internet. Not only do we handle billions of online transactions each year, Stripe is forging new paths in global commerce including the use of cryptocurrencies and stablecoins, and agentic commerce. Our innovative suite of SaaS offerings enable millions of users around the world, from entrepreneurs to multinational enterprises and online marketplace platforms, to build their businesses, establish global reach, scale",
+      "id": "11b562c335cc3a8c",
+      "location": "Singapore , Dublin , Australia , Tokyo",
+      "posted_at": "2026-12-15T08:27:32+00:00",
+      "raw_source_id": "8466019",
+      "source": "Greenhouse",
+      "tags": [
+        "6320 Commercial Legal"
+      ],
+      "title": "Commercial Counsel",
+      "url": "https://stripe.com/jobs/search?gh_jid=8466019"
+    },
+    {
+      "company": "openai",
+      "description": "About the Team The Applied AI Architect team partners with organisations to turn OpenAI’s most capable models into meaningful, real-world impact. We work with customers across industries to identify where AI can create value, design secure and scalable solutions, and help those solutions move from early exploration into sustained production adoption. The team brings together technical strategy, customer partnership, and practical deployment expertise, working closely with Sales, Product, Engineering, Research, and specialist delivery teams. About the Role As the Manager of Applied AI Architects, you will lead a team of senior technical leaders responsible for the technical strategy, customer",
+      "id": "463ee75de4c4c078",
+      "location": "Not specified",
+      "posted_at": "2026-12-15T07:10:37.730000+00:00",
+      "raw_source_id": "ede45956-201e-4f46-b149-9952753cae25",
+      "source": "Ashby",
+      "tags": [
+        "FullTime"
+      ],
+      "title": "Manager, Applied AI Architects",
+      "url": "https://jobs.ashbyhq.com/openai/ede45956-201e-4f46-b149-9952753cae25"
+    },
+    {
+      "company": "Datadog",
+      "description": "<p data-renderer-start-pos=\"60\" data-local-id=\"6a085e7ded27\">As a Research Engineer on our team, you will partner with Research Scientists, working on fundamental research problems and collaborating with Datadog’s Product and Engineering teams to help translate research advances into tangible benefits for our customers.</p> <p data-renderer-start-pos=\"322\" data-local-id=\"75922b774f6e\">Building on our proven track record of delivering AI-powered solutions, including <a class=\"_2hGPVj98eZ _2i3C1kYbGa _2kH23qT6kp _1ubuxoD6gn _34b3D2vc3e _1NDpvb6wH8 _2wtOC9vc3e _3e11vU6wH8 _0hSAgbHZdu _00uqCYyL8i _3xtjKN0Rl6 _0H9qDF6wH8 _24h04i2Njc _1mT5xdRAKS _0bjKvDcjp5 _0WKd3G4z3T _23rrnHo10F _1UtDYzM7Tp _32C",
+      "id": "1c2daaa728b6869d",
+      "location": "Paris",
+      "posted_at": "2026-12-15T06:55:17+00:00",
+      "raw_source_id": "",
+      "source": "Arbeitnow",
+      "tags": [
+        "Dev Eng"
+      ],
+      "title": "AI Research Engineer - Datadog AI Research",
+      "url": "https://www.arbeitnow.fr/jobs/companies/datadog/ai-research-engineer-datadog-ai-research-paris-205942"
+    },
+    {
+      "company": "BLP Digital AG",
+      "description": "<p style=\"min-height:1.5em\"><strong>Join BLP and help make the world’s business processes autonomous! </strong></p><p style=\"min-height:1.5em\">Our agentic platform helps finance and operations teams worldwide remove manual work from their core business processes, so work runs end-to-end with greater control and significant productivity gains. </p><p style=\"min-height:1.5em\">Today, over 550 enterprise customers use BLP across 1,300+ deployed projects. In the processes we automate, customers achieve productivity improvements of 5 to 10 times. </p><p style=\"min-height:1.5em\">To date, BLP remains majority employee-owned, with Goldman Sachs holding a minority stake as a growth investor. Our succe",
+      "id": "628ba3a728275d8e",
+      "location": "Zurich",
+      "posted_at": "2026-12-15T06:40:15+00:00",
+      "raw_source_id": "",
+      "source": "Arbeitnow",
+      "tags": [
+        "Engineering"
+      ],
+      "title": "Software Engineer",
+      "url": "https://www.arbeitnow.ch/jobs/companies/blp-digital-ag/software-engineer-zurich-69982"
+    },
+    {
+      "company": "anthropic",
+      "description": "<div class=\"content-intro\"><h2><strong>About Anthropic</strong></h2> <p>Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems.</p></div><h2>About the role</h2> <p>Claude App Infrastructure builds the infrastructure that lets every product team at Anthropic ship into claude.ai safely and fast. In this role, you'll focus on the engineers who do that shipping, and on how they work with Claude.</p> <p>AI is changing how software gets",
+      "id": "893a98578338a4ad",
+      "location": "San Francisco, CA | New York City, NY | Seattle, WA",
+      "posted_at": "2026-12-15T05:39:44+00:00",
+      "raw_source_id": "5510980008",
+      "source": "Greenhouse",
+      "tags": [
+        "Software Engineering - Infrastructure"
+      ],
+      "title": "Staff+ Software Engineer, Developer Experience",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5510980008"
+    },
+    {
+      "company": "openai",
+      "description": "ABOUT THE ROLE OpenAI’s largest and most strategic customers in Japan are turning AI ambition into deployments that change how their organizations work. As a Delivery Lead, you will own delivery of priority AI initiatives for these customers, leading complex, high-impact deployments from planning through launch and adoption. You’ll establish an integrated delivery plan, drive execution against launch commitments, resolve blockers, and lead progress toward measurable customer value. You’ll partner closely with account and technical teams, Forward Deployed Engineers (FDEs), customers, and delivery partners to turn customer priorities into successful deployments. You’ll bring a clear view of de",
+      "id": "a5169456b7d97466",
+      "location": "Not specified",
+      "posted_at": "2026-12-15T04:16:22.259000+00:00",
+      "raw_source_id": "96d70065-38c7-4dc4-a58a-126eff528ea8",
+      "source": "Ashby",
+      "tags": [
+        "FullTime"
+      ],
+      "title": "Applied AI Delivery Lead, Tokyo",
+      "url": "https://jobs.ashbyhq.com/openai/96d70065-38c7-4dc4-a58a-126eff528ea8"
+    },
+    {
+      "company": "openai",
+      "description": "About the Team OpenAI, in close collaboration with our capital partners, is building the world’s most advanced AI infrastructure ecosystem to develop massive next-generation datacenter campuses in partnership with industry leaders. The Infrastructure Operations team sits at the center of this effort, driving infrastructure strategy and execution from site development through full operational readiness. This team operates at the intersection of technical infrastructure, delivery, operations, and commercial partnerships, working across internal teams and external partners to enable large-scale AI compute deployments. About the Role We are seeking an Infrastructure Partnership Delivery Lead to ",
+      "id": "5ee70467e768b3a3",
+      "location": "Not specified",
+      "posted_at": "2026-12-15T04:05:29.305000+00:00",
+      "raw_source_id": "176b9de4-a5cf-4655-987c-872da1f5fe57",
+      "source": "Ashby",
+      "tags": [
+        "FullTime"
+      ],
+      "title": "Infrastructure Partnership Delivery Lead",
+      "url": "https://jobs.ashbyhq.com/openai/176b9de4-a5cf-4655-987c-872da1f5fe57"
+    },
+    {
+      "company": "Graphcore",
+      "description": "<p><strong>About the job</strong></p> <p>Own the reliability of AI compute hardware where lab discovery becomes data centre reality.</p> <p>Graphcore is building the hardware and systems infrastructure needed for the next generation of AI breakthroughs. This role helps prove those platforms work when complexity, scale and pressure increase.</p> <p>You will lead advanced operational, diagnostic and engineering support across lab and data centre environments. Your work will improve hardware bring-up, validation and troubleshooting for AI compute platforms.</p> <p>You will diagnose failures across server blades, racks, power systems, thermal behaviour, network configuration and BIOS/BMC issues.",
+      "id": "4a30aa6f9da34a4b",
+      "location": "Bristol",
+      "posted_at": "2026-12-15T03:55:21+00:00",
+      "raw_source_id": "",
+      "source": "Arbeitnow",
+      "tags": [
+        "Technical Services"
+      ],
+      "title": "Senior Systems Engineer",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/graphcore/senior-systems-engineer-bristol-332942"
+    },
+    {
+      "company": "Keyfactorinc",
+      "description": "<div class=\"content-intro\"><p><strong>About Keyfactor&nbsp;</strong></p> <p><span data-teams=\"true\">Our mission is to securely connect the world: humans, machines, and AI. Keyfactor is the leader in trust infrastructure for AI and machines, helping the world's largest enterprises and government agencies take control of the cryptographic identities that safeguard every digital interaction. Behind the platform is a global team of people who care deeply about the work and each other. We move fast, think big, and show up for one another every day. If you're looking for work that matters and a team that brings out your best, we hope you'll trust your future with Keyfactor!</span></p></div><p><str",
+      "id": "ff1d34e9e0eac102",
+      "location": "Zurich",
+      "posted_at": "2026-12-15T03:55:19+00:00",
+      "raw_source_id": "",
+      "source": "Arbeitnow",
+      "tags": [
+        "Business Development"
+      ],
+      "title": "Software Engineer",
+      "url": "https://www.arbeitnow.ch/jobs/companies/keyfactorinc/software-engineer-zurich-422637"
+    },
+    {
+      "company": "anthropic",
+      "description": "<div class=\"content-intro\"><h2><strong>About Anthropic</strong></h2> <p>Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems.</p></div><h2><strong>About the role</strong></h2> <p>Anthropic is seeking a talented and driven Workday Business Systems Analyst to join our People Systems team. You'll own the technical configuration, testing, and operational excellence of Payroll, Absence, and Time Tracking (PATT) modules in Workday. Yo",
+      "id": "c83d4d3ac3650ea1",
+      "location": "San Francisco, CA | New York City, NY",
+      "posted_at": "2026-12-15T03:51:40+00:00",
+      "raw_source_id": "5509366008",
+      "source": "Greenhouse",
+      "tags": [
+        "People"
+      ],
+      "title": "Workday Business Systems Analyst, PATT",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5509366008"
+    },
+    {
+      "company": "Keyloop",
+      "description": "<div><strong style=\"font-size: 10.5pt;\">Keyloop bridges the gap between dealers, manufacturers, technology suppliers and car buyers.</strong></div> <div><span style=\"font-size: 10.5pt;\">We empower car dealers and manufacturers to fully embrace digital transformation. How? By creating innovative technology that makes selling cars better for our customers, and buying and owning cars better for theirs.</span></div> <div> </div> <div><span style=\"font-size: 10.5pt;\">We use cutting-edge technology to link our clients’ systems, departments and sites. We provide an open technology platform that’s shaping the industry for the future. We use data to help clients become more efficient, increase profit",
+      "id": "ca397c46e79ce645",
+      "location": "UK (Reading)",
+      "posted_at": "2026-12-15T03:26:15+00:00",
+      "raw_source_id": "",
+      "source": "Arbeitnow",
+      "tags": [
+        "Engineering"
+      ],
+      "title": "Senior Manager, Data Engineering",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/keyloop/senior-manager-data-engineering-uk-reading-240790"
+    },
+    {
+      "company": "Prima",
+      "description": "<p><span style=\"font-size: 16px; color: #000000;\">Are you looking for a new challenge?</span></p> <p><span style=\"font-size: 16px; color: #000000;\">Fancy helping us shape the future of motor insurance?</span></p> <p><span style=\"font-size: 16px; color: #000000;\">Prima could be the place for you. </span></p> <p><span style=\"font-size: 16px; color: #000000;\">Since 2015, we’ve been using our love of data and tech to rethink motor insurance and bring drivers a great experience at a great price. Our story began in Italy, where we’ve quickly become the number one online motor insurance provider. In fact, we’re trusted by over 5 million drivers. And now we’re expanding to help millions more drivers",
+      "id": "d43ae0b5e6c2f60d",
+      "location": "Manchester",
+      "posted_at": "2026-12-15T03:26:12+00:00",
+      "raw_source_id": "",
+      "source": "Arbeitnow",
+      "tags": [
+        "Claims UK"
+      ],
+      "title": "Principal Technical & Complex Claims Manager",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/prima/principal-technical-complex-claims-manager-manchester-444865"
+    },
+    {
+      "company": "Palantir",
+      "description": "<div><strong><span style=\"font-size: 18px;\">A World-Changing Company</span></strong></div> <div> </div> <div>Palantir builds the world’s leading software for data-driven decisions and operations. By bringing the right data to the people who need it, our platforms empower our partners to develop lifesaving drugs, forecast supply chain disruptions, locate missing children, and more.</div><div><br></div><div><strong style=\"font-size: 18px;\">The Role</strong></div> <div> </div> <div> <div>As a Full Stack Software Engineer on the Sovereign AI Platform team, you’ll build the infrastructure and user-facing tools that power the next generation of enterprise AI. You’ll shape how developers and admini",
+      "id": "baf6564b92f51d67",
+      "location": "London, United Kingdom",
+      "posted_at": "2026-12-15T03:26:12+00:00",
+      "raw_source_id": "",
+      "source": "Arbeitnow",
+      "tags": [
+        "Dev"
+      ],
+      "title": "Full Stack Software Engineer - Sovereign AI Platform",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/palantir/full-stack-software-engineer-sovereign-ai-platform-london-united-kingdom-45084"
+    },
+    {
+      "company": "WINAMAX",
+      "description": "<div><span style=\"font-size: 16px;\">Basés en plein cœur de Paris, nous faisons bouger l’industrie des jeux en ligne. Leader du poker et des paris sportifs en France avec 350 000 joueurs et 600 000 parieurs mensuels, nous sommes présents en Espagne, en Allemagne et bientôt en Italie et au Portugal. Nous offrons à nos joueurs une expérience exceptionnelle, à la fois technique, créative et qualitative. Innovation, unité et appartenance : nos valeurs façonnent une culture d’entreprise multiculturelle et unique.</span></div> <div> </div> <div><span style=\"font-size: 16px;\">Et si tu avais un futur dans le jeu ?</span></div> <div> </div> <div><strong><span style=\"font-size: 16px;\">Techniquement, Wi",
+      "id": "14bd9558284a24a6",
+      "location": "Paris",
+      "posted_at": "2026-12-15T03:26:11+00:00",
+      "raw_source_id": "",
+      "source": "Arbeitnow",
+      "tags": [
+        "Data Engineering"
+      ],
+      "title": "Senior ML / AI Engineer - Team Data (H/F)",
+      "url": "https://www.arbeitnow.fr/jobs/companies/winamax/senior-ml-ai-engineer-team-data-h-f-paris-471365"
+    },
+    {
+      "company": "Theodo",
+      "description": "<div><span style=\"font-size: 24px;\"><strong>L'histoire du groupe et de son succès</strong></span></div> <div><span style=\"font-size: 16px;\">Theodo accompagne depuis 2009 les entreprises innovantes dans la conception, le développement et le déploiement de produits digitaux ingénieux - tels que la plateforme TF1+, l'application LCL Pro ou l'application France Identité Numérique - en tirant parti du meilleur de la technologie et de l’approche Lean.</span></div> <div> </div> <div><span style=\"font-size: 16px;\">Theodo connait une croissance exceptionnelle depuis 15 ans : nos équipes rassemblent plus de 750 Theodoers, principalement des Software Engineers, passionnés de technologie et d’améliorati",
+      "id": "30ac8a62bbf66ab3",
+      "location": "Paris",
+      "posted_at": "2026-12-15T03:26:10+00:00",
+      "raw_source_id": "",
+      "source": "Arbeitnow",
+      "tags": [
+        "Software Engineering"
+      ],
+      "title": "Software Engineer senior Node/React - CDI Paris - Theodo Extend",
+      "url": "https://www.arbeitnow.fr/jobs/companies/theodo/software-engineer-senior-node-react-cdi-paris-theodo-extend-476679"
+    },
+    {
+      "company": "Theodo",
+      "description": "<div><span style=\"font-size: 24px;\"><strong>L'histoire du groupe et de son succès</strong></span></div> <div><span style=\"font-size: 16px;\">Theodo accompagne depuis 2009 les entreprises innovantes dans la conception, le développement et le déploiement de produits digitaux ingénieux - tels que la plateforme TF1+, l'application LCL Pro ou l'application France Identité Numérique - en tirant parti du meilleur de la technologie et de l’approche Lean.</span></div> <div> </div> <div><span style=\"font-size: 16px;\">Theodo connait une croissance exceptionnelle depuis 15 ans : nos équipes rassemblent plus de 750 Theodoers, principalement des Software Engineers, passionnés de technologie et d’améliorati",
+      "id": "ab887106c1f14704",
+      "location": "Paris",
+      "posted_at": "2026-12-15T03:26:10+00:00",
+      "raw_source_id": "",
+      "source": "Arbeitnow",
+      "tags": [
+        "Software Engineering"
+      ],
+      "title": "Software Engineer Fullstack - CDI Paris - Theodo Extend",
+      "url": "https://www.arbeitnow.fr/jobs/companies/theodo/software-engineer-fullstack-cdi-paris-theodo-extend-408177"
+    },
+    {
+      "company": "Hop",
+      "description": "<div> <p>This is a great time to be in the Automotive space. Cars are undergoing a big transformation into software platforms on wheels, as they move to become Electric, Automated & Personalized. Under the hood, the electronics infrastructure is a key enabler with domain & zonal electronic architectures. Renesa is a leader in Automotive semiconductors. It is the role within the System Application Engineering team to fully understand the future trends of vehicle infrastructure, and how this maps to current and future the company's MCU products.</p> <p>Become part of a dynamic team that is analysing automotive systems to engage with vehicle OEMs and direct customers at expert level to define n",
+      "id": "edb81074192bc346",
+      "location": "Munich",
+      "posted_at": "2026-12-15T03:26:07+00:00",
+      "raw_source_id": "",
+      "source": "Arbeitnow",
+      "tags": [
+        "Software Engineer"
+      ],
+      "title": "Principal Engineer, Application Engineering (f/m/d)",
+      "url": "https://www.arbeitnow.com/jobs/companies/hop/principal-engineer-application-engineering-munich-421113"
+    },
+    {
+      "company": "Hop",
+      "description": "<div>We are looking for an experienced Automotive MCU Chip Architect to define the system and subsystem architecture of next-generation automotive microcontrollers. The role includes ownership of chip-level architecture concepts, subsystem partitioning, compute and memory architecture, interconnect strategy, safety and security integration, power/reset/clock concepts, and hardware/software interface definition. The successful candidate will work closely with product management, safety, security, design, verification, software, and implementation teams to ensure the MCU architecture meets demanding automotive<br>requirements for real-time performance, functional safety, cybersecurity, reliabi",
+      "id": "69cf77220f07670e",
+      "location": "Duesseldorf",
+      "posted_at": "2026-12-15T03:26:07+00:00",
+      "raw_source_id": "",
+      "source": "Arbeitnow",
+      "tags": [
+        "Software Engineer"
+      ],
+      "title": "Automotive MCU Chip Architect",
+      "url": "https://www.arbeitnow.com/jobs/companies/hop/automotive-mcu-chip-architect-duesseldorf-179791"
+    },
+    {
+      "company": "Allgeier Inovar Gmbh",
+      "description": "<br><strong>Unser Set-Up</strong><p><p>Wie baust du ein Produkt, wenn KI-Agenten einen Großteil des Codes schreiben? Bei uns ist das schon Entwicklungsalltag. Unsere Software-Fabrik, also die Plattform, auf der KI-Agenten Arbeitspakete umsetzen, ist im Einsatz. Du übernimmst die technische Verantwortung für ein Produkt im Bereich erneuerbare Energien. Du legst die Architektur fest, übersetzt Anforderungen mit dem Produktmanagement in klare Spezifikationen und entscheidest, welcher Code ins Produkt kommt.</p><p>Dabei gestaltest du auch mit, wie wir entwickeln. Wenn ein Agent wiederholt plausiblen, aber fachlich falschen Code liefert, gehst du der Ursache auf den Grund. Gemeinsam mit unserem C",
+      "id": "c0258d60df5324ea",
+      "location": "Deutschland remote",
+      "posted_at": "2026-12-15T03:12:47+00:00",
+      "raw_source_id": "",
+      "source": "Arbeitnow",
+      "tags": [
+        "API-Design",
+        "Claude Code",
+        "Energiewirtschaft",
+        "Erneuerbare Energien",
+        "GitHub Actions",
+        "Java",
+        "KI",
+        "KI-Agenten",
+        "Kotlin",
+        "OpenAPI",
+        "PostgreSQL",
+        "React",
+        "Softwarearchitektur",
+        "Spring Boot",
+        "TypeScript",
+        "pec-Driven Development"
+      ],
+      "title": "Agentic Software Engineer (m/w/d) - Erneuerbare Energien",
+      "url": "https://www.arbeitnow.com/jobs/companies/allgeier-inovar-gmbh/remote-agentic-software-engineer-erneuerbare-energien-419800"
+    },
+    {
+      "company": "Reeeliance",
+      "description": "<br><strong>About the role</strong><p><span style=\"font-family:Verdana, Geneva, sans-serif;font-size:12px;color:rgb(0,0,0);\">Data only becomes a real asset when people can trust it, find it and understand it. Join reeeliance as our Data Governance Lead and turn this conviction into a dedicated practice: you advise our multinational clients on data governance and, at the same time, build and lead your own Data Governance team from the ground up. <br><br>Your focus is governance built into the data platforms we design and deliver: data catalogs, metadata and lineage, data quality, access control and governance for AI readiness. You make sure that the platforms we build are trustworthy and comp",
+      "id": "5fe064f8c710b69b",
+      "location": "Hamburg",
+      "posted_at": "2026-12-15T03:12:46+00:00",
+      "raw_source_id": "",
+      "source": "Arbeitnow",
+      "tags": [],
+      "title": "Data Governance Lead",
+      "url": "https://www.arbeitnow.com/jobs/companies/reeeliance/data-governance-lead-hamburg-83042"
+    },
+    {
+      "company": "IP Dynamics GmbH",
+      "description": "<br><strong>Ab</strong><p>sofort</p><br><strong>Das erwartet dich</strong><p><ul><li>Design und Entwicklung robuster PostgreSQL-Datenmodelle und -Architekturen für unsere SaaS-Plattformen</li><li>Konzeption und Umsetzung von Data-Warehouse-Systemen und ETL-Strecken</li><li>Performance-Optimierung von Datenbank-Queries und -Strukturen aus Entwicklungssicht</li><li>Technische Begleitung von Produktmigrationen – etwa die Überführung einzelner Module und Komponenten auf eine PostgreSQL-Datenbank</li><li>Mitgestaltung hybrider Datenbank-Landschaften (PostgreSQL, Microsoft SQL Server) im Rahmen von Cloud-Migrationen und Konsolidierungen</li><li>Konzeption von Backup-, Recovery- und Disaster-Recove",
+      "id": "bc99f055eff1a777",
+      "location": "Dortmund",
+      "posted_at": "2026-12-15T03:12:46+00:00",
+      "raw_source_id": "",
+      "source": "Arbeitnow",
+      "tags": [],
+      "title": "(Senior) Data Engineer – PostgreSQL (m/w/d)",
+      "url": "https://www.arbeitnow.com/jobs/companies/ip-dynamics-gmbh/senior-data-engineer-postgresql-dortmund-282454"
+    },
+    {
+      "company": "Christundcompany",
+      "description": "<br><strong>Über die Position</strong><p>Sie gestalten KI-Anwendungen als Ganzes, von der Idee über Logik und Sprache bis zur Oberfläche? Sie verbinden technisches Verständnis mit einem hohen Anspruch an Gestaltung? Dann passt diese Position zu Ihnen.<br>Christ & Company setzt in der täglichen Arbeit auf eigene digitale Werkzeuge und KI-Anwendungen. In dieser Position entwickeln Sie diese Anwendungen weiter und bauen neue auf.<br>Sie arbeiten eigenverantwortlich, direkt mit der Bereichsleitung und nah an den Beratungsteams, die Ihre Anwendungen täglich nutzen.</p><br><strong>Ihre Aufgaben</strong><p><ul><li>Konzeption und Entwicklung interner KI-Anwendungen, Assistenten und Agenten</li><li>W",
+      "id": "2ab40dca66e7d277",
+      "location": "Berlin Kurfürstendamm",
+      "posted_at": "2026-12-15T03:12:43+00:00",
+      "raw_source_id": "",
+      "source": "Arbeitnow",
+      "tags": [
+        "AI Agents",
+        "AI Developer",
+        "AI Engineer",
+        "AI Product Development",
+        "AI Prototyping",
+        "Agentic AI",
+        "Applied AI",
+        "Conversational AI",
+        "GenAI",
+        "Generative AI",
+        "LLM",
+        "Large Language Models",
+        "Promt Engineering",
+        "UX",
+        "Web Development"
+      ],
+      "title": "Senior Manager Applied AI (m/w/x)",
+      "url": "https://www.arbeitnow.com/jobs/companies/christundcompany/senior-manager-applied-ai-berlin-kurfurstendamm-161870"
+    },
+    {
+      "company": "Datasolut Gmbh",
+      "description": "<br><strong>Ihre Aufgaben</strong><p><p><strong>Köln, Werkstudium (Teilzeit), flexible Arbeitszeiten</strong></p><p>Du studierst Informatik, Wirtschaftsinformatik oder etwas Vergleichbares und willst neben dem Studium erleben, wie Datenplattformen und KI-Lösungen in echten Projekten entstehen? Bei uns arbeitest du von Anfang an im Team mit erfahrenen Data & AI Engineers und übernimmst Schritt für Schritt eigene Aufgaben.</p><ul><li>Du unterstützt unser Team bei Entwicklung, Betrieb und Monitoring von Daten-Pipelines und arbeitest dabei mit SQL, Python, Spark und Databricks.</li><li>Du arbeitest an internen Projekten und Datenprodukten mit, etwa an Demos, Prototypen und Accelerators rund um M",
+      "id": "b071ce3d729b4a3f",
+      "location": "Köln",
+      "posted_at": "2026-12-15T03:12:35+00:00",
+      "raw_source_id": "",
+      "source": "Arbeitnow",
+      "tags": [],
+      "title": "Werkstudent Data + AI Engineering (m/w/d)",
+      "url": "https://www.arbeitnow.com/jobs/companies/datasolut-gmbh/werkstudent-data-ai-engineering-koln-483107"
+    },
+    {
+      "company": "Datasolut Gmbh",
+      "description": "<br><strong>Ihre Aufgaben</strong><p><strong>Köln, Vollzeit, 3 Tage Homeoffice</strong><br><br>Du baust Dashboards, die im Fachbereich wirklich genutzt werden, und weißt, dass ein sauberes Datenmodell mehr zählt als die schönste Visualisierung? Bei uns verantwortest du Power-BI-Projekte von der ersten Anforderung bis zum Rollout, bist Ansprechperson für unsere Kunden und baust unser BI-Angebot mit auf. Viele unserer Kunden arbeiten auf Databricks. Deshalb kannst du bei uns auch Dashboards direkt auf dem Lakehouse umsetzen: mit Databricks AI/BI Dashboards und Genie.<br><ul><li>Du nimmst Anforderungen und Geschäftsprozesse bei unseren Kunden auf und übersetzt sie in Kennzahlen, Datenmodelle un",
+      "id": "353d5e75dcda6ec6",
+      "location": "Köln",
+      "posted_at": "2026-12-15T03:12:35+00:00",
+      "raw_source_id": "",
+      "source": "Arbeitnow",
+      "tags": [],
+      "title": "Senior Power BI Consultant (m/w/d)",
+      "url": "https://www.arbeitnow.com/jobs/companies/datasolut-gmbh/senior-power-bi-consultant-koln-25206"
+    },
+    {
+      "company": "Hades",
+      "description": "<br><strong>About Hades</strong><p>Hades is a modern mining company on a mission to transform how the world accesses critical resources and energy. Founded in 2025, we’re developing ultra-deep laser drilling technologies that push the limits of what’s possible underground. Based in Munich, we’ve raised over €20M in funding from leading European resilience investors including HV Capital, Headline, Project A and Visionaries Tomorrow. We’re now building a world-class team to bring this vision to life.<br><br>Why Join Hades?<br>At Hades, you'll be part of a high-growth, high-impact deep-tech startup making a tangible difference. Our mission is critical: to secure sovereignty for Europe through t",
+      "id": "e55ffc4049d28256",
+      "location": "Munich",
+      "posted_at": "2026-12-15T03:12:34+00:00",
+      "raw_source_id": "",
+      "source": "Arbeitnow",
+      "tags": [],
+      "title": "Senior Fullstack Software Engineer (m/w/d)",
+      "url": "https://www.arbeitnow.com/jobs/companies/hades/senior-fullstack-software-engineer-munich-316622"
+    },
+    {
+      "company": "Hades",
+      "description": "<br><strong>About Hades</strong><p>Hades is a modern mining company on a mission to transform how the world accesses critical resources and energy. Founded in 2025, we’re developing ultra-deep laser drilling technologies that push the limits of what’s possible underground. Based in Munich, we’ve raised over €20M in funding from leading European resilience investors including HV Capital, Headline, Project A and Visionaries Tomorrow. We’re now building a world-class team to bring this vision to life.<br><br>Why Join Hades?<br>At Hades, you'll be part of a high-growth, high-impact deep-tech startup making a tangible difference. Our mission is critical: to secure sovereignty for Europe through t",
+      "id": "7903fdfc29725bde",
+      "location": "Munich",
+      "posted_at": "2026-12-15T03:12:34+00:00",
+      "raw_source_id": "",
+      "source": "Arbeitnow",
+      "tags": [],
+      "title": "DevOps Engineer (m/w/d)",
+      "url": "https://www.arbeitnow.com/jobs/companies/hades/devops-engineer-munich-293218"
+    },
+    {
+      "company": "figma",
+      "description": "<div class=\"content-intro\"><p>Figma is growing our team of passionate creatives and builders on a mission to make design accessible to all. Figma’s platform helps teams bring ideas to life—whether you're brainstorming, creating a prototype, translating designs into code, or iterating with AI. From idea to product, Figma empowers teams to streamline workflows, move faster, and work together in real time from anywhere in the world. If you're excited to shape the future of design and collaboration, join us!</p></div><p>We’re building the next chapter of AI-native craft and creativity - where craft and technology meet. Our unified platform bridges the gap between AI capabilities and human creati",
+      "id": "efe82d16ba66f35f",
+      "location": "Singapore",
+      "posted_at": "2026-12-15T02:52:38+00:00",
+      "raw_source_id": "6288962004",
+      "source": "Greenhouse",
+      "tags": [
+        "Figma Weave"
+      ],
+      "title": "Senior Account Executive - Figma Weave (Singapore)",
+      "url": "https://boards.greenhouse.io/figma/jobs/6288962004?gh_jid=6288962004"
+    },
+    {
+      "company": "stripe",
+      "description": "<h2><strong>Who we are </strong></h2> <h3><strong>About Stripe</strong></h3> <p><span style=\"font-weight: 400;\">Stripe is a financial infrastructure platform for businesses. Millions of companies - from the world’s largest enterprises to the most ambitious startups - use Stripe to accept payments, grow their revenue, and accelerate new business opportunities. Our mission is to increase the GDP of the internet, and we have a staggering amount of work ahead. That means you have an unprecedented opportunity to put the global economy within everyone's reach while doing the most important work of your career.</span></p> <h3><strong>About the team</strong></h3> <p>Specialist Solutions Architects (",
+      "id": "409b9d0bdf0e7451",
+      "location": "USA",
+      "posted_at": "2026-12-15T02:46:22+00:00",
+      "raw_source_id": "8024026",
+      "source": "Greenhouse",
+      "tags": [
+        "1154 Specialized Solutions Architecture"
+      ],
+      "title": "Global Head of Specialist Solutions Architecture, Money Management",
+      "url": "https://stripe.com/jobs/search?gh_jid=8024026"
+    },
+    {
+      "company": "scaleai",
+      "description": "<p>We are building the Finance team to help make data-driven and financially sound decisions for Scale. The team is responsible for improving strategic, financial, and operational decisions by partnering with the leadership team in making critical decisions across Scale.&nbsp;</p> <p>The Corporate Finance team is responsible for owning the company’s budget, helping to drive monthly forecasts and annual planning processes, allocating and deploying the company’s resources efficiently, and performing financial analyses in partnership with all departments.&nbsp;</p> <p>As AI reshapes the competitive landscape, Corporate Finance sits at the center of decisions about where Scale invests, how quick",
+      "id": "122e02d9a59430d5",
+      "location": "San Francisco, CA",
+      "posted_at": "2026-12-15T02:35:31+00:00",
+      "raw_source_id": "4757373005",
+      "source": "Greenhouse",
+      "tags": [
+        "CFO Team"
+      ],
+      "title": "Strategic Finance Manager, Corporate",
+      "url": "https://job-boards.greenhouse.io/scaleai/jobs/4757373005"
+    },
+    {
+      "company": "scaleai",
+      "description": "<p>Scale AI is seeking a highly motivated Senior Cost Accountant to join our growing accounting team and assist in preparing day to day corporate accounting operations, supporting the month end close process, and helping to implement systems and processes that will support Scale as we continue to grow. You’ll have the opportunity to work in a dynamic, fast and high-growth environment.<br><br>The ideal candidate thrives in a high-growth start-up, is detail-oriented, and has excellent interpersonal and communication skills. Additionally, the candidate has demonstrated the ability to build scalable cross-functional relationships through systems and process implementation. We hope you will join ",
+      "id": "e8bcc478b80b9827",
+      "location": "San Francisco, CA",
+      "posted_at": "2026-12-15T02:26:06+00:00",
+      "raw_source_id": "4764483005",
+      "source": "Greenhouse",
+      "tags": [
+        "CFO Team"
+      ],
+      "title": "Senior Cost Accountant",
+      "url": "https://job-boards.greenhouse.io/scaleai/jobs/4764483005"
+    },
+    {
+      "company": "openai",
+      "description": "About the Role We’re looking for a Data Engineer to build the pipelines and data models that help OpenAI understand how much GPU, CPU, storage, and network capacity we have, how we use it, and what it costs. When a forecast shows a shortfall, planners need to know whether demand grew, a delivery slipped, or part of the fleet is unavailable. You’ll connect planning records with infrastructure telemetry so teams can explain the gap and decide how to close it. Your work will help Engineering, Research, and Finance trace changes in usage and cost from company-wide totals down to individual workloads. Key Responsibilities - Build and operate pipelines that collect procurement records, cloud provi",
+      "id": "9e942e626715bece",
+      "location": "Not specified",
+      "posted_at": "2026-12-15T02:09:26.891000+00:00",
+      "raw_source_id": "e9551d67-d247-483f-8e5b-1d6002ce9f3a",
+      "source": "Ashby",
+      "tags": [
+        "FullTime"
+      ],
+      "title": "Data Engineer, Capacity Analysis & Tooling",
+      "url": "https://jobs.ashbyhq.com/openai/e9551d67-d247-483f-8e5b-1d6002ce9f3a"
+    },
+    {
+      "company": "openai",
+      "description": "About the Team Our team brings OpenAI’s most capable technology to the world through our developer platform: the OpenAI API. As the leading AI development platform, our API is used by millions of developers and the majority of enterprises around the world, and powers the majority of AI applications that you may use on a daily basis. The platform supports everything from simple model calls to stateful, multimodal, tool-using applications through the Responses API, Agents SDK, Realtime API, and more. Our SDKs turn that fast-moving platform into reliable, idiomatic developer experiences across languages. About the Role We are looking for a software engineer to help build the official SDKs that ",
+      "id": "834bbdabcc2635c7",
+      "location": "Not specified",
+      "posted_at": "2026-12-15T01:44:29.316000+00:00",
+      "raw_source_id": "b3b0d1b8-80f3-41af-89f5-f5dbac039411",
+      "source": "Ashby",
+      "tags": [
+        "FullTime"
+      ],
+      "title": "Software Engineer, API SDK",
+      "url": "https://jobs.ashbyhq.com/openai/b3b0d1b8-80f3-41af-89f5-f5dbac039411"
+    },
+    {
+      "company": "openai",
+      "description": "About the team OpenAI’s HR Business Partners work alongside leaders on decisions about people, teams and how work gets done. We stay close to the business so we can tell when a team needs more capacity, when the work needs a clearer owner and when a leader needs to take a different approach. About the role You’ll be the primary people partner to OpenAI’s Go-to-Market (GTM) leader and leadership team. You’ll lead the GTM HRBP team and set the people strategy across Sales, Technical Success and the broader GTM organization. Some of the most important decisions you’ll help make sit between teams. Say we’re signing more customers but it’s taking longer to get them up and running. Do we need more",
+      "id": "1e08830763d6367a",
+      "location": "Not specified",
+      "posted_at": "2026-12-15T01:42:16.864000+00:00",
+      "raw_source_id": "61614ae8-33be-49f5-8608-6ddd017472ac",
+      "source": "Ashby",
+      "tags": [
+        "FullTime"
+      ],
+      "title": "Head of HR Business Partners, Go-to-Market",
+      "url": "https://jobs.ashbyhq.com/openai/61614ae8-33be-49f5-8608-6ddd017472ac"
+    },
+    {
+      "company": "openai",
+      "description": "About the Team OpenAI's Compensation team plays a crucial role in rewarding and retaining world-class talent who will ensure that artificial general intelligence benefits all of humanity. By crafting and implementing innovative compensation strategies, we ensure our compensation offerings are competitive, equitable, and aligned with OpenAI's mission to scale intelligently and ethically. About the Role As the Compensation Design & Analytics Lead, you’ll be a senior individual contributor responsible for designing and evaluating pay programs across OpenAI. You’ll build the models to show what those choices mean for employees and what they’ll cost over time, then measure how the program perform",
+      "id": "0e47bf9697a02c8f",
+      "location": "Not specified",
+      "posted_at": "2026-12-15T01:24:25.665000+00:00",
+      "raw_source_id": "52b36b1f-1fa9-413c-a4e2-186a71a9116b",
+      "source": "Ashby",
+      "tags": [
+        "FullTime"
+      ],
+      "title": "Compensation Design & Analytics Lead",
+      "url": "https://jobs.ashbyhq.com/openai/52b36b1f-1fa9-413c-a4e2-186a71a9116b"
+    },
+    {
+      "company": "figma",
+      "description": "<div class=\"content-intro\"><p>Figma is growing our team of passionate creatives and builders on a mission to make design accessible to all. Figma’s platform helps teams bring ideas to life—whether you're brainstorming, creating a prototype, translating designs into code, or iterating with AI. From idea to product, Figma empowers teams to streamline workflows, move faster, and work together in real time from anywhere in the world. If you're excited to shape the future of design and collaboration, join us!</p></div><p>As a Senior Customer Success Manager, you’ll work directly with some of our largest customers to help them realize measurable, lasting value from the Figma platform. You’ll combi",
+      "id": "287ca6c9c0ad00cb",
+      "location": "Seoul, South Korea",
+      "posted_at": "2026-12-15T01:05:17+00:00",
+      "raw_source_id": "6288953004",
+      "source": "Greenhouse",
+      "tags": [
+        "Sales"
+      ],
+      "title": "Senior Customer Success Manager (Seoul, South Korea)",
+      "url": "https://boards.greenhouse.io/figma/jobs/6288953004?gh_jid=6288953004"
+    },
+    {
+      "company": "Elastic",
+      "description": "<div class=\"content-intro\"><p>Elastic, the Search AI Company, enables everyone to find the answers they need in real time, using all their data, at scale — unleashing the potential of businesses and people. The Elastic Search AI Platform, used by more than 50% of the Fortune 500, brings together the precision of search and the intelligence of AI to enable everyone to accelerate the results that matter. By taking advantage of all structured and unstructured data — securing and protecting private information more effectively — Elastic’s complete, cloud-based solutions for search, security, and observability help organizations deliver on the promise of AI.</p></div><h3><strong>What Is The Role:",
+      "id": "9077eaa31f2360ce",
+      "location": "Remote",
+      "posted_at": "2026-12-15T00:55:19+00:00",
+      "raw_source_id": "",
+      "source": "Arbeitnow",
+      "tags": [
+        "Platform - Elasticsearch"
+      ],
+      "title": "Senior Java Engineer - Distributed Systems, Serverless - Elasticsearch",
+      "url": "https://www.arbeitnow.ch/jobs/companies/elastic/senior-java-engineer-distributed-systems-serverless-elasticsearch-229650"
+    },
+    {
+      "company": "databricks",
+      "description": "<p data-pm-slice=\"1 1 []\">SLSQ128R60</p> <p>Databricks is hiring an SI Ecosystem GTM leader for CustomerLake to partner with the world's leading systems integrators (SIs) and transform customer experiences for the agentic AI era. CustomerLake brings customer data, AI, and marketing together to power trusted customer profiles, audience activation, and personalized experiences.</p> <p>This role sits at the intersection of the SI ecosystem, the Databricks CustomerLake product, and the Office of the CMO GTM. You will make the SI ecosystem the most scalable route to CustomerLake customer outcomes, owning the SI ecosystem strategy end to end: setting and governing the GTM, validating partner exper",
+      "id": "c087a7206ab1fa5d",
+      "location": "United States",
+      "posted_at": "2026-12-15T00:51:47+00:00",
+      "raw_source_id": "8969719002",
+      "source": "Greenhouse",
+      "tags": [
+        "Business Development"
+      ],
+      "title": "Senior Director, CustomerLake Ecosystem GTM",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8969719002"
+    },
+    {
+      "company": "anthropic",
+      "description": "<div class=\"content-intro\"><h2><strong>About Anthropic</strong></h2> <p>Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems.</p></div><h2><strong>About the Role</strong></h2> <p>Anthropic seeks a Strategic Operations Manager to build and run the business side of Resilience Operations. Our programs span security operations, security technology, design and construction, access, new sites, enterprise risk, and EHS, delivered by a ",
+      "id": "616ef74eca78dc80",
+      "location": "San Francisco, CA",
+      "posted_at": "2026-12-15T00:35:43+00:00",
+      "raw_source_id": "5510744008",
+      "source": "Greenhouse",
+      "tags": [
+        "Security"
+      ],
+      "title": "Strategic Operations Manager",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5510744008"
+    },
+    {
+      "company": "INTESCIA GROUP",
+      "description": "<p><strong><span style=\"color:#121317\">Ingénieur DATA sénior / Senior DATA Engineer (H/F)</span></strong></p><p class=\"MsoNormal\"><span style=\"color:#121317\">CDI</span></p><p class=\"MsoNormal\"><strong><span style=\"color:#121317\">Rejoignez le Groupe INTESCIA, leader de la Business Intelligence en Europe !</span></strong></p><p style=\"min-height: 1.7em;\"></p><p class=\"MsoNormal\"><strong><span style=\"color:#121317\">Qui sommes-nous ?</span></strong></p><p><strong><span style=\"color:#121317\">INTESCIA</span></strong><span style=\"color:#121317\"> est une entreprise innovante spécialisée dans la data et la Business Intelligence. Nous offrons des solutions performantes et sur-mesure pour booster la ré",
+      "id": "233c32a4cabc8e8a",
+      "location": "CARQUEFOU, Pays de la Loire, France",
+      "posted_at": "2026-12-15T00:31:41+00:00",
+      "raw_source_id": "",
+      "source": "Arbeitnow",
+      "tags": [
+        "Data & IA"
+      ],
+      "title": "INTESCIA - Ingénieur DATA sénior / Senior DATA Engineer (H/F) - CDI",
+      "url": "https://www.arbeitnow.fr/jobs/companies/intescia-group/intescia-ingenieur-data-senior-senior-data-engineer-h-f-cdi-carquefou-444517"
+    },
+    {
+      "company": "My Jewellery",
+      "description": "<p>Als Software Engineer bij My Jewellery bouw je slimme technische oplossingen die direct impact hebben op onze organisatie. Je ontwikkelt en optimaliseert microservices in de cloud en zorgt voor naadloze integraties tussen onze webshop, ERP-, kassa-, marketplace- en warehousesystemen. Samen met ons gedreven Tech Team werk je aan een toekomstbestendige architectuur waarin innovatie, kwaliteit en samenwerking centraal staan.</p><p style=\"min-height: 1.7em;\"></p><h2>Jouw taken </h2><ul><li><p>Je ontwikkelt en onderhoudt schaalbare Python-applicaties en microservices;</p></li><li><p>Je bouwt en verbetert integraties tussen onze ERP-, kassa-, marketplace- en warehousesystemen;</p></li><li><p>Je",
+      "id": "060d4690c4832d8f",
+      "location": "'s-Hertogenbosch, Noord-Brabant, Nederland",
+      "posted_at": "2026-12-15T00:31:37+00:00",
+      "raw_source_id": "",
+      "source": "Arbeitnow",
+      "tags": [
+        "Tech"
+      ],
+      "title": "Software Engineer",
+      "url": "https://www.arbeitnow.nl/jobs/companies/my-jewellery/software-engineer-s-hertogenbosch-447772"
+    },
+    {
+      "company": "Zoi",
+      "description": "<p style=\"text-align:justify;\"><strong><span style=\"color:#f6f7f8\">YOUR BRILLIANT FUTURE IN TECH IS NOW</span></strong></p><p style=\"min-height: 1.7em;\"></p><p style=\"text-align:justify;\"><span style=\"color:#f6f7f8\">Welcome to the world of Zoi! We transform manufacturing and retail enterprises through AI-first strategies that deliver measurable business value. We don't just advise: we implement, operate, and scale solutions that turn AI adoption into competitive advantage,</span></p><p style=\"text-align:justify;\"><span style=\"color:#f6f7f8\">We are expanding our European teams in Stuttgart, Cologne , Berlin, Lisbon and Spain.</span></p><p style=\"min-height: 1.7em;\"></p><p style=\"text-align:ju",
+      "id": "d560a94696b0634b",
+      "location": "Berlin, Berlin, Germany",
+      "posted_at": "2026-12-15T00:31:36+00:00",
+      "raw_source_id": "",
+      "source": "Arbeitnow",
+      "tags": [
+        "Forward Deployed Engineer"
+      ],
+      "title": "Forward Deployed Engineer Data (m/f/d)",
+      "url": "https://www.arbeitnow.com/jobs/companies/zoi/forward-deployed-engineer-data-berlin-480116"
+    },
+    {
+      "company": "anthropic",
+      "description": "<div class=\"content-intro\"><h2><strong>About Anthropic</strong></h2> <p>Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems.</p></div><h2><strong>About the role</strong></h2> <p>Beneficial Deployments works so that AI reaches and benefits the communities that need it most. This role serves two of our <a href=\"https://www.anthropic.com/beneficial-deployments\" target=\"_blank\">public goals</a>:</p> <ul> <li><strong>Education:</str",
+      "id": "3405a01c641af461",
+      "location": "San Francisco, CA | New York City, NY",
+      "posted_at": "2026-12-15T00:09:46+00:00",
+      "raw_source_id": "5509053008",
+      "source": "Greenhouse",
+      "tags": [
+        "Applied AI"
+      ],
+      "title": "Manager, Applied AI, Beneficial Deployments (Global Education & Economic Mobility)",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5509053008"
+    },
+    {
+      "company": "anthropic",
+      "description": "<div class=\"content-intro\"><h2><strong>About Anthropic</strong></h2> <p>Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems.</p></div><h2>About the role</h2> <p>Frontier models are changing how quickly software vulnerabilities are found, exploited and fixed. We want defenders to get that advantage first, and no single company can deliver it alone. Anthropic's Strategic Business Development team structures the partnerships that ",
+      "id": "948c9a80407908f0",
+      "location": "New York City, NY; San Francisco, CA; Seattle, WA",
+      "posted_at": "2026-12-15T00:03:59+00:00",
+      "raw_source_id": "5510787008",
+      "source": "Greenhouse",
+      "tags": [
+        "Sales"
+      ],
+      "title": "Strategic Business Development Lead, Cyber",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5510787008"
+    },
+    {
+      "company": "stripe",
+      "description": "<h2><strong>Who we are </strong></h2> <h3><strong>About Stripe</strong></h3> <p><span style=\"font-weight: 400;\">Stripe is a financial infrastructure platform for businesses. Millions of companies - from the world’s largest enterprises to the most ambitious startups - use Stripe to accept payments, grow their revenue, and accelerate new business opportunities. Our mission is to increase the GDP of the internet, and we have a staggering amount of work ahead. That means you have an unprecedented opportunity to put the global economy within everyone's reach while doing the most important work of your career.</span></p> <h3><strong>About the team</strong></h3> <p data-path-to-node=\"2,0\">Stripe’s ",
+      "id": "932f112966b16eb7",
+      "location": "USA",
+      "posted_at": "2026-12-14T23:16:32+00:00",
+      "raw_source_id": "8465119",
+      "source": "Greenhouse",
+      "tags": [
+        "1155 SA Transformation"
+      ],
+      "title": "Program Manager, Solutions Architecture (Product Interlock)",
+      "url": "https://stripe.com/jobs/search?gh_jid=8465119"
+    },
+    {
+      "company": "stripe",
+      "description": "<h2><strong>Who we are</strong></h2> <h3><strong>About OpenRouter</strong></h3> <p>OpenRouter provides an open AI infrastructure and routing layer that helps enterprises access, manage, and optimize large language models across providers without vendor lock-in, capacity limitations, or unnecessary costs. We empower leading AI teams to move quickly, scale confidently, and adapt as the model landscape evolves.</p> <p>As enterprise AI adoption accelerates, OpenRouter plays a central role in helping organizations bring LLMs into research, product development, and production.</p> <h3><strong>About the team</strong></h3> <p>The Developer &amp; Startup Marketing team is responsible for driving Open",
+      "id": "6785acb244202fe6",
+      "location": "South San Francisco, New York City",
+      "posted_at": "2026-12-14T23:07:38+00:00",
+      "raw_source_id": "8445138",
+      "source": "Greenhouse",
+      "tags": [
+        "2312 Marketing - EMEA"
+      ],
+      "title": "OpenRouter Startup Partnerships Lead",
+      "url": "https://stripe.com/jobs/search?gh_jid=8445138"
+    },
+    {
+      "company": "anthropic",
+      "description": "<div class=\"content-intro\"><h2><strong>About Anthropic</strong></h2> <p>Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems.</p></div><p>As a Manager of Strategic Account Executives at Anthropic, you'll lead a team driving the adoption of safe, frontier AI by securing strategic deals with the world's leading technology companies. You'll leverage your leadership and consultative sales expertise to propel revenue growth while dev",
+      "id": "05e1cd5b90661059",
+      "location": "New York City, NY; San Francisco, CA",
+      "posted_at": "2026-12-14T22:50:39+00:00",
+      "raw_source_id": "5503976008",
+      "source": "Greenhouse",
+      "tags": [
+        "Sales"
+      ],
+      "title": "Manager, Strategic Account Executive, Tech",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5503976008"
+    },
+    {
+      "company": "stripe",
+      "description": "<h2><strong>Who we are</strong></h2> <h3><strong>About Stripe</strong></h3> <p>Stripe is a financial infrastructure platform for businesses. Millions of companies—from the world’s largest enterprises to the most ambitious startups—use Stripe to accept payments, grow their revenue, and accelerate new business opportunities. Our mission is to increase the GDP of the internet, and we have a staggering amount of work ahead. That means you have an unprecedented opportunity to put the global economy within everyone’s reach while doing the most important work of your career.&nbsp;</p> <h3><strong>About the team</strong></h3> <p>The Global GTM Operations team is responsible for overall productivity ",
+      "id": "847858d70f67cd97",
+      "location": "Dublin",
+      "posted_at": "2026-12-14T22:41:46+00:00",
+      "raw_source_id": "8484847",
+      "source": "Greenhouse",
+      "tags": [
+        "1520 Sales Operations (SS&O)"
+      ],
+      "title": "Sales Strategy & Operations, Sales Strategy & Operations Analyst",
+      "url": "https://stripe.com/jobs/search?gh_jid=8484847"
+    },
+    {
+      "company": "databricks",
+      "description": "<p>CSQ128R89</p> <p data-path-to-node=\"0\">As a Forward Deployed Engineer (FDE), you will partner directly with customers to architect, build, and productionize software solutions for their most complex data and AI challenges on the Databricks platform. You will own system architecture, lead technical design decisions, and ship end-to-end systems spanning distributed data engineering, AI, and custom application development. Working cross-functionally with Engineering, Product, and Developer Relations, you will also help shape long-term technical priorities. FDEs operate with strong customer empathy—integrating with client infrastructure, writing production code, and enabling customer engineer",
+      "id": "f4e09f86a0a900db",
+      "location": "Montréal, Canada",
+      "posted_at": "2026-12-14T22:28:51+00:00",
+      "raw_source_id": "8980152002",
+      "source": "Greenhouse",
+      "tags": [
+        "Professional Services Operations"
+      ],
+      "title": "Forward Deployed Engineer- Montreal, CA",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8980152002"
+    },
+    {
+      "company": "databricks",
+      "description": "<p>CSQ128R89</p> <p data-path-to-node=\"0\">As a Forward Deployed Engineer (FDE), you will partner directly with customers to architect, build, and productionize software solutions for their most complex data and AI challenges on the Databricks platform. You will own system architecture, lead technical design decisions, and ship end-to-end systems spanning distributed data engineering, AI, and custom application development. Working cross-functionally with Engineering, Product, and Developer Relations, you will also help shape long-term technical priorities. FDEs operate with strong customer empathy—integrating with client infrastructure, writing production code, and enabling customer engineer",
+      "id": "6ce79aee3ef140a4",
+      "location": "Toronto, Canada",
+      "posted_at": "2026-12-14T22:21:56+00:00",
+      "raw_source_id": "8980150002",
+      "source": "Greenhouse",
+      "tags": [
+        "Professional Services Operations"
+      ],
+      "title": "Forward Deployed Engineer- Toronto, CA",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8980150002"
+    },
+    {
+      "company": "databricks",
+      "description": "<p data-pm-slice=\"1 1 []\">FEQ128R399</p> <p data-pm-slice=\"1 1 []\"><strong>Sr. Manager Field Engineering</strong><br><br></p> <p><strong>About the team</strong><br>The Solutions Architecture team serves as trusted advisors, helping customers identify and prioritise impactful use cases across their industries. Our team provides expert technical guidance to drive Data and AI solutions from concept to production. They act as a bridge between customers, product teams, and sales, ensuring that solutions are not only technically sound but also aligned with business objectives.<br><br><strong>About the role</strong><br>This is a senior technical and strategic role focused on designing, developing, ",
+      "id": "c4e576b70d467167",
+      "location": "Central - United States; West Coast - United States",
+      "posted_at": "2026-12-14T22:15:44+00:00",
+      "raw_source_id": "8976821002",
+      "source": "Greenhouse",
+      "tags": [
+        "Field Engineering - FE Direct Enterprise"
+      ],
+      "title": "Manager, Field Engineering - Retail",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8976821002"
+    },
+    {
+      "company": "openai",
+      "description": "About the Team OpenAI’s Applied AI Architects partners with organizations to turn OpenAI's most capable models into meaningful, real-world impact. They work with customers across industries and business models to identify where AI can create value, design secure and scalable solutions, and help those solutions move from early exploration into sustained production adoption. About the Role We’re seeking a senior Strategy & Operations individual contributor to support Applied AI Architects. You’ll help leaders decide where to focus architect time, how to measure customer progress, and how to run the business as demand grows. You’ll build capacity and coverage models, run business reviews, and t",
+      "id": "5cef2cf3e2247cde",
+      "location": "Not specified",
+      "posted_at": "2026-12-14T22:04:53.198000+00:00",
+      "raw_source_id": "c7fb8105-f760-40a6-84dc-0a49f9ed93da",
+      "source": "Ashby",
+      "tags": [
+        "FullTime"
+      ],
+      "title": "GTM Strategy & Operations, Technical Success",
+      "url": "https://jobs.ashbyhq.com/openai/c7fb8105-f760-40a6-84dc-0a49f9ed93da"
+    },
+    {
+      "company": "Artefact",
+      "description": "<p><strong>Who is Artefact?</strong></p> <p>Artefact is a next-generation strategy and data consulting firm dedicated to transforming organizations through data and AI. We combine the rigor of top-tier strategy consulting with deep expertise in data, digital, and analytics to help clients achieve tangible business impact.&nbsp;</p> <p>With 1,800+ consultants, data scientists, and engineers across 23 countries, we work with global leaders such as Samsung, L’Oréal, Orange, and Sanofi.&nbsp;&nbsp;</p> <p>In Switzerland, our Zurich and Lausanne offices are at the heart of Artefact’s growth, advising clients on their most pressing strategic challenges — from AI strategy and governance to digital ",
+      "id": "ad8e349a528737c6",
+      "location": "Lausanne, Vaud; Zürich",
+      "posted_at": "2026-12-14T21:55:35+00:00",
+      "raw_source_id": "",
+      "source": "Arbeitnow",
+      "tags": [
+        "AI Engineering"
+      ],
+      "title": "AI Applied Engineer Intern",
+      "url": "https://www.arbeitnow.ch/jobs/companies/artefact/ai-applied-engineer-intern-lausanne-vaud-zurich-89884"
+    },
+    {
+      "company": "jetbrains",
+      "description": "<p>At JetBrains, code is our passion. Ever since we started back in 2000, we have strived to create the strongest and most effective developer tools in the world. Today, we are evolving beyond standalone tools toward a unified, AI-native platform for software development.</p> <p>AI is no longer just an assistant inside the editor – it is becoming an active participant in how software is planned, built, reviewed, and operated across teams and organizations. This shift brings challenges that cannot be solved at the level of individual tools alone, challenges that involve governance, security, cost control, observability, and coordination between humans and autonomous agents.</p> <p>The <strong",
+      "id": "13abb20b46990987",
+      "location": "Amsterdam",
+      "posted_at": "2026-12-14T21:55:33+00:00",
+      "raw_source_id": "",
+      "source": "Arbeitnow",
+      "tags": [
+        "Air Platform Core Foundation IAM"
+      ],
+      "title": "Staff Software Developer (IAM)",
+      "url": "https://www.arbeitnow.nl/jobs/companies/jetbrains/staff-software-developer-iam-amsterdam-65785"
+    },
+    {
+      "company": "jetbrains",
+      "description": "<p>At JetBrains, code is our passion. Ever since we started back in 2000, we have strived to create the strongest and most effective developer tools in the world. Today, we are evolving beyond standalone tools toward a unified, AI-native platform for software development.</p> <p>AI is no longer just an assistant inside the editor – it is becoming an active participant in how software is planned, built, reviewed, and operated across teams and organizations. This shift brings challenges that cannot be solved at the level of individual tools alone, challenges that involve governance, security, cost control, observability, and coordination between humans and autonomous agents.</p> <p>The <strong",
+      "id": "510ce7b9b82edc8c",
+      "location": "Berlin; Munich; Remote",
+      "posted_at": "2026-12-14T21:55:32+00:00",
+      "raw_source_id": "",
+      "source": "Arbeitnow",
+      "tags": [
+        "Air Platform Core Foundation IAM"
+      ],
+      "title": "Staff Software Developer (IAM)",
+      "url": "https://www.arbeitnow.com/jobs/companies/jetbrains/remote-staff-software-developer-iam-388287"
+    },
+    {
+      "company": "jetbrains",
+      "description": "<p>At JetBrains, code is our passion. Ever since we started back in 2000, we have strived to create the strongest and most effective developer tools in the world. Today, we are evolving beyond standalone tools toward a unified, AI-native platform for software development.</p> <p>AI is no longer just an assistant inside the editor – it is becoming an active participant in how software is planned, built, reviewed, and operated across teams and organizations. This shift brings challenges that cannot be solved at the level of individual tools alone, challenges that involve governance, security, cost control, observability, and coordination between humans and autonomous agents.</p> <p>The <strong",
+      "id": "0d188495c7cebd26",
+      "location": "London",
+      "posted_at": "2026-12-14T21:55:32+00:00",
+      "raw_source_id": "",
+      "source": "Arbeitnow",
+      "tags": [
+        "Air Platform Core Foundation IAM"
+      ],
+      "title": "Staff Software Developer (IAM)",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/jetbrains/staff-software-developer-iam-london-349240"
+    },
+    {
+      "company": "hellofresh",
+      "description": "<h2><strong>The role</strong></h2> <p>We are looking for a hands-on Marketing Automation Engineer to join our Marketing Automation team. We build and run the services, integrations and internal tools that automate how HelloFresh does performance marketing. That means connecting to advertising and AI platforms, moving and shaping marketing data, and giving our marketing teams the tools and reporting they need to move fast.&nbsp;You will own well-scoped pieces of work from design to production.</p> <p style=\"text-align: justify;\"><span style=\"font-weight: 400;\">Above all, we are looking for people who will <strong>make HelloFresh</strong> <strong>better.</strong> We believe there are many diff",
+      "id": "28d30f35a2d4a090",
+      "location": "Berlin, Berlin",
+      "posted_at": "2026-12-14T21:55:31+00:00",
+      "raw_source_id": "",
+      "source": "Arbeitnow",
+      "tags": [
+        "Marketing"
+      ],
+      "title": "Backend Engineer - Marketing Automation (m,f,x)",
+      "url": "https://www.arbeitnow.com/jobs/companies/hellofresh/backend-engineer-marketing-automation-mfx-berlin-berlin-134349"
+    },
+    {
+      "company": "Wolt - English",
+      "description": "<div class=\"content-intro\"><h2><span data-sheets-root=\"1\">About Wolt</span></h2> <p><span data-sheets-root=\"1\">At Wolt, we create technology that brings joy, simplicity and earnings to the neighborhoods of the world. In 2014 we started with delivery of restaurant food. Now we're building the delivery of (almost) everything and you'll find us in over 500 cities in 30 countries around the world. In 2022 we joined forces with DoorDash and together we keep on dreaming big and expanding across the globe.<br><br>Working at Wolt isn't always easy, but it's definitely exciting. Here you'll learn more, build more, and ship more than in most other companies. You'll be challenged a lot, but also have a",
+      "id": "bbaf8adf3c1971e1",
+      "location": "Berlin, Germany",
+      "posted_at": "2026-12-14T21:45:25+00:00",
+      "raw_source_id": "",
+      "source": "Arbeitnow",
+      "tags": [],
+      "title": "Engineering Manager, Growth Pod (New Verticals Retail)",
+      "url": "https://www.arbeitnow.com/jobs/companies/wolt-english/engineering-manager-growth-pod-new-verticals-retail-berlin-488535"
+    },
+    {
+      "company": "databricks",
+      "description": "<p><strong>AI Engineer – Forward Deployed Engineering (AI FDE) (ALL LEVELS)</strong></p> <p>CSQ227R222</p> <p><strong>Mission</strong></p> <p>The AI Forward Deployed Engineering (AI FDE) team is a highly specialized customer-facing AI team at Databricks. We deliver professional services engagements to help our customers build and productionize first-of-its-kind AI applications. We work cross-functionally to shape long-term strategic priorities and initiatives alongside engineering, product, and developer relations, as well as support internal subject matter expert (SME) teams. We view our team as an ensemble: we look for individuals with strong, unique specializations to improve the overall ",
+      "id": "56a686e9e22c75a7",
+      "location": "United States",
+      "posted_at": "2026-12-14T21:42:19+00:00",
+      "raw_source_id": "8410762002",
+      "source": "Greenhouse",
+      "tags": [
+        "Professional Services Operations"
+      ],
+      "title": "AI Engineer – Forward Deployed Engineering (AI FDE)",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8410762002"
+    },
+    {
+      "company": "Quantum-Systems GmbH",
+      "description": "<p style=\"text-align:justify;\">As a Software Engineer at our Rostock location, you will develop innovative software solutions for the next generation of autonomous systems. Working closely with cross-functional teams, you will tackle complex technical challenges and contribute throughout the entire development lifecycle—from concept and implementation to the continuous improvement of our technologies. At Quantum Systems, we develop intelligent, connected systems across the air, land, sea, and underwater domains, delivering solutions that support demanding civilian and defense applications worldwide.<br></p><h4><strong>What is your Day to Day Mission:</strong></h4><ul><li><p>Deploy, configure",
+      "id": "616c1e6d2eb6d291",
+      "location": "Rostock, Mecklenburg-Vorpommern, Germany",
+      "posted_at": "2026-12-14T21:31:23+00:00",
+      "raw_source_id": "",
+      "source": "Arbeitnow",
+      "tags": [
+        "Software"
+      ],
+      "title": "Systems & Infrastructure Engineer - Robotics (m/f/d)",
+      "url": "https://www.arbeitnow.com/jobs/companies/quantum-systems-gmbh/systems-infrastructure-engineer-robotics-rostock-369384"
+    },
+    {
+      "company": "Quantum-Systems GmbH",
+      "description": "<p>About the role:</p><p>Als Software Tool Expert (m/w/d) im Team Operational Excellence gestaltest du gemeinsam mit dem OpEx-Projektmanager und den Fachbereichen Geschäftsprozesse im gesamten Unternehmen. Der Projektmanager steuert das Vorhaben. Du bringst von Anfang an die technische Perspektive ein und setzt die Lösung selbst um. Dafür konfigurierst du bestehende Anwendungen, entwickelst eigene Tools mit Low-Code-Plattformen und sorgst dafür, dass ERP-System und Fachanwendungen im Prozess zusammenspielen.</p><p style=\"text-align:justify;\"><br></p><h4><strong>What is your Day to Day Mission</strong></h4><ul><li><p>Du untersuchst mit dem OpEx-Projektmanager und den Anwendern, wie ein Prozes",
+      "id": "cdbfa7e74bda8540",
+      "location": "Gilching, Bayern, Germany",
+      "posted_at": "2026-12-14T21:31:23+00:00",
+      "raw_source_id": "",
+      "source": "Arbeitnow",
+      "tags": [
+        "Supply Chain"
+      ],
+      "title": "Software Tool Expert (m/f/d)",
+      "url": "https://www.arbeitnow.com/jobs/companies/quantum-systems-gmbh/software-tool-expert-gilching-63306"
+    },
+    {
+      "company": "DeepHealth",
+      "description": "<p style=\"text-align:start;\">Gleamer was co-founded in Paris in 2017 and builds AI solutions to transform radiology. Our mission is to advance medical imaging, bring precision medicine to the forefront of healthcare and make optimal care a reality for all. Our products help radiologists read X-ray, CT and MR exams faster and more accurately. They are developed in close collaboration with medical professionals to meet the highest standards of care and efficiency. Gleamer is now part of DeepHealth, the AI and digital health arm of RadNet, the largest outpatient imaging group in the US. Our AI runs in hospitals and imaging centers in Europe and the US.</p><p style=\"text-align:start;\">The team i",
+      "id": "d95c94dd952c5ba3",
+      "location": "Paris, Île-de-France, France",
+      "posted_at": "2026-12-14T21:31:20+00:00",
+      "raw_source_id": "",
+      "source": "Arbeitnow",
+      "tags": [
+        "Business and Product"
+      ],
+      "title": "Product Manager Intern X-Ray",
+      "url": "https://www.arbeitnow.fr/jobs/companies/deephealth/product-manager-intern-x-ray-paris-319226"
+    },
+    {
+      "company": "openai",
+      "description": "ABOUT THE ROLE OpenAI’s Delivery team builds and operates the software that rolls out product and infrastructure changes across hundreds of Kubernetes clusters around the world. Our goal is to make the safest path to production the fastest one. We’re building toward agentic delivery, where an agent can test a change in isolation, roll it out gradually, and use evidence from production to decide when to proceed, roll back, or ask for help. You bring deep, hands-on experience building and operating distributed systems at scale. You’re excited about AI engineering and constantly experimenting with new ways to build, test, and ship software with agents. What you might work on - Build and scale O",
+      "id": "fdc852aa7edd427d",
+      "location": "Not specified",
+      "posted_at": "2026-12-14T21:28:23.652000+00:00",
+      "raw_source_id": "e14fc37c-7ae5-4a6b-ba0d-a36860cf9bb2",
+      "source": "Ashby",
+      "tags": [
+        "FullTime"
+      ],
+      "title": "Software Engineer, Delivery / CD",
+      "url": "https://jobs.ashbyhq.com/openai/e14fc37c-7ae5-4a6b-ba0d-a36860cf9bb2"
+    },
+    {
+      "company": "databricks",
+      "description": "<p data-pm-slice=\"1 1 []\">MKTQ427R28</p> <p data-pm-slice=\"1 1 []\">Location: West Coast, United States</p> <p>As a Product Marketing Manager, you will own product marketing for Databricks' machine learning portfolio, covering the tools data scientists and ML engineers use to build, train, deploy, and govern ML models and AI systems. Reporting to the Senior Director of Product Marketing, you will set the strategy that builds practitioner interest, drives adoption, and creates pipeline.</p> <p>Partnering closely with product, engineering, sales, and marketing, you'll turn product innovation into clear narratives for developers and the teams that support them, along with compelling customer con",
+      "id": "d62a8ef2cfe6d07f",
+      "location": "West Coast - United States",
+      "posted_at": "2026-12-14T21:03:53+00:00",
+      "raw_source_id": "8984329002",
+      "source": "Greenhouse",
+      "tags": [
+        "Marketing"
+      ],
+      "title": "Product Marketing Manager, Machine Learning",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8984329002"
+    },
+    {
+      "company": "anthropic",
+      "description": "<div class=\"content-intro\"><h2><strong>About Anthropic</strong></h2> <p>Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems.</p></div><p>Anthropic is hiring a Senior Program Lead on our Talent Development &amp; Enablement team to build the experiences and tools that help employees thrive. You'll partner across the People team to think holistically about talent development across Anthropic, and you'll help people navigate how wo",
+      "id": "02324f3a94e490c2",
+      "location": "San Francisco, CA | New York City, NY",
+      "posted_at": "2026-12-14T20:53:01+00:00",
+      "raw_source_id": "5462987008",
+      "source": "Greenhouse",
+      "tags": [
+        "People"
+      ],
+      "title": "Senior Program Lead, People Experience & Enablement",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5462987008"
+    },
+    {
+      "company": "openai",
+      "description": "ABOUT THE TEAM The Model Serving Platform team builds the foundational infrastructure that powers AI inference across OpenAI's products, including ChatGPT, Codex, and the OpenAI API. Our mission is to make model serving exceptionally reliable, fast, and cost-efficient at scale. We own critical infrastructure spanning API services, model serving, request routing, capacity management, and GPU fleet efficiency. We are building a unified platform that abstracts away the complexity of managing model lifecycles, serving inference, and operating infrastructure, allowing product teams to focus on building transformative AI experiences. Our work sits at the intersection of large-scale distributed sys",
+      "id": "299cd116283b50bd",
+      "location": "Not specified",
+      "posted_at": "2026-12-14T20:44:20.042000+00:00",
+      "raw_source_id": "afbb911e-31db-4cfc-959a-87bbe8912f09",
+      "source": "Ashby",
+      "tags": [
+        "FullTime"
+      ],
+      "title": "Software Engineer, Model Serving Platform (Performance)",
+      "url": "https://jobs.ashbyhq.com/openai/afbb911e-31db-4cfc-959a-87bbe8912f09"
+    },
+    {
+      "company": "openai",
+      "description": "About the Role The SMB Commercial Sales team helps growing businesses adopt OpenAI’s products and translate emerging AI capabilities into meaningful business outcomes. We work with customers across industries and use cases, helping them evaluate, deploy, and expand their use of ChatGPT and the OpenAI API. As an Account Director focused on small and medium-sized businesses, you will own the customer relationship and commercial process from initial discovery through close and expansion. This is a fast-moving, high-ownership role that combines consultative selling, technical curiosity, and disciplined execution. You will work closely with Technical Success, Finance, Legal, Revenue Operations, a",
+      "id": "094a47e6873ef6a7",
+      "location": "Not specified",
+      "posted_at": "2026-12-14T20:38:36.918000+00:00",
+      "raw_source_id": "21a5e85b-631b-4afb-8bdf-3449ca9a6ddc",
+      "source": "Ashby",
+      "tags": [
+        "FullTime"
+      ],
+      "title": "Account Director, SMB",
+      "url": "https://jobs.ashbyhq.com/openai/21a5e85b-631b-4afb-8bdf-3449ca9a6ddc"
+    },
+    {
+      "company": "perplexity",
+      "description": "The Workplace Experience team powers and connects the workday for all Perplexity employees across our global offices. We are hospitality and experience-driven at the core. We are made up of People people, meaning that we love supporting each other and all of the People in our workplace. We take on the good and the bad with optimism and with a positive, kind approach to solving problems, dealing with the obstacles handed to us, and proactively creating good around us. We think about each moment through the lens of our colleagues (our customers) so that we can create thoughtful and memorable experiences no matter what task we have at hand. As our Program Manager, Onboarding & Learning Programs",
+      "id": "c88e98ee7f27b1aa",
+      "location": "Not specified",
+      "posted_at": "2026-12-14T20:24:36.237000+00:00",
+      "raw_source_id": "c7d42b93-1bf9-42bb-a659-1bfdcb4e749c",
+      "source": "Ashby",
+      "tags": [
+        "FullTime"
+      ],
+      "title": "Program Manager, Onboarding & Learning",
+      "url": "https://jobs.ashbyhq.com/Perplexity/c7d42b93-1bf9-42bb-a659-1bfdcb4e749c"
+    },
+    {
+      "company": "stripe",
+      "description": "<h2><strong>Who we are </strong></h2> <h3><strong>About Stripe</strong></h3> <p><span style=\"font-weight: 400;\">Stripe is a financial infrastructure platform for businesses. Millions of companies - from the world’s largest enterprises to the most ambitious startups - use Stripe to accept payments, grow their revenue, and accelerate new business opportunities. Our mission is to increase the GDP of the internet, and we have a staggering amount of work ahead. That means you have an unprecedented opportunity to put the global economy within everyone's reach while doing the most important work of your career.</span></p> <h3><strong>About the team</strong></h3> <p>The Finance &amp; Strategy team i",
+      "id": "2b31eece4a01792e",
+      "location": "SF, SEA, NYC, CHI",
+      "posted_at": "2026-12-14T20:09:16+00:00",
+      "raw_source_id": "8477964",
+      "source": "Greenhouse",
+      "tags": [
+        "6453 MaaS F&S"
+      ],
+      "title": "Finance & Strategy Analyst, Crypto",
+      "url": "https://stripe.com/jobs/search?gh_jid=8477964"
+    },
+    {
+      "company": "scaleai",
+      "description": "<p>At Scale, Security Foundations builds the paved road: the secure defaults every team builds on, so the easiest way to ship is also the secure one. We deploy AI agents into some of the most important parts of enterprises and governments, and every customer environment, model and agent we run sits on foundations we secure: cloud, identity, network, build and deploy pipelines, and the infrastructure our agents run on. We are looking for a Senior Engineering Manager to lead Security Foundations.</p> <p>&nbsp;</p> <p>How the group is organized as it grows is yours to shape. You'll report to the Head of Security and partner closely with platform, infrastructure, IT and product engineering, and ",
+      "id": "29fdcd5ec82b8f6b",
+      "location": "San Francisco, CA",
+      "posted_at": "2026-12-14T19:47:02+00:00",
+      "raw_source_id": "4764248005",
+      "source": "Greenhouse",
+      "tags": [
+        "Horizontals EPD"
+      ],
+      "title": "Senior Engineering Manager, Security Foundations",
+      "url": "https://job-boards.greenhouse.io/scaleai/jobs/4764248005"
+    },
+    {
+      "company": "TecTake",
+      "description": "tectake vertreibt Produkte rund um Haus, Garten, Freizeit und Sport über eigene Online-Shops und die großen Marktplätze in mehr als 14 Ländern. Ob ein Produkt gefunden wird, hängt heute nicht mehr nur von Suchmaschinen und Marktplatz-Algorithmen ab, sondern zunehmend auch von KI-Assistenten und KI-gestützten Suchlösungen. Dafür braucht es strukturierte, vollständige und mehrsprachige Produktdaten. Unser PIM und DAM bilden dafür die zentrale Grundlage. Um diese Systeme und die dahinterliegenden Prozesse weiterzuentwickeln und fit für die Zukunft zu machen, suchen wir dich!<br><br><h2><strong>Deine Rolle:</strong></h2><br><br>Du wirst Teil unseres Teams Business Applications & Platforms im Ber",
+      "id": "a9a51468b4ae090c",
+      "location": "Höchberg",
+      "posted_at": "2026-12-14T19:30:50+00:00",
+      "raw_source_id": "",
+      "source": "Arbeitnow",
+      "tags": [
+        "Data Engineer",
+        "Data Processing"
+      ],
+      "title": "Specialist (m/w/d) Product Information & Digital Asset Management",
+      "url": "https://www.arbeitnow.com/jobs/companies/tectake/specialist-product-information-digital-asset-management-hochberg-74407"
+    },
+    {
+      "company": "openai",
+      "description": "About the team OpenAI’s Forward Deployed Engineering (FDE) team for Physical Engineering partners with customers to turn research breakthroughs into production systems. Our customers design devices, manufacture products, and construct data centers. We operate at the intersection of customer delivery and core platform development. About the role As a Deployment Lead, you’ll lead some of OpenAI’s most strategic Physical AI engagements from the first executive conversation through production and adoption. You’ll work with executive sponsors to understand what they want to change, spend time with the people who do the work today, and partner with engineers to test what’s feasible. Alongside the ",
+      "id": "6791c443322541d4",
+      "location": "Not specified",
+      "posted_at": "2026-12-14T19:23:41.194000+00:00",
+      "raw_source_id": "29410903-8d6f-45d1-8434-5067ed3213d8",
+      "source": "Ashby",
+      "tags": [
+        "FullTime"
+      ],
+      "title": "Deployment Lead, Physical Engineering",
+      "url": "https://jobs.ashbyhq.com/openai/29410903-8d6f-45d1-8434-5067ed3213d8"
+    },
+    {
+      "company": "openai",
+      "description": "About the Team OpenAI’s Verticals teams set out to transform entire industries with AI. In the span of a year, AI has fundamentally changed how software gets built. Engineers can now delegate a project to an agent, give it occasional guidance, and review working software. Building Codex meant rethinking the development environment around that way of working. We see the same opportunity in other industries, such as law, financial services, and physical engineering. Each vertical operates much like a startup inside OpenAI. You’ll join a small founding team that owns the entire business. Together, you’ll decide which opportunities to pursue, what products to build, and how to bring them to mark",
+      "id": "fe5f1915ae528364",
+      "location": "Not specified",
+      "posted_at": "2026-12-14T19:22:59.016000+00:00",
+      "raw_source_id": "9e1a3c73-62bc-41b6-a485-7779dc8cc176",
+      "source": "Ashby",
+      "tags": [
+        "FullTime"
+      ],
+      "title": "Founding Engineer, Verticals",
+      "url": "https://jobs.ashbyhq.com/openai/9e1a3c73-62bc-41b6-a485-7779dc8cc176"
+    },
+    {
+      "company": "openai",
+      "description": "ABOUT THE TEAM OpenAI’s Forward Deployed Engineering (FDE) team builds with customers to bring frontier AI into production. Our Cyber FDE team partners with security and engineering teams that defend critical systems, from enterprise software to core infrastructure. We work closely with Product, Research, and Go-to-Market to adapt our products and models to customers’ most complex cybersecurity challenges. ABOUT THE ROLE As a founding Deployment Lead on our Cyber FDE team, you’ll help define our Cyber FDE strategy and lead some of OpenAI’s most strategic AI engagements from the first executive conversation through production and adoption. You’ll partner with customer security leaders, engine",
+      "id": "a377d3bb53c3524d",
+      "location": "Not specified",
+      "posted_at": "2026-12-14T19:22:01.426000+00:00",
+      "raw_source_id": "c9aff6b7-bded-405f-bd43-b12d24a35b7b",
+      "source": "Ashby",
+      "tags": [
+        "FullTime"
+      ],
+      "title": "Deployment Lead, Cyber",
+      "url": "https://jobs.ashbyhq.com/openai/c9aff6b7-bded-405f-bd43-b12d24a35b7b"
+    },
+    {
+      "company": "stripe",
+      "description": "<h1><strong>L4 Program Manager, Security Business Enablement</strong></h1> <h2><strong>Who we are</strong></h2> <h3><strong>About Stripe</strong></h3> <p>Stripe is a financial infrastructure platform for businesses. Millions of companies, from the world's largest enterprises to the most ambitious startups, use Stripe to accept payments, grow their revenue, and accelerate new business opportunities. Our mission is to increase the GDP of the internet, and we have a staggering amount of work ahead. That means you have an unprecedented opportunity to put the global economy within everyone's reach while doing the most important work of your career.</p> <h3><strong>About the team</strong></h3> <p>",
+      "id": "70e0153edc2cdc25",
+      "location": "US - remote",
+      "posted_at": "2026-12-14T19:14:14+00:00",
+      "raw_source_id": "8400818",
+      "source": "Greenhouse",
+      "tags": [
+        "9021 OpenRouter - Marketing"
+      ],
+      "title": "Program Manager, Security Business Enablement",
+      "url": "https://stripe.com/jobs/search?gh_jid=8400818"
+    },
+    {
+      "company": "databricks",
+      "description": "<p><strong>Req ID: FEQ427R403</strong></p> <p><strong>Location London, UK</strong></p> <p><strong>The Role</strong></p> <p>As a Solutions Architect, you will lead the technical strategy for your customers — owning architecture discussions, driving platform adoption, and serving as a trusted advisor to customer technical leads and architects. You combine deep technical expertise with strategic thinking to position Databricks as the foundation of your customers’ data and AI strategy. You are developing a technical specialisation (archetype) and are recognised within your team for depth in a specific domain.</p> <p><strong>The Impact You Will Have</strong></p> <ul> <li>Own the end-to-end techni",
+      "id": "5e45fad6d284714c",
+      "location": "London",
+      "posted_at": "2026-12-14T18:55:26+00:00",
+      "raw_source_id": "",
+      "source": "Arbeitnow",
+      "tags": [
+        "Field Engineering - Other"
+      ],
+      "title": "Solutions Architect (Media, Entertainment and Agencies) x2 New roles",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/databricks/solutions-architect-media-entertainment-and-agencies-x2-new-roles-london-311981"
+    },
+    {
+      "company": "databricks",
+      "description": "<p><strong>About the Team</strong></p> <p>The Forward Deployed Engineering (FDE) team is a highly specialized, customer-facing software engineering team at Databricks. We work with Databricks most strategic customers to design, build, and productionize first-of-their-kind data and AI solutions.&nbsp; This team is the right fit for you if you love working side-by-side with customers, collaborating with teammates, and pushing your curiosity across the latest trends in data, applications, and AI innovation.</p> <p><strong>Role Description</strong></p> <p>As a&nbsp;<strong>Forward Deployed Engineer (FDE)</strong>, you will embed directly with our most strategic customers to design and deliver cu",
+      "id": "5ed7c7a8ff5a0fb1",
+      "location": "London",
+      "posted_at": "2026-12-14T18:55:26+00:00",
+      "raw_source_id": "",
+      "source": "Arbeitnow",
+      "tags": [
+        "Professional Services Operations"
+      ],
+      "title": "Forward Deployed Engineer",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/databricks/forward-deployed-engineer-london-469925"
+    },
+    {
+      "company": "Skdse",
+      "description": "<div class=\"content-intro\"><p><span style=\"font-size: 12pt; font-family: helvetica, arial, sans-serif;\">At Stark, we forge the future of European and national security through cutting-edge, AI-driven technology and unmatched engineering precision. As a premier defence technology company, our mission is clear: to equip NATO Allies and their partners &nbsp;with next-generation autonomous defence platforms and advanced AI-driven software built to perform in the world’s most demanding environments.</span></p> <p><span style=\"font-size: 12pt; font-family: helvetica, arial, sans-serif;\">We believe that true security stems from relentless innovation. By combining elite engineering talent with agile",
+      "id": "226c967ca6b6a185",
+      "location": "Munich, Bavaria",
+      "posted_at": "2026-12-14T18:55:22+00:00",
+      "raw_source_id": "",
+      "source": "Arbeitnow",
+      "tags": [
+        "Payload Integration"
+      ],
+      "title": "Senior Embedded Software Engineer (All genders)",
+      "url": "https://www.arbeitnow.com/jobs/companies/skdse/senior-embedded-software-engineer-all-genders-munich-bavaria-437920"
+    },
+    {
+      "company": "Skdse",
+      "description": "<div class=\"content-intro\"><p><span style=\"font-size: 12pt; font-family: helvetica, arial, sans-serif;\">At Stark, we forge the future of European and national security through cutting-edge, AI-driven technology and unmatched engineering precision. As a premier defence technology company, our mission is clear: to equip NATO Allies and their partners &nbsp;with next-generation autonomous defence platforms and advanced AI-driven software built to perform in the world’s most demanding environments.</span></p> <p><span style=\"font-size: 12pt; font-family: helvetica, arial, sans-serif;\">We believe that true security stems from relentless innovation. By combining elite engineering talent with agile",
+      "id": "150f67f03b6f6291",
+      "location": "Berlin; Munich, Bavaria",
+      "posted_at": "2026-12-14T18:55:22+00:00",
+      "raw_source_id": "",
+      "source": "Arbeitnow",
+      "tags": [
+        "Perception & AI"
+      ],
+      "title": "(Senior) Robotics Software Engineer (All genders)",
+      "url": "https://www.arbeitnow.com/jobs/companies/skdse/senior-robotics-software-engineer-all-genders-berlin-munich-bavaria-28299"
+    },
+    {
+      "company": "wppmedia",
+      "description": "<div class=\"content-intro\"><p><strong>About WPP Media</strong></p> <p>WPP is the trusted growth partner for the world’s leading brands. With exceptional talent, trusted data and intelligence, and world-class partnerships – all united by our pioneering agentic marketing platform, WPP Open – we help clients navigate change, capture opportunity, and deliver transformational growth. </p> <p>WPP Media is WPP's AI-driven media operating unit, bringing together media, data, and partnerships to deliver creative personalisation at scale. Connected through WPP Open and powered by Open Intelligence, clients see exactly where, how, and why their media investment is working.</p> <p>For more information, ",
+      "id": "4d103e1bc571468c",
+      "location": "London",
+      "posted_at": "2026-12-14T18:55:20+00:00",
+      "raw_source_id": "",
+      "source": "Arbeitnow",
+      "tags": [
+        "Technology & Data"
+      ],
+      "title": "Director, Data Science and Solutions, UK",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/wppmedia/director-data-science-and-solutions-uk-london-297053"
+    },
+    {
+      "company": "Joko",
+      "description": "<p style=\"min-height:1.5em\">At Joko, our mission is to help consumers save time and money when shopping online or in-store. <br /><br />Founded in Paris, Joko is a tech company and certified B Corp with over 130 talents across Paris, Barcelona, and New York (and beyond). More than 7 million users already save money every day at 10,000+ merchants with Joko. <br /><br />From cashback and automatic coupons to price alerts, we've kept expanding our products to make shopping smarter. Today, Joko is an AI shopping app: with Juno, our shopping assistant, users can find the right product at the best price in only a few seconds, with recommendations that get sharper the more they use it.<br /><br />H",
+      "id": "8876a7270552840b",
+      "location": "Paris",
+      "posted_at": "2026-12-14T18:40:16+00:00",
+      "raw_source_id": "",
+      "source": "Arbeitnow",
+      "tags": [
+        "Engineering"
+      ],
+      "title": "Security Engineer",
+      "url": "https://www.arbeitnow.fr/jobs/companies/joko/security-engineer-paris-357931"
+    },
+    {
+      "company": "Clickup",
+      "description": "<p style=\"min-height:1.5em\">At ClickUp, we're building the future of work: the first truly converged AI workspace unifying tasks, docs, chat, calendar, and enterprise search, all supercharged by context-driven AI. We are an AI-native company. Every team member is expected to leverage AI daily, and we evaluate AI fluency as part of our hiring process. Join us and help redefine what's possible. 🚀</p><p style=\"min-height:1.5em\"></p><p style=\"min-height:1.5em\"><strong>The role</strong></p><p style=\"min-height:1.5em\">ClickUp's Cloud Platform team builds scalable, secure, and cost-efficient AWS infrastructure, with a heavy focus on Amazon EKS, that stays ahead of product and enterprise growth. Our",
+      "id": "beebd68227aaa875",
+      "location": "United Kingdom",
+      "posted_at": "2026-12-14T18:40:15+00:00",
+      "raw_source_id": "",
+      "source": "Arbeitnow",
+      "tags": [
+        "Engineering"
+      ],
+      "title": "Senior Backend Engineer, Cloud Platform",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/clickup/senior-backend-engineer-cloud-platform-united-kingdom-299336"
+    },
+    {
+      "company": "Quantum",
+      "description": "<p style=\"min-height:1.5em\"><strong>Our Company<br /></strong>At Quantum, we connect brands with the right people at the right moment, wherever the decision happens.</p><p style=\"min-height:1.5em\"></p><p style=\"min-height:1.5em\">We do it by understanding intent better than anyone else and building audiences that come back to us direct. Our growth is driven by data-driven affiliate marketing built for performance from day one. Every campaign is measurable, optimised in real time and designed to scale.</p><p style=\"min-height:1.5em\"></p><p style=\"min-height:1.5em\">With in-house tech, full-stack analytics and a compliance-first mindset, we give our partners an edge in regulated and high-growth ",
+      "id": "3f43b8b0b5edfac2",
+      "location": "London",
+      "posted_at": "2026-12-14T18:40:14+00:00",
+      "raw_source_id": "",
+      "source": "Arbeitnow",
+      "tags": [
+        "Technology"
+      ],
+      "title": "Head of Data Engineering",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/quantum/head-of-data-engineering-london-275389"
+    },
+    {
+      "company": "Quantum",
+      "description": "<p style=\"min-height:1.5em\"><strong>Our Company<br /></strong>At Quantum, we connect brands with the right people at the right moment, wherever the decision happens.</p><p style=\"min-height:1.5em\"></p><p style=\"min-height:1.5em\">We do it by understanding intent better than anyone else and building audiences that come back to us direct. Our growth is driven by data-driven affiliate marketing built for performance from day one. Every campaign is measurable, optimised in real time and designed to scale.</p><p style=\"min-height:1.5em\"></p><p style=\"min-height:1.5em\">With in-house tech, full-stack analytics and a compliance-first mindset, we give our partners an edge in regulated and high-growth ",
+      "id": "d5ad4deb92296180",
+      "location": "London",
+      "posted_at": "2026-12-14T18:40:14+00:00",
+      "raw_source_id": "",
+      "source": "Arbeitnow",
+      "tags": [
+        "Technology"
+      ],
+      "title": "Data Engineer",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/quantum/data-engineer-london-14563"
+    },
+    {
+      "company": "Panteia B.V.",
+      "description": "<h4><strong>Wie zijn wij?</strong></h4><p class=\"MsoNormal\">Panteia is een gerenommeerd onderzoeks- en adviesbureau. Met onafhankelijk onderzoek en advies ondersteunen wij overheden, brancheorganisaties en bedrijven in binnen- en buitenland. Wij combineren inhoudelijke kennis met onderzoeks- en data-expertise. </p><p class=\"MsoNormal\">Zo leveren we onderzoek op maat dat bijdraagt aan beter beleid en brede welvaart.</p><p class=\"MsoNormal\">Onze medewerkers staan midden in de samenleving en zijn professioneel, gedreven en betrokken bij hun vak.</p><p style=\"min-height: 1.7em;\"></p><p>Bij Panteia en zusterbedrijf RevNext werken we onder meer met data over transport en logistiek. Voor het werken",
+      "id": "90f5248dafc5d508",
+      "location": "Zoetermeer, Zuid-Holland, Nederland",
+      "posted_at": "2026-12-14T18:31:27+00:00",
+      "raw_source_id": "",
+      "source": "Arbeitnow",
+      "tags": [
+        "Data"
+      ],
+      "title": "Data Engineer (medior)",
+      "url": "https://www.arbeitnow.nl/jobs/companies/panteia-bv/data-engineer-medior-zoetermeer-431223"
+    },
+    {
+      "company": "Workmotion",
+      "description": "<p><strong>Contract type:</strong> Full-time<br><strong>Salary:</strong> <em>Starting from €75,000 per annum gross, subject to location, skills and experience</em></p><h2>Not Your Typical Workplace…</h2><p><strong>Tired of the 9-to-5 grind?</strong> Imagine a world without borders, where opportunities are endless. <strong>That's the future of work, and what we are building at WorkMotion.</strong> Our remote-first team spans across the world, helping companies hire, onboard, and manage talent internationally through smart, flexible workforce solutions. Fast-paced, people-driven, and globally connected — we empower businesses to build teams without borders.</p><h2>More Than a Role</h2><p>We do",
+      "id": "b7cbc26518de3f62",
+      "location": "Germany",
+      "posted_at": "2026-12-14T18:20:08+00:00",
+      "raw_source_id": "",
+      "source": "Arbeitnow",
+      "tags": [
+        "Engineering",
+        "Internet",
+        "Remote"
+      ],
+      "title": "Engineering Manager, Enterprise Delivery",
+      "url": "https://www.arbeitnow.com/jobs/companies/workmotion/remote-engineering-manager-enterprise-delivery-germany-48833"
+    },
+    {
+      "company": "anthropic",
+      "description": "<div class=\"content-intro\"><h2><strong>About Anthropic</strong></h2> <p>Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems.</p></div><h2><strong>About the role</strong></h2> <p>GTM Strategy and Operations, Frontier owns how Anthropic's research reaches the market commercially. Within the team, Market Intelligence drives Anthropic’s read on key opportunities, where customers are adopting intelligence, and how to drive adoption.",
+      "id": "6d9ba45c077959de",
+      "location": "San Francisco, CA | New York City, NY",
+      "posted_at": "2026-12-14T18:15:05+00:00",
+      "raw_source_id": "5506708008",
+      "source": "Greenhouse",
+      "tags": [
+        "Sales"
+      ],
+      "title": "GTM Strategy & Ops, Frontier - Market Intelligence",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5506708008"
+    },
+    {
+      "company": "PROSTAFF Schweiz GmbH",
+      "description": "<p>Für unseren Kunden aus der Bankenbranche suchen wir einen erfahrenen Software Engineer zur Unterstützung eines strategischen Front-to-Back-Reporting-Projekts im Bereich Institutional Clients.</p> <p>Im Fokus steht die Weiterentwicklung eines auf F# und .NET basierenden Client Report Service, der Finanzdaten über GraphQL abruft, verarbeitet und für die automatisierte Berichterstattung institutioneller Kunden bereitstellt.</p> <ul> <li><p>Entwicklung, Wartung und Erweiterung von Backend-Services und Reporting-Modulen im .NET-Umfeld</p> </li> <li><p>Integration und Abfrage von GraphQL APIs sowie Verarbeitung und Aggregation von Finanzdaten</p> </li> <li><p>Entwicklung von Reporting-Lösungen ",
+      "id": "f2379f3264723cea",
+      "location": "Zürich",
+      "posted_at": "2026-12-14T17:30:58+00:00",
+      "raw_source_id": "",
+      "source": "Arbeitnow",
+      "tags": [
+        "Software Development"
+      ],
+      "title": "Software Engineer .NET (F#/C#) – GraphQL & Client Reporting",
+      "url": "https://www.arbeitnow.ch/jobs/companies/prostaff-schweiz-gmbh/software-engineer-net-f-c-graphql-client-reporting-zurich-388237"
+    },
+    {
+      "company": "stripe",
+      "description": "<h2><strong>Who we are </strong></h2> <h3><strong>About Stripe</strong></h3> <p><span style=\"font-weight: 400;\">Stripe is a financial infrastructure platform for businesses. Millions of companies - from the world’s largest enterprises to the most ambitious startups - use Stripe to accept payments, grow their revenue, and accelerate new business opportunities. Our mission is to increase the GDP of the internet, and we have a staggering amount of work ahead. That means you have an unprecedented opportunity to put the global economy within everyone's reach while doing the most important work of your career.</span></p> <h3><strong>About the team</strong></h3> <p>We are passionate about startups’",
+      "id": "55fd20f88cb45bef",
+      "location": "London",
+      "posted_at": "2026-12-14T17:06:02+00:00",
+      "raw_source_id": "8437830",
+      "source": "Greenhouse",
+      "tags": [
+        "1180 GEO Sales HQ (EMEA)"
+      ],
+      "title": "Head of Startup & Investor Partnership, EMEA",
+      "url": "https://stripe.com/jobs/search?gh_jid=8437830"
+    },
+    {
+      "company": "advanced engineering GmbH",
+      "description": "<p>Munich · Full-time · Permanent position with advanced engineering GmbH</p><h2>About the role</h2><p>For a client in the automotive industry in Munich, we are looking for an AI engineer who thinks like a founder. The client's innovation unit runs an AI platform that collects ideas from across the company. The next step is a multi-agent system that takes each idea further, through evaluation, market and competitive analysis and a business case, until it becomes a validated venture. You would build this system and work closely with the people who use it. This is not a pure LLM development role. It sits at the intersection of agentic AI, business model innovation and venture building.</p><h2>",
+      "id": "1af80350c42fc1ee",
+      "location": "Munich",
+      "posted_at": "2026-12-14T17:00:52+00:00",
+      "raw_source_id": "",
+      "source": "Arbeitnow",
+      "tags": [
+        "Data Scientist"
+      ],
+      "title": "Forward Deployed AI Engineer (m/f/d) – Multi-Agent Systems & AI Venture Building",
+      "url": "https://www.arbeitnow.com/jobs/companies/advanced-engineering-gmbh/forward-deployed-ai-engineer-multi-agent-systems-ai-venture-building-munich-491290"
+    },
+    {
+      "company": "openai",
+      "description": "About the team OpenAI’s Forward Deployed Engineering team partners with customers to turn research breakthroughs into production systems. Our Physical Engineering team focuses on how engineers design and test physical products, from mechanical parts to printed circuit boards. About the role Forward Deployed Engineers (FDEs) lead complex, end-to-end deployments of frontier models alongside OpenAI’s most strategic customers. You’ll own discovery, technical scoping, system design, implementation, and production rollout. In Physical Engineering, you’ll work directly with customer engineering teams, domain experts, and software partners to bring AI into the tools engineers use to design and test ",
+      "id": "37cfebee8632e663",
+      "location": "Not specified",
+      "posted_at": "2026-12-14T16:42:04.222000+00:00",
+      "raw_source_id": "e0064896-6918-4b6c-8e85-13f13fecbde8",
+      "source": "Ashby",
+      "tags": [
+        "FullTime"
+      ],
+      "title": "Forward Deployed Engineer (FDE), Physical Engineering - SF",
+      "url": "https://jobs.ashbyhq.com/openai/e0064896-6918-4b6c-8e85-13f13fecbde8"
+    },
+    {
+      "company": "openai",
+      "description": "About the team OpenAI’s Forward Deployed Engineering team partners with customers to turn research breakthroughs into production systems. Our Physical Engineering team focuses on how engineers design and test physical products, from mechanical parts to printed circuit boards. About the role Forward Deployed Engineers (FDEs) lead complex, end-to-end deployments of frontier models alongside OpenAI’s most strategic customers. You’ll own discovery, technical scoping, system design, implementation, and production rollout. In Physical Engineering, you’ll work directly with customer engineering teams, domain experts, and software partners to bring AI into the tools engineers use to design and test ",
+      "id": "74100ec949f584db",
+      "location": "Not specified",
+      "posted_at": "2026-12-14T16:41:49.336000+00:00",
+      "raw_source_id": "d2389bb3-5c37-46cb-b171-855193b7f149",
+      "source": "Ashby",
+      "tags": [
+        "FullTime"
+      ],
+      "title": "Forward Deployed Engineer (FDE), Physical Engineering - NYC",
+      "url": "https://jobs.ashbyhq.com/openai/d2389bb3-5c37-46cb-b171-855193b7f149"
+    },
+    {
+      "company": "openai",
+      "description": "About the Team People Innovation Labs is an engineering, product, and design team within OpenAI’s People organization. We build software and AI agents that help OpenAI hire, develop, and support its people. Our products include OpenHouse, our internal knowledge and workflow platform, and the tools our recruiting teams use every day. About the Role We’re looking for a Data Engineer to build the People data warehouse in Databricks. You’ll bring data from our systems of record into a common set of trusted datasets that power employee-facing products like OpenHouse and help People Analytics answer questions about how our organization is growing. You’ll work alongside other data engineers, produc",
+      "id": "2ade993a81023575",
+      "location": "Not specified",
+      "posted_at": "2026-12-14T16:37:11.386000+00:00",
+      "raw_source_id": "6fd4c9f4-2599-4017-aed6-de901c9b1a62",
+      "source": "Ashby",
+      "tags": [
+        "FullTime"
+      ],
+      "title": "Data Engineer, People Innovation Labs",
+      "url": "https://jobs.ashbyhq.com/openai/6fd4c9f4-2599-4017-aed6-de901c9b1a62"
+    },
+    {
+      "company": "figma",
+      "description": "<div class=\"content-intro\"><p>Figma is growing our team of passionate creatives and builders on a mission to make design accessible to all. Figma’s platform helps teams bring ideas to life—whether you're brainstorming, creating a prototype, translating designs into code, or iterating with AI. From idea to product, Figma empowers teams to streamline workflows, move faster, and work together in real time from anywhere in the world. If you're excited to shape the future of design and collaboration, join us!</p></div><div class=\"section page-centered\"> <p>Figma is looking for a Senior Manager, Technical Revenue Accounting to lead and build our international revenue recognition team, starting wit",
+      "id": "2bd147d981924893",
+      "location": "Dublin, Ireland",
+      "posted_at": "2026-12-14T16:34:54+00:00",
+      "raw_source_id": "6288373004",
+      "source": "Greenhouse",
+      "tags": [
+        "Business Operations"
+      ],
+      "title": "Senior Manager, Technical Revenue Accounting (Dublin, Ireland)",
+      "url": "https://boards.greenhouse.io/figma/jobs/6288373004?gh_jid=6288373004"
+    },
+    {
+      "company": "Power-Korn GmbH",
+      "description": "<h2>Über uns</h2><p>Die Power-Korn GmbH sitzt in Siegburg, zwischen Köln und Bonn. Wir bauen Datenplattformen mit Microsoft Fabric und entwickeln mit B1Hub ein eigenes Produkt: eine Analyseplattform für SAP Business One. Wir arbeiten gemeinsam im Büro in Siegburg. Bei uns verantwortest du Datenplattformen von der Architektur bis zum Betrieb, mit direktem Draht zum Kunden und zur Geschäftsführung.</p><h2>Aufgaben</h2><p><strong>Deine Aufgaben</strong></p><ul><li><p><strong>Architektur von Datenplattformen</strong><br>Du entwirfst Plattformen in Microsoft Fabric mit Lakehouse, Warehouse und OneLake.</p></li><li><p><strong>Aufbau von Datenstrecken</strong><br>Du bringst Daten aus den Quellsyste",
+      "id": "c257b3688362b0c8",
+      "location": "Siegburg",
+      "posted_at": "2026-12-14T16:31:03+00:00",
+      "raw_source_id": "",
+      "source": "Arbeitnow",
+      "tags": [
+        "Data Engineer",
+        "Data Processing"
+      ],
+      "title": "Senior Data Engineer Microsoft Fabric (m/w/d)",
+      "url": "https://www.arbeitnow.com/jobs/companies/power-korn-gmbh/senior-data-engineer-microsoft-fabric-siegburg-386868"
+    },
+    {
+      "company": "figma",
+      "description": "<div class=\"content-intro\"><p>Figma is growing our team of passionate creatives and builders on a mission to make design accessible to all. Figma’s platform helps teams bring ideas to life—whether you're brainstorming, creating a prototype, translating designs into code, or iterating with AI. From idea to product, Figma empowers teams to streamline workflows, move faster, and work together in real time from anywhere in the world. If you're excited to shape the future of design and collaboration, join us!</p></div><p>We are looking for an Expansion Account Executive who is excited to help creative teams explore what's possible with generative AI. Figma Weave is a startup within Figma, and you",
+      "id": "a9ae7ffb026aec68",
+      "location": "New York, NY • United States",
+      "posted_at": "2026-12-14T16:04:02+00:00",
+      "raw_source_id": "6288746004",
+      "source": "Greenhouse",
+      "tags": [
+        "Figma Weave"
+      ],
+      "title": "Senior Account Executive, Expansion - Figma Weave (New York, United States)",
+      "url": "https://boards.greenhouse.io/figma/jobs/6288746004?gh_jid=6288746004"
+    },
+    {
+      "company": "openai",
+      "description": "About the Team The User Operations team is central to ensuring that our customers' experience with our products is nothing short of exceptional. We resolve complex issues, provide technical guidance, and support customers in maximizing value and adoption from deploying our products. We work closely with Sales, Technical Success, Product, Engineering and others to deliver the best possible experience to our customers at scale. OpenAI's customers represent a range of diverse backgrounds and maturity, from early-stage startups to established global enterprises. Given OpenAI’s already breakneck shipping cadence – and the expectation that it will only accelerate – our ability to architect scalabl",
+      "id": "92913d5ac6a49f8b",
+      "location": "Not specified",
+      "posted_at": "2026-12-14T16:01:40.221000+00:00",
+      "raw_source_id": "0da7a34f-b2c8-40ec-8dbf-2063842d458b",
+      "source": "Ashby",
+      "tags": [
+        "FullTime"
+      ],
+      "title": "Support Systems Architect",
+      "url": "https://jobs.ashbyhq.com/openai/0da7a34f-b2c8-40ec-8dbf-2063842d458b"
+    },
+    {
+      "company": "Cyrus Digital GmbH",
+      "description": "<p><strong>AI Software Engineer (m/w/d)</strong></p><p><strong>Bis zu 10.000 € OTE</strong></p><p>Du liebst AI, baust schon heute eigene Workflows, Automationen oder kleine Applikationen und suchst einen Ort, an dem du dich in diesem Bereich voll entfalten kannst? Dann bist du bei uns richtig. Bei uns baust du Tools, die verändern, wie Menschen im Marketing arbeiten.</p><p>Cyrus Digital ist eine Boutique-Agentur für Performance Marketing im E-Commerce. Wir betreuen renommierte D2C-Brands, darunter Luxusbetten24, Pammys, Freiluftkind und viele mehr. Ein großer Teil unserer Arbeit läuft bereits über einen eigenen Stack an AI-Tools, die wir selbst entwickelt haben und täglich einsetzen. Jetzt s",
+      "id": "d7f4e9a2362b4365",
+      "location": "Munich",
+      "posted_at": "2026-12-14T16:00:52+00:00",
+      "raw_source_id": "",
+      "source": "Arbeitnow",
+      "tags": [
+        "Data Scientist"
+      ],
+      "title": "AI Software Engineer (m/w/d)",
+      "url": "https://www.arbeitnow.com/jobs/companies/cyrus-digital-gmbh/ai-software-engineer-munich-54036"
+    },
+    {
+      "company": "databricks",
+      "description": "<p><strong>FEQ427R263</strong></p> <p><strong>Solutions Architect UAE</strong></p> <p><strong>The Role</strong></p> <p>As a Solutions Architect, you will lead the technical strategy for your customers — owning architecture discussions, driving platform adoption, and serving as a trusted advisor to customer technical leads and architects. You combine deep technical expertise with strategic thinking to position Databricks as the foundation of your customers’ data and AI strategy. You are developing a technical specialization (archetype) and are recognized within your team for depth in a specific domain.</p> <p><strong>The Impact You Will Have</strong></p> <ul> <li>Own the end-to-end technical ",
+      "id": "4985d67c49c22517",
+      "location": "Dubai, United Arab Emirates",
+      "posted_at": "2026-12-14T16:00:33+00:00",
+      "raw_source_id": "8976028002",
+      "source": "Greenhouse",
+      "tags": [
+        "Field Engineering - Other"
+      ],
+      "title": "Solutions Architect UAE",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8976028002"
+    },
+    {
+      "company": "figma",
+      "description": "<div class=\"content-intro\"><p>Figma is growing our team of passionate creatives and builders on a mission to make design accessible to all. Figma’s platform helps teams bring ideas to life—whether you're brainstorming, creating a prototype, translating designs into code, or iterating with AI. From idea to product, Figma empowers teams to streamline workflows, move faster, and work together in real time from anywhere in the world. If you're excited to shape the future of design and collaboration, join us!</p></div><p>This role requires someone who can drive outsized impact as we scale toward more automated and AI-enabled financial planning, forecasting and reporting. We're looking for a build",
+      "id": "1227348958726bae",
+      "location": "San Francisco, CA • New York, NY • United States",
+      "posted_at": "2026-12-14T16:00:08+00:00",
+      "raw_source_id": "6283943004",
+      "source": "Greenhouse",
+      "tags": [
+        "Business Operations"
+      ],
+      "title": "AI Engineer",
+      "url": "https://boards.greenhouse.io/figma/jobs/6283943004?gh_jid=6283943004"
+    },
+    {
+      "company": "databricks",
+      "description": "<p><strong>About the Team</strong></p> <p>The Forward Deployed Engineering (FDE) team is a highly specialized, customer-facing software engineering team at Databricks. We work with Databricks most strategic customers to design, build, and productionize first-of-their-kind data and AI solutions.&nbsp; This team is the right fit for you if you love working side-by-side with customers, collaborating with teammates, and pushing your curiosity across the latest trends in data, applications, and AI innovation.</p> <p><strong>Role Description</strong></p> <p>As a&nbsp;<strong>Forward Deployed Engineer (FDE)</strong>, you will embed directly with our most strategic customers to design and deliver cu",
+      "id": "05a7f80f78451093",
+      "location": "London, United Kingdom",
+      "posted_at": "2026-12-14T15:58:57+00:00",
+      "raw_source_id": "8969769002",
+      "source": "Greenhouse",
+      "tags": [
+        "Professional Services Operations"
+      ],
+      "title": "Forward Deployed Engineer",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8969769002"
+    },
+    {
+      "company": "chainguard",
+      "description": "<div class=\"content-intro\"><p>Chainguard is the trusted source for open source. By delivering hardened, secure, and production-ready builds of all the open source software engineers and AI agents rely on, Chainguard helps organizations build faster, stay compliant, and eliminate risk.&nbsp;<br><br>Our customers include Fortune 500 enterprises and global industry leaders, including Anduril, Canva, Fortinet, Hewlett Packard Enterprise, OpenAI, Snap Inc., and Snowflake. <br><br>Chainguard is venture-backed by leading investors, including Amplify, IVP, Kleiner Perkins, Lightspeed Venture Partners, Mantis VC, Redpoint Ventures, Sequoia Capital, and Spark Capital.</p></div><p><strong>Principal Pro",
+      "id": "85af6475df679d82",
+      "location": "Remote",
+      "posted_at": "2026-12-14T15:55:24+00:00",
+      "raw_source_id": "",
+      "source": "Arbeitnow",
+      "tags": [
+        "Product Security"
+      ],
+      "title": "Principal Product Security Engineer",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/chainguard/principal-product-security-engineer-151748"
+    },
+    {
+      "company": "HyPlus Technology GmbH",
+      "description": "<p style=\"text-align:start;\"><strong>Über uns:</strong></p><p>HyPlus ist Dein Wegbegleiter im digitalen Wandel. Gemeinsam mit unseren Kund:innen entwickeln wir strukturiert, partnerschaftlich und mit klarem Fokus auf nachhaltigen Mehrwert, deren digitale DNA. Wir begleiten Unternehmen von der Anforderungsanalyse über Architektur, Softwareentwicklung und Implementierung bis hin zum Betrieb. Mit rund 800 Kolleg:innen in Deutschland, Polen, Litauen, Rumänien und Indien verbinden wir technologische Exzellenz mit Branchenkompetenz in Automotive, Handel, Banken & Versicherungen sowie dem öffentlichen Sektor.</p><p style=\"min-height: 1.7em;\"></p><p>Wir begrüßen Bewerberinnen und Bewerber, die sich ",
+      "id": "9dd95ca72b37813e",
+      "location": "Ratingen, Nordrhein-Westfalen, Germany",
+      "posted_at": "2026-12-14T15:51:32+00:00",
+      "raw_source_id": "",
+      "source": "Arbeitnow",
+      "tags": [
+        "HyPlus Solutions"
+      ],
+      "title": "Senior Data Engineer (m/w/d)",
+      "url": "https://www.arbeitnow.com/jobs/companies/hyplus-technology-gmbh/senior-data-engineer-ratingen-63695"
+    },
+    {
+      "company": "HyPlus Technology GmbH",
+      "description": "<p style=\"text-align:start;\"><strong>Über uns:</strong></p><p>HyPlus ist Dein Wegbegleiter im digitalen Wandel. Gemeinsam mit unseren Kund:innen entwickeln wir strukturiert, partnerschaftlich und mit klarem Fokus auf nachhaltigen Mehrwert, deren digitale DNA. Wir begleiten Unternehmen von der Anforderungsanalyse über Architektur, Softwareentwicklung und Implementierung bis hin zum Betrieb. Mit rund 800 Kolleg:innen in Deutschland, Polen, Litauen, Rumänien und Indien verbinden wir technologische Exzellenz mit Branchenkompetenz in Automotive, Handel, Banken & Versicherungen sowie dem öffentlichen Sektor.</p><p style=\"min-height: 1.7em;\"></p><p>Wir begrüßen Bewerberinnen und Bewerber, die sich ",
+      "id": "64bdaab6cbe81669",
+      "location": "Ratingen, Nordrhein-Westfalen, Germany",
+      "posted_at": "2026-12-14T15:51:32+00:00",
+      "raw_source_id": "",
+      "source": "Arbeitnow",
+      "tags": [
+        "HyPlus Solutions"
+      ],
+      "title": "Data Engineer (m/w/d)",
+      "url": "https://www.arbeitnow.com/jobs/companies/hyplus-technology-gmbh/data-engineer-ratingen-276326"
+    },
+    {
+      "company": "Trainline",
+      "description": "<p style=\"min-height:1.5em\"><strong>About us</strong></p><p style=\"min-height:1.5em\">At Trainline, our purpose is to <a target=\"_blank\" rel=\"noopener noreferrer nofollow\" href=\"https://www.thetrainline.com/terms/sustainability-faqs\">empower greener travel choices, connecting people and places.</a> Trainline enables millions of travellers to find and book the best value tickets across carriers, fares, and journey options through our highly rated mobile app, website, and B2B partner channels. </p><p style=\"min-height:1.5em\"><strong>Great journeys start with Trainline 🚄 </strong></p><p style=\"min-height:1.5em\">We’re Europe’s leading independent rail platform, helping millions of travellers find",
+      "id": "36af7866f2fe6cea",
+      "location": "London",
+      "posted_at": "2026-12-14T15:40:11+00:00",
+      "raw_source_id": "",
+      "source": "Arbeitnow",
+      "tags": [
+        "Technology"
+      ],
+      "title": "Data Scientist",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/trainline/data-scientist-london-156368"
+    },
+    {
+      "company": "anthropic",
+      "description": "<div class=\"content-intro\"><h2><strong>About Anthropic</strong></h2> <p>Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems.</p></div><h2><strong>About the role</strong></h2> <p>We're looking for a Research Engineer to help make Claude better at complex work. This kind of work rarely has one right answer. It takes judgment, creativity and careful evaluation.</p> <p>You'll work on that problem across research and engineering. Yo",
+      "id": "beb9b29061d1d234",
+      "location": "San Francisco, CA",
+      "posted_at": "2026-12-14T14:59:08+00:00",
+      "raw_source_id": "5509744008",
+      "source": "Greenhouse",
+      "tags": [
+        "AI Research & Engineering"
+      ],
+      "title": "Staff+ Research Engineer, RL Data",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5509744008"
+    },
+    {
+      "company": "stripe",
+      "description": "<h2><strong>Who we are </strong></h2> <h3><strong>About OpenRouter</strong></h3> <p>OpenRouter is the open AI routing and infrastructure layer that enterprises use to access, manage, and optimize the best large language models across providers—without lock-in, capacity constraints, or unnecessary cost. We power some of the most advanced AI teams in the world by giving them the flexibility to move fast, scale confidently, and stay future-proof as models evolve.</p> <p>As enterprise adoption of AI accelerates, OpenRouter sits at the center of how organizations operationalize LLMs across research, product, and production workloads.</p> <h3><strong>About the team</strong></h3> <p>As our Product ",
+      "id": "3f002efa83b9fad6",
+      "location": "SF, NY, Seattle, Remote",
+      "posted_at": "2026-12-14T14:35:26+00:00",
+      "raw_source_id": "8445166",
+      "source": "Greenhouse",
+      "tags": [
+        "2311 Marketing - AMER"
+      ],
+      "title": "OpenRouter Enterprise Product Marketing Manager",
+      "url": "https://stripe.com/jobs/search?gh_jid=8445166"
+    },
+    {
+      "company": "stripe",
+      "description": "<h2><strong>Who we are </strong></h2> <h3><strong>About OpenRouter</strong></h3> <p>OpenRouter is the open AI routing and infrastructure layer that enterprises use to access, manage, and optimize the best large language models across providers—without lock-in, capacity constraints, or unnecessary cost. We power some of the most advanced AI teams in the world by giving them the flexibility to move fast, scale confidently, and stay future-proof as models evolve.</p> <p>As enterprise adoption of AI accelerates, OpenRouter sits at the center of how organizations operationalize LLMs across research, product, and production workloads.</p> <h3><strong>About the team</strong></h3> <p>As our Product ",
+      "id": "1cf392ccc3b1eaf5",
+      "location": "SF, NYC, Seattle, Remote",
+      "posted_at": "2026-12-14T14:30:37+00:00",
+      "raw_source_id": "8445145",
+      "source": "Greenhouse",
+      "tags": [
+        "2312 Marketing - EMEA"
+      ],
+      "title": "OpenRouter Developer Product Marketing Manager",
+      "url": "https://stripe.com/jobs/search?gh_jid=8445145"
+    },
+    {
+      "company": "Wavestone Germany AG",
+      "description": "Für ein spannendes Projekt bei unserem Kunden in Zürich (Remote-Anteil nur innerhalb der Schweiz möglich) suchen wir einen Senior Data Analyst / Data Engineer (m/w/d) - Banking / Controlling.<br><br><strong>Key Facts</strong><br>Start: 18.01.2027<br>Dauer: 6 Monate / <br>Auslastung: 60 %<br>Einsatzart: <br>Einsatzort: Zürich<br>Einsatzland: Schweiz<p><br></p><p>Ihre Aufgaben<br><br>• Die bestehende Analyse- und Reportinglandschaft aus Excel, Access, BW-Reports und DuckDB überprüfen, zusammenführen und optimieren sowie eine tragfähige Daten- und Analysegrundlage für das Controlling aufbauen<br><br>• Analytische Datengrundlagen aufbereiten und komplexe Einzelanalysen grosser Datenmengen mit R,",
+      "id": "747f0c72c59b9b2f",
+      "location": "Zürich",
+      "posted_at": "2026-12-14T14:17:26+00:00",
+      "raw_source_id": "",
+      "source": "Arbeitnow",
+      "tags": [
+        "Data Scientist"
+      ],
+      "title": "Senior Data Analyst / Data Engineer (m/w/d) - Banking / Controlling (Ref.Nr.: 48568)",
+      "url": "https://www.arbeitnow.ch/jobs/companies/wavestone-germany-ag/senior-data-analyst-data-engineer-banking-controlling-60-refnr-48568-zurich-88042"
+    },
+    {
+      "company": "openai",
+      "description": "About the Team OpenAI’s mission is to ensure that artificial general intelligence benefits all of humanity. Healthcare offers a powerful opportunity to advance that mission. We work with providers, payers, and healthcare technology organizations to help them safely and effectively adopt AI. The Applied AI Architecture team serves as trusted technical advisors to developers and enterprises. We work alongside customer teams to identify valuable use cases, design practical architectures, and move from early exploration to durable production deployment. Within healthcare, cybersecurity is central to that work: organizations need to protect sensitive information, maintain reliable operations, and",
+      "id": "fcc326e5fa3f44a9",
+      "location": "Not specified",
+      "posted_at": "2026-12-14T14:06:42.855000+00:00",
+      "raw_source_id": "28b4adae-e920-4de6-accf-78cb978558fa",
+      "source": "Ashby",
+      "tags": [
+        "FullTime"
+      ],
+      "title": "Applied AI Architect, Cyber Healthcare",
+      "url": "https://jobs.ashbyhq.com/openai/28b4adae-e920-4de6-accf-78cb978558fa"
+    },
+    {
+      "company": "stripe",
+      "description": "<h3><strong>About Stripe</strong></h3> <p>Stripe is a financial infrastructure platform for businesses. Millions of companies—from the world’s largest enterprises to the most ambitious startups—use Stripe to accept payments, grow their revenue, and accelerate new business opportunities. Our mission is to increase the GDP of the internet, and we have a staggering amount of work ahead. That means you have an unprecedented opportunity to put the global economy within everyone’s reach while doing the most important work of your career.</p> <h3><strong>About the team</strong></h3> <p>Deal Pricing is a dedicated function that provides deal pricing expertise, financial insights and deal support for",
+      "id": "adcf0e2e55181e3a",
+      "location": "Dublin",
+      "posted_at": "2026-12-14T13:58:11+00:00",
+      "raw_source_id": "8465121",
+      "source": "Greenhouse",
+      "tags": [
+        "1510 Global Business Services"
+      ],
+      "title": "Deal Pricing Manager",
+      "url": "https://stripe.com/jobs/search?gh_jid=8465121"
+    },
+    {
+      "company": "openai",
+      "description": "About the Team The Applied AI Architect team partners with organizations to turn OpenAI's most capable models into meaningful, real-world impact. We work with customers across industries and digital-native businesses to identify where AI can create value, design secure and scalable solutions, and help those solutions move from early exploration into sustained production adoption. The team brings together technical strategy, customer partnership, and practical deployment expertise, working closely with Sales, Product, Engineering, Research, and specialist delivery teams. About the Role As an Applied AI Architect, you will be the senior technical owner for a named portfolio of customers and th",
+      "id": "2b6de50473375731",
+      "location": "Not specified",
+      "posted_at": "2026-12-14T13:02:59.887000+00:00",
+      "raw_source_id": "36fdedc4-7ffc-44b4-bac7-71cc194e4c35",
+      "source": "Ashby",
+      "tags": [
+        "FullTime"
+      ],
+      "title": "Applied AI Architect, Large Enterprise",
+      "url": "https://jobs.ashbyhq.com/openai/36fdedc4-7ffc-44b4-bac7-71cc194e4c35"
+    },
+    {
+      "company": "openai",
+      "description": "About the Team The Applied AI Architect team partners with organizations to turn OpenAI's most capable models into meaningful, real-world impact. We work with customers across industries and digital-native businesses to identify where AI can create value, design secure and scalable solutions, and help those solutions move from early exploration into sustained production adoption. The team brings together technical strategy, customer partnership, and practical deployment expertise, working closely with Sales, Product, Engineering, Research, and specialist delivery teams. About the Role As an Applied AI Architect, you will be the senior technical owner for a named portfolio of customers and th",
+      "id": "fb5f7b3693402bb9",
+      "location": "Not specified",
+      "posted_at": "2026-12-14T13:02:18.659000+00:00",
+      "raw_source_id": "b31c12f3-ec29-4fbe-a22e-6c683303764c",
+      "source": "Ashby",
+      "tags": [
+        "FullTime"
+      ],
+      "title": "Applied AI Architect, Large Enterprise",
+      "url": "https://jobs.ashbyhq.com/openai/b31c12f3-ec29-4fbe-a22e-6c683303764c"
+    },
+    {
+      "company": "anthropic",
+      "description": "<div class=\"content-intro\"><h2><strong>About Anthropic</strong></h2> <p>Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems.</p></div><h2><strong>About the role</strong></h2> <p>The Security Engineering team's mission is to safeguard our AI systems and maintain the trust of our users and society at large. Whether we're developing critical security infrastructure, building secure development practices, or partnering with our res",
+      "id": "b9f81809a0c3997c",
+      "location": "London",
+      "posted_at": "2026-12-14T12:55:21+00:00",
+      "raw_source_id": "",
+      "source": "Arbeitnow",
+      "tags": [
+        "Security"
+      ],
+      "title": "Staff Software Security Engineer",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/anthropic/staff-software-security-engineer-london-84860"
+    },
+    {
+      "company": "anthropic",
+      "description": "<div class=\"content-intro\"><h2><strong>About Anthropic</strong></h2> <p>Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems.</p></div><h2>About the role</h2> <p>Anthropic is seeking Software Engineers to join our Observability team within the Infrastructure organization. The Observability team owns the monitoring and telemetry infrastructure that every engineer and researcher at Anthropic depends on—from metrics and logging pip",
+      "id": "4007dc2fcabcf4a6",
+      "location": "London",
+      "posted_at": "2026-12-14T12:55:21+00:00",
+      "raw_source_id": "",
+      "source": "Arbeitnow",
+      "tags": [
+        "Software Engineering - Infrastructure"
+      ],
+      "title": "Software Engineer, Observability & Profiling",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/anthropic/software-engineer-observability-profiling-london-125432"
+    },
+    {
+      "company": "Lio",
+      "description": "<p style=\"min-height:1.5em\"><strong>About Lio</strong><br />Procurement teams spend too much time chasing approvals, updating spreadsheets and sending follow-up emails. We build AI agents that take that work off their hands. Our agents are already live at companies like Lufthansa, Covestro and Munich Re. We're backed by a16z and Y Combinator, with teams in Munich and New York.<br /></p><p style=\"min-height:1.5em\"><strong>The Role</strong><br />At Lio, we're building AI agents that operate within some of the world's largest enterprises, interact with business-critical systems, and handle highly sensitive data. Security is fundamental to everything we build.</p><p style=\"min-height:1.5em\">As a",
+      "id": "2b457d0981700d0a",
+      "location": "Munich Office",
+      "posted_at": "2026-12-14T12:40:10+00:00",
+      "raw_source_id": "",
+      "source": "Arbeitnow",
+      "tags": [
+        "Engineering"
+      ],
+      "title": "Security Engineer (all genders)",
+      "url": "https://www.arbeitnow.com/jobs/companies/lio/security-engineer-all-genders-munich-102533"
+    },
+    {
+      "company": "ANGEHEUERT GmbH",
+      "description": "<p style=\"text-align:start;\">Du möchtest nicht nur Daten verarbeiten, sondern eine moderne Datenplattform entwickeln, die Analysen, Reporting und datengetriebene Entscheidungen im gesamten Unternehmen ermöglicht? </p><p style=\"text-align:start;\">Dann könnte diese Position genau das Richtige für dich sein. </p><p style=\"text-align:start;\">Unser Kunde, ein <strong>dynamisch wachsende E-Commerce Service Agentur in Berlin</strong>, zählt zu den erfolgreichsten Amazon-Händlern Deutschlands und vertreibt tausende Produkte </p><p style=\"text-align:start;\">Für den weiteren Ausbau der Data & Analytics Landschaft wird eine Persönlichkeit gesucht, die moderne Datenarchitekturen entwickelt und den Weg z",
+      "id": "96519a26ad77bd8b",
+      "location": "Berlin, Berlin, Deutschland",
+      "posted_at": "2026-12-14T12:31:26+00:00",
+      "raw_source_id": "",
+      "source": "Arbeitnow",
+      "tags": [],
+      "title": "Senior Data Engineer (m/w/d)",
+      "url": "https://www.arbeitnow.com/jobs/companies/angeheuert-gmbh/senior-data-engineer-berlin-355002"
+    },
+    {
+      "company": "ANGEHEUERT GmbH",
+      "description": "<p style=\"text-align:start;\">Du möchtest nicht nur Daten verarbeiten, sondern eine moderne Datenplattform entwickeln, die Analysen, Reporting und datengetriebene Entscheidungen im gesamten Unternehmen ermöglicht? </p><p style=\"text-align:start;\">Dann könnte diese Position genau das Richtige für dich sein. </p><p style=\"text-align:start;\">Unser Kunde, ein <strong>dynamisch wachsende E-Commerce Service Agentur in Berlin</strong>, zählt zu den erfolgreichsten Amazon-Händlern Deutschlands und vertreibt tausende Produkte </p><p style=\"text-align:start;\">Für den weiteren Ausbau der Data & Analytics Landschaft wird eine Persönlichkeit gesucht, die moderne Datenarchitekturen entwickelt und den Weg z",
+      "id": "d714591ab2033d85",
+      "location": "Berlin, Berlin, Deutschland",
+      "posted_at": "2026-12-14T12:31:26+00:00",
+      "raw_source_id": "",
+      "source": "Arbeitnow",
+      "tags": [],
+      "title": "Data Platform Engineer (m/w/d)",
+      "url": "https://www.arbeitnow.com/jobs/companies/angeheuert-gmbh/data-platform-engineer-berlin-283204"
+    },
+    {
+      "company": "Otherworldly",
+      "description": "<p>We're looking for a (<strong>Senior) AI Engineer</strong> to help us build Otherworldly into the default way artists get booked.</p><p><strong>Who we are 👪</strong></p><p>We believe live music is one of the best things humans do, and that far more artists deserve to make a living from it than currently can. That's the opportunity we're building for.</p><p>The industry still runs on cold emails and who-knows-who, and it's about to be rebuilt. AI now lets small teams achieve incredible things, and we intend to be the team that rebuilds this one.</p><p>Otherworldly is an AI-native talent management and booking company. We run an actual roster, meaning real tours, real riders, real settlement",
+      "id": "c94361c049f5ef43",
+      "location": "Berlin",
+      "posted_at": "2026-12-14T12:31:00+00:00",
+      "raw_source_id": "",
+      "source": "Arbeitnow",
+      "tags": [
+        "Data Scientist"
+      ],
+      "title": "Senior AI Engineer (f/m/x)",
+      "url": "https://www.arbeitnow.com/jobs/companies/otherworldly/senior-ai-engineer-berlin-27903"
+    },
+    {
+      "company": "anthropic",
+      "description": "<div class=\"content-intro\"><h2><strong>About Anthropic</strong></h2> <p>Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems.</p></div><h2><strong>About the role</strong></h2> <p>As Head of Partnerships, Southern Europe, Middle East &amp; Africa, you will build and lead Anthropic's partner business across France, Spain, Italy, the Middle East and Africa. These markets are at different stages, so you will scale the partner motion",
+      "id": "2a3f57a51a1e302a",
+      "location": "Paris, France",
+      "posted_at": "2026-12-14T11:56:38+00:00",
+      "raw_source_id": "5509593008",
+      "source": "Greenhouse",
+      "tags": [
+        "Sales"
+      ],
+      "title": "Head of Partnerships - Southern Europe, Middle East & Africa",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5509593008"
+    },
+    {
+      "company": "anthropic",
+      "description": "<div class=\"content-intro\"><h2><strong>About Anthropic</strong></h2> <p>Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems.</p></div><h1><strong>About the role</strong></h1> <p>As Head of Partnerships, UK &amp; Northern Europe, you will build and lead Anthropic's partner business across the region. You will own one ecosystem of global systems integrators (GSIs), regional systems integrators (RSIs), AI-native boutiques and rese",
+      "id": "2e17e8b370ac30f8",
+      "location": "London, UK",
+      "posted_at": "2026-12-14T11:49:38+00:00",
+      "raw_source_id": "5509591008",
+      "source": "Greenhouse",
+      "tags": [
+        "Sales"
+      ],
+      "title": "Head of Partnerships - Northern Europe",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5509591008"
+    },
+    {
+      "company": "LS Leasing & Service GmbH",
+      "description": "<p>Du entwickelst die Software weiter, mit der ein reguliertes Finanzdienstleistungsinstitut (FDI) arbeitet, von unserer digitalen Finanzierungsplattform bis zu den Anwendungen unseres Teams, und integrierst AI in unsere Prozesse. Festanstellung in München, mit Eigenverantwortung und direktem Austausch mit dem Management.</p><h2>Deine Aufgaben</h2><p><strong>Finanztechnologie.</strong> Du entwickelst unsere Finanzierungsplattform weiter: Architektur, Features, Workflows, Datenmodelle und Oberflächen für Kunden, Partner und unser Team.</p><p><strong>Mitgestalten statt nur umsetzen.</strong> Prioritäten legst du gemeinsam mit unserem Product-Team fest. Du übersetzt fachliche Anforderungen in t",
+      "id": "01271508d5f2dbfa",
+      "location": "Munich",
+      "posted_at": "2026-12-14T11:30:49+00:00",
+      "raw_source_id": "",
+      "source": "Arbeitnow",
+      "tags": [
+        "Software Development"
+      ],
+      "title": "Senior Product Architect & Software Engineer (AI) (m/f/d)",
+      "url": "https://www.arbeitnow.com/jobs/companies/ls-leasing-service-gmbh/senior-product-architect-software-engineer-ai-munich-486689"
+    },
+    {
+      "company": "IQ Plus AG",
+      "description": "<p>Wir suchen für einen unserer Kunden einen erfahrenen Spezialisten mit fundierten Kenntnissen im Pentaho-Ökosystem, Data Warehousing und Softwareentwicklung.</p> <p>Du denkst in Datenmodellen, beherrschst komplexe Datenintegrationen und möchtest die Architektur einer modernen Data-Warehouse-Plattform aktiv mitgestalten?</p> <p>Dein Aufgabengebiet umfasst die Konzeption und Entwicklung komplexer DWH-Lösungen, die Optimierung von ETL-/ELT-Prozessen mit Pentaho Data Integration (PDI/Kettle), Reporting mit Pentaho Report Designer sowie die Datenmodellierung (3NF, Data Vault, Star Schema).</p> <p>Eine vielseitige und technisch anspruchsvolle Aufgabe mit architektonischem Gestaltungsspielraum er",
+      "id": "9d303ac2f8c71c80",
+      "location": "Zürich",
+      "posted_at": "2026-12-14T11:30:49+00:00",
+      "raw_source_id": "",
+      "source": "Arbeitnow",
+      "tags": [
+        "Data Engineer",
+        "Data Processing"
+      ],
+      "title": "Senior Data Warehouse Pentaho / Engineer (76085)",
+      "url": "https://www.arbeitnow.ch/jobs/companies/iq-plus-ag/senior-data-warehouse-pentaho-engineer-76085-zurich-146244"
+    },
+    {
+      "company": "databricks",
+      "description": "<p>CSQ427R331</p> <h2>About the Team</h2> <p>Databricks' Forward Deployed Engineering (FDE) organization is a highly specialized, customer-facing engineering team. We work with our most strategic customers to design, build, and productionize first-of-their-kind data and AI solutions. We deliver impactful business solutions built on the Databricks Data Intelligence Platform while enabling our team to push their curiosity across the latest trends in AI, data engineering, and enterprise application architecture.</p> <h2>Role Description</h2> <p>As a <strong>Manager or Leader, Forward Deployed Engineering</strong>, you will hire, develop, and lead a team of Forward Deployed Engineers who build p",
+      "id": "62a26a9470fef8cc",
+      "location": "Remote - India",
+      "posted_at": "2026-12-14T11:01:16+00:00",
+      "raw_source_id": "8741936002",
+      "source": "Greenhouse",
+      "tags": [
+        "Professional Services Operations"
+      ],
+      "title": "Manager/Senior Manager, Forward Deployed Engineering",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8741936002"
+    },
+    {
+      "company": "anthropic",
+      "description": "<div class=\"content-intro\"><h2><strong>About Anthropic</strong></h2> <p>Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems.</p></div><h2 class=\"heading\"><strong>About the role</strong></h2> <p>As an Applied AI team member at Anthropic, you will be a Pre-Sales architect focused on becoming a trusted technical advisor helping large enterprises understand the value of Claude and paint the vision on how they can successfully integ",
+      "id": "f94e4ced3641c445",
+      "location": "Tokyo, Japan",
+      "posted_at": "2026-12-14T10:40:26+00:00",
+      "raw_source_id": "5509643008",
+      "source": "Greenhouse",
+      "tags": [
+        "Applied AI"
+      ],
+      "title": "Applied AI Architect (Tokyo)",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5509643008"
+    },
+    {
+      "company": "ocadogroup",
+      "description": "<p><iframe src=\"https://www.youtube.com/embed/bY0nNPT75xY\" width=\"560\" height=\"314\"></iframe></p> <p>&nbsp;</p> <p id=\"p-rc_d293f33bff5cf25c-19\" data-path-to-node=\"0\"><span data-path-to-node=\"0,0\"><strong data-path-to-node=\"0,0\" data-index-in-node=\"0\">Senior Software Engineer – Backend &amp; Data | Autoplanner | Hybrid Working | London Old Street</strong></span></p> <p data-path-to-node=\"1\"><strong data-path-to-node=\"1\" data-index-in-node=\"0\">Introduction:</strong></p> <p data-path-to-node=\"1\">We are Ocado Group, and we're bringing world-class automation to online grocery. Our Ocado Smart Platform (OSP) combines cutting-edge robotics, AI, and IoT within our advanced CFCs (Customer Fulfilment",
+      "id": "572da8ce14e62cf6",
+      "location": "London",
+      "posted_at": "2026-12-14T09:55:34+00:00",
+      "raw_source_id": "",
+      "source": "Arbeitnow",
+      "tags": [
+        "Data - Logistics and Supply Chain"
+      ],
+      "title": "Senior Software Engineer - Backend & Data",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/ocadogroup/senior-software-engineer-backend-data-london-444208"
+    },
+    {
+      "company": "Build",
+      "description": "<h2>ABOUT BUILD</h2><p style=\"min-height:1.5em\">We help owners get infrastructure built faster than anyone else. Experienced development teams, running on our own technology stack and proprietary data, take projects from site selection through construction readiness and project management in a fraction of the usual time.</p><p style=\"min-height:1.5em\">Build is a vertically integrated development firm, not a consultancy. Traditional consultancies bill by the hour and hand off between firms. With Build, owners deal with one team that runs the whole project: our people work on our own technology stack and live data, choose and run the specialists, and stay accountable for the outcome.</p><p sty",
+      "id": "f1630756d5b241b1",
+      "location": "Remote",
+      "posted_at": "2026-12-14T09:40:28+00:00",
+      "raw_source_id": "",
+      "source": "Arbeitnow",
+      "tags": [
+        "Domain"
+      ],
+      "title": "Senior Engineer, EPC & Project Delivery",
+      "url": "https://www.arbeitnow.com/jobs/companies/build/remote-senior-engineer-epc-project-delivery-50168"
+    },
+    {
+      "company": "Amo",
+      "description": "<p style=\"min-height:1.5em\">We are looking for someone to join us as an early member of the Web team, owning the user-facing web at amo. For many people, the web is where they first meet our apps: a link shared by a friend, opened in a messenger or a social feed, often seconds before they decide whether to download. That moment matters a lot to us.</p><p style=\"min-height:1.5em\">In the initial months, you’ll work closely with the team on the surfaces that bring new people into our products, gradually taking ownership of a growing part of our consumer web experience. Given our stage, we’re seeking versatile engineers comfortable working across product, engineering and growth.</p><p style=\"min",
+      "id": "ee607cf2d4dec536",
+      "location": "Paris",
+      "posted_at": "2026-12-14T09:40:21+00:00",
+      "raw_source_id": "",
+      "source": "Arbeitnow",
+      "tags": [
+        "Engineering"
+      ],
+      "title": "Software Engineer, Web (Growth)",
+      "url": "https://www.arbeitnow.fr/jobs/companies/amo/software-engineer-web-growth-paris-180906"
+    },
+    {
+      "company": "Amo",
+      "description": "<p style=\"min-height:1.5em\">We are looking for someone to join us as an early member of the Web team, to build and own web platforms that turn large amounts of data into products people love to use. Maps and location data sit at the core of what we build, and we’re looking for an engineer who can take a platform from data model to pixel.</p><p style=\"min-height:1.5em\">In the initial months, you’ll work closely with the team, gradually taking ownership of central systems and features. Given our stage, we’re seeking versatile engineers comfortable contributing across the frontend, the backend and the data.</p><p style=\"min-height:1.5em\">We value team members who delve deep into their respectiv",
+      "id": "65308cbaae7a5aac",
+      "location": "Paris",
+      "posted_at": "2026-12-14T09:40:21+00:00",
+      "raw_source_id": "",
+      "source": "Arbeitnow",
+      "tags": [
+        "Engineering"
+      ],
+      "title": "Software Engineer, Web (Full stack)",
+      "url": "https://www.arbeitnow.fr/jobs/companies/amo/software-engineer-web-full-stack-paris-440479"
+    },
+    {
+      "company": "Veezu",
+      "description": "<p style=\"min-height:1.5em\"><strong>Your role at Veezu:</strong></p><p style=\"min-height:1.5em\">As a Data Engineer, you'll build and maintain the data platform that powers reporting, analytics and data science across Veezu. Reporting into the Director of Data Engineering, you'll work hands-on with Microsoft Fabric, SQL, Python/PySpark and Power BI, bringing data in from our booking systems, databases and third-party APIs and shaping it into trusted, well-modelled datasets that the business relies on every day.</p><p style=\"min-height:1.5em\"><strong>Who are Veezu?</strong></p><p style=\"min-height:1.5em\">Veezu is the UK's fastest growing taxi and private hire technology business operating acro",
+      "id": "361b5feba9d18b5e",
+      "location": "Cardiff HQ",
+      "posted_at": "2026-12-14T09:40:20+00:00",
+      "raw_source_id": "",
+      "source": "Arbeitnow",
+      "tags": [
+        "Engineering"
+      ],
+      "title": "Data Engineer",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/veezu/data-engineer-cardiff-48235"
+    },
+    {
+      "company": "stripe",
+      "description": "<h2><strong>Who we are</strong></h2> <h3><strong>About Stripe&nbsp;</strong></h3> <p>Stripe is a financial infrastructure platform for businesses. Millions of companies—from the world’s largest enterprises to the most ambitious startups—use Stripe to accept payments, grow their revenue, and accelerate new business opportunities. Our mission is to increase the GDP of the internet, and we have a staggering amount of work ahead. That means you have an unprecedented opportunity to put the global economy within everyone’s reach while doing the most important work of your career.</p> <h3><strong>About the team</strong></h3> <p>The Money Management product support specialists own complex technical ",
+      "id": "220eb466c6abbd89",
+      "location": "Dublin",
+      "posted_at": "2026-12-14T09:36:22+00:00",
+      "raw_source_id": "8353947",
+      "source": "Greenhouse",
+      "tags": [
+        "4119 Product Support"
+      ],
+      "title": "Product Support Manager",
+      "url": "https://stripe.com/jobs/search?gh_jid=8353947"
+    },
+    {
+      "company": "Hubvisory",
+      "description": "<p><strong>L’IA, chez nous, ne s’arrête pas au POC.<br><br></strong></p><p>Chez Hubvisory, tu ne livres pas une démo qui tourne sur un portable : tu conçois, tu industrialises et tu déploies des solutions IA qui vivent en production chez des grands comptes. En tant qu’AI Engineer, tu es responsable de la conception technique, de la mise en production et de la fiabilité de ce qu’on construit.<br><br></p><p><strong>Ce que tu fais concrètement :</strong></p><ul><li><p><strong>Tu construis des architectures IA sur mesure.</strong> LLM, RAG, fine-tuning, agents : tu choisis les briques, tu assumes les arbitrages techniques et tu les expliques. Pas d’empilement d’outils à la mode, des choix justif",
+      "id": "b9c2c1cc06b1048b",
+      "location": "Lille, Hauts-de-France, France",
+      "posted_at": "2026-12-14T09:32:09+00:00",
+      "raw_source_id": "",
+      "source": "Arbeitnow",
+      "tags": [
+        "IA"
+      ],
+      "title": "AI Engineer - H/F",
+      "url": "https://www.arbeitnow.fr/jobs/companies/hubvisory/ai-engineer-h-f-lille-46960"
+    },
+    {
+      "company": "Sidekick Network GmbH & Co. KG",
+      "description": "<p>For a long-term EU cloud and edge infrastructure project, we are looking for an experienced Go / Kubernetes Platform Engineer to join an international engineering team.</p><p>The project focuses on developing a distributed, provider-independent cloud platform, incl. multi-cloud orchestration, Kubernetes-native infrastructure automation, networking and federation across heterogeneous cloud and edge environments.</p><p>We are looking for a hands-on software engineer with strong Kubernetes internals and operator development experience, rather than a traditional DevOps Engineer.</p><p><strong>Project details</strong></p><ul><li><p>Start: January 2027</p></li><li><p>Initial duration: 6 months,",
+      "id": "161c8d2c772bbc07",
+      "location": "Bonn",
+      "posted_at": "2026-12-14T09:00:44+00:00",
+      "raw_source_id": "",
+      "source": "Arbeitnow",
+      "tags": [
+        "Remote",
+        "Software Development"
+      ],
+      "title": "Senior Go / Kubernetes Platform Engineer (m/f/d) – Freelance, Remote",
+      "url": "https://www.arbeitnow.com/jobs/companies/sidekick-network-gmbh-co-kg/senior-go-kubernetes-platform-engineer-freelance-remote-bonn-414999"
+    },
+    {
+      "company": "Nebius",
+      "description": "<div class=\"content-intro\"><p><strong>About Nebius:</strong></p> <p>Nebius is leading a new era in cloud infrastructure for the global AI economy. We are building a full-stack AI cloud platform that supports developers and enterprises from data and model training through to production deployment, without the cost and complexity of building large in-house AI/ML infrastructure.</p> <p>Built by engineers, for engineers. From large-scale GPU orchestration to inference optimization, we own the hard problems across compute, storage, networking and applied AI.</p> <p>Listed on Nasdaq (NBIS) and headquartered in Amsterdam, we have a global footprint with R&amp;D hubs across Europe, the UK, North Ame",
+      "id": "d3c9883e50a7ed29",
+      "location": "Remote",
+      "posted_at": "2026-12-14T06:55:20+00:00",
+      "raw_source_id": "",
+      "source": "Arbeitnow",
+      "tags": [
+        "Backend"
+      ],
+      "title": "Senior/Tech Lead Backend Engineer (Managed Kubernetes)",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/nebius/senior-tech-lead-backend-engineer-managed-kubernetes-320602"
+    },
+    {
+      "company": "Nebius",
+      "description": "<div class=\"content-intro\"><p><strong>About Nebius:</strong></p> <p>Nebius is leading a new era in cloud infrastructure for the global AI economy. We are building a full-stack AI cloud platform that supports developers and enterprises from data and model training through to production deployment, without the cost and complexity of building large in-house AI/ML infrastructure.</p> <p>Built by engineers, for engineers. From large-scale GPU orchestration to inference optimization, we own the hard problems across compute, storage, networking and applied AI.</p> <p>Listed on Nasdaq (NBIS) and headquartered in Amsterdam, we have a global footprint with R&amp;D hubs across Europe, the UK, North Ame",
+      "id": "8ec52ec19e7c3ddc",
+      "location": "Remote",
+      "posted_at": "2026-12-14T06:55:20+00:00",
+      "raw_source_id": "",
+      "source": "Arbeitnow",
+      "tags": [
+        "Backend"
+      ],
+      "title": "Senior Software Engineer (Stream Processing)",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/nebius/senior-software-engineer-stream-processing-178382"
+    },
+    {
+      "company": "Nebius",
+      "description": "<div class=\"content-intro\"><p><strong>About Nebius:</strong></p> <p>Nebius is leading a new era in cloud infrastructure for the global AI economy. We are building a full-stack AI cloud platform that supports developers and enterprises from data and model training through to production deployment, without the cost and complexity of building large in-house AI/ML infrastructure.</p> <p>Built by engineers, for engineers. From large-scale GPU orchestration to inference optimization, we own the hard problems across compute, storage, networking and applied AI.</p> <p>Listed on Nasdaq (NBIS) and headquartered in Amsterdam, we have a global footprint with R&amp;D hubs across Europe, the UK, North Ame",
+      "id": "573aaf55740c9cd4",
+      "location": "Remote",
+      "posted_at": "2026-12-14T06:55:20+00:00",
+      "raw_source_id": "",
+      "source": "Arbeitnow",
+      "tags": [
+        "Technology"
+      ],
+      "title": "Senior Data Engineer",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/nebius/senior-data-engineer-365770"
+    },
+    {
+      "company": "Nebius",
+      "description": "<div class=\"content-intro\"><p><strong>About Nebius:</strong></p> <p>Nebius is leading a new era in cloud infrastructure for the global AI economy. We are building a full-stack AI cloud platform that supports developers and enterprises from data and model training through to production deployment, without the cost and complexity of building large in-house AI/ML infrastructure.</p> <p>Built by engineers, for engineers. From large-scale GPU orchestration to inference optimization, we own the hard problems across compute, storage, networking and applied AI.</p> <p>Listed on Nasdaq (NBIS) and headquartered in Amsterdam, we have a global footprint with R&amp;D hubs across Europe, the UK, North Ame",
+      "id": "2724b106238ee9c7",
+      "location": "Remote",
+      "posted_at": "2026-12-14T06:55:20+00:00",
+      "raw_source_id": "",
+      "source": "Arbeitnow",
+      "tags": [
+        "Technology"
+      ],
+      "title": "Senior Data Engineer",
+      "url": "https://www.arbeitnow.com/jobs/companies/nebius/senior-data-engineer-91168"
+    },
+    {
+      "company": "Nous",
+      "description": "<h2><strong>About Nous</strong></h2><p style=\"min-height:1.5em\">Nous is a household AI agent. It takes over the bills and admin people don't have time for and acts for them: switching energy, buying insurance, cancelling forgotten subscriptions, managing the family calendar. Nearly 250,000 UK households have signed up, and another joins every minute.</p><p style=\"min-height:1.5em\">We think the real value of AI isn't writing amazing cover letters, it's doing useful things in the real world for real people. That's the hard part, and a brilliant product is only half of it. An energy switch takes weeks, so our agents run on long-running workflows, not a single chat turn. Cancelling a subscriptio",
+      "id": "cfd34ee89242e516",
+      "location": "Nous HQ",
+      "posted_at": "2026-12-14T06:40:22+00:00",
+      "raw_source_id": "",
+      "source": "Arbeitnow",
+      "tags": [
+        "Product"
+      ],
+      "title": "Product Manager",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/nous/product-manager-london-148357"
+    },
+    {
+      "company": "Doctrine",
+      "description": "<div><strong style=\"font-size: 24px;\">Notre mission ⚖️</strong></div> <div> <p>Chez Doctrine, nous construisons le leader de l’IA juridique en Europe.</p> <p>Notre conviction ? Le droit ne doit pas être ralenti par des tâches répétitives. Il doit être augmenté par une IA spécialisée, conçue pour comprendre, analyser et produire du raisonnement juridique avec un haut niveau d’exigence.</p> <p>Notre ambition ? Permettre aux professionnels du droit de gagner en fiabilité, en efficacité et en sérénité, grâce à une plateforme unique, exhaustive et sécurisée.</p> <p>Aujourd’hui, 27 000 professionnels du droit, répartis dans cinq pays (France, Italie, Allemagne, Espagne, Luxembourg), nous font conf",
+      "id": "f7499daedc22e2e4",
+      "location": "Paris",
+      "posted_at": "2026-12-14T06:27:46+00:00",
+      "raw_source_id": "",
+      "source": "Arbeitnow",
+      "tags": [
+        "Engineering"
+      ],
+      "title": "Experienced / senior Fullstack Engineer (Platform squad)",
+      "url": "https://www.arbeitnow.fr/jobs/companies/doctrine/experienced-senior-fullstack-engineer-platform-squad-paris-316595"
+    },
+    {
+      "company": "Doctrine",
+      "description": "<div><strong style=\"font-size: 24px;\">Notre mission ⚖️</strong></div> <div> <p>Chez Doctrine, nous construisons le leader de l’IA juridique en Europe.</p> <p>Notre conviction ? Le droit ne doit pas être ralenti par des tâches répétitives. Il doit être augmenté par une IA spécialisée, conçue pour comprendre, analyser et produire du raisonnement juridique avec un haut niveau d’exigence.</p> <p>Notre ambition ? Permettre aux professionnels du droit de gagner en fiabilité, en efficacité et en sérénité, grâce à une plateforme unique, exhaustive et sécurisée.</p> <p>Aujourd’hui, 27 000 professionnels du droit, répartis dans cinq pays (France, Italie, Allemagne, Espagne, Luxembourg), nous font conf",
+      "id": "b07e0ad3138a81cb",
+      "location": "Paris",
+      "posted_at": "2026-12-14T06:27:46+00:00",
+      "raw_source_id": "",
+      "source": "Arbeitnow",
+      "tags": [
+        "Engineering"
+      ],
+      "title": "Confirmed Machine Learning Engineer (Productivity)",
+      "url": "https://www.arbeitnow.fr/jobs/companies/doctrine/confirmed-machine-learning-engineer-productivity-paris-217228"
+    },
+    {
+      "company": "Veepee",
+      "description": "<div><span style=\"font-size: 15px\">Pioneer of online flash sales since 2001 and key player in European e-commerce, <b>Veepee</b> collaborates with over 7,000 brands to offer highly discounted products available for a limited time. Operating across various sectors, including fashion, home, wine, travel or beauty... Veepee achieved a turnover of 3.3 billion euros incl. VAT in 2024 and employs 5,000 staff members across 10 countries.</span></div><div><br></div><div><br></div><div><strong style=\"font-size: 16px;\">🔭 Job Description</strong></div> <div> <p>Veepee is seeking a Senior AI Engineer to join its Core AI team and build the Generative AI solutions that power user experience (hyper-persona",
+      "id": "7a4c29c3f8bb5883",
+      "location": "Paris",
+      "posted_at": "2026-12-14T06:27:44+00:00",
+      "raw_source_id": "",
+      "source": "Arbeitnow",
+      "tags": [
+        "Engineering"
+      ],
+      "title": "Senior AI Engineer - H/F/X",
+      "url": "https://www.arbeitnow.fr/jobs/companies/veepee/senior-ai-engineer-paris-318736"
+    },
+    {
+      "company": "figma",
+      "description": "<div class=\"content-intro\"><p>Figma is growing our team of passionate creatives and builders on a mission to make design accessible to all. Figma’s platform helps teams bring ideas to life—whether you're brainstorming, creating a prototype, translating designs into code, or iterating with AI. From idea to product, Figma empowers teams to streamline workflows, move faster, and work together in real time from anywhere in the world. If you're excited to shape the future of design and collaboration, join us!</p></div><p>We’re building the next chapter of AI-native craft and creativity - where craft and technology meet. Our unified platform bridges the gap between AI capabilities and human creati",
+      "id": "bd10a22892b5694b",
+      "location": "Tokyo, Japan",
+      "posted_at": "2026-12-14T05:55:30+00:00",
+      "raw_source_id": "6288969004",
+      "source": "Greenhouse",
+      "tags": [
+        "Figma Weave"
+      ],
+      "title": "Senior Account Executive - Figma Weave (Tokyo, Japan)",
+      "url": "https://boards.greenhouse.io/figma/jobs/6288969004?gh_jid=6288969004"
+    },
+    {
+      "company": "anthropic",
+      "description": "<div class=\"content-intro\"><h2><strong>About Anthropic</strong></h2> <p>Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems.</p></div><h2><strong>About the role</strong></h2><p>AI is changing what security teams can do. Claude can find and help fix vulnerabilities in code at a pace that wasn't possible a year ago, and we want defenders to have that advantage first. As a Cybersecurity Sales Specialist, you'll own Anthropic's sec",
+      "id": "e599f949ff547f43",
+      "location": "Tokyo, Japan",
+      "posted_at": "2026-12-14T04:58:04+00:00",
+      "raw_source_id": "5509432008",
+      "source": "Greenhouse",
+      "tags": [
+        "Sales"
+      ],
+      "title": "Cybersecurity Sales Specialist",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5509432008"
+    },
+    {
+      "company": "anthropic",
+      "description": "<div class=\"content-intro\"><h2><strong>About Anthropic</strong></h2> <p>Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems.</p></div><h2><strong>About the role</strong></h2><p>AI is changing what security teams can do. Claude can find and help fix vulnerabilities in code at a pace that wasn't possible a year ago, and we want defenders to have that advantage first. As a Cybersecurity Sales Specialist, you'll own Anthropic's sec",
+      "id": "f7dbf3fd9b77ae8c",
+      "location": "Seoul, South Korea",
+      "posted_at": "2026-12-14T04:32:37+00:00",
+      "raw_source_id": "5509434008",
+      "source": "Greenhouse",
+      "tags": [
+        "Sales"
+      ],
+      "title": "Cybersecurity Sales Specialist",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5509434008"
+    },
+    {
+      "company": "mongodb",
+      "description": "<p>We are looking for passionate technologists to join our Pre-Sales organization to ensure that our growth is grounded and guided by strong technical alignment with our platform and the needs of our customers.</p> <p>MongoDB Pre-Sales Solution Architects are responsible for guiding our customers and users to design and build reliable, scalable systems using our data platform. Our team is made up of seasoned technical sales professionals, software architects, entrepreneurs, and developers who take direct responsibility for customer success, including the design of their software, deployment, and operations. You'll work closely with our sales executives, helping customers solve business probl",
+      "id": "2c88c92827e4c7ac",
+      "location": "Remote",
+      "posted_at": "2026-12-14T03:55:21+00:00",
+      "raw_source_id": "",
+      "source": "Arbeitnow",
+      "tags": [
+        "Growth EMEA",
+        "Solutions Architecture"
+      ],
+      "title": "Solutions Architect",
+      "url": "https://www.arbeitnow.com/jobs/companies/mongodb/solutions-architect-271716"
+    },
+    {
+      "company": "mongodb",
+      "description": "<p>We are looking for passionate technologists to join our Pre-Sales organization to ensure that our growth is grounded and guided by strong technical alignment with our platform and the needs of our customers.</p> <p>MongoDB Pre-Sales Solution Architects are responsible for guiding our customers and users to design and build reliable, scalable systems using our data platform. Our team is made up of seasoned technical sales professionals, software architects, entrepreneurs, and developers who take direct responsibility for customer success, including the design of their software, deployment, and operations. You'll work closely with our sales executives, helping customers solve business probl",
+      "id": "5e3fae913a966bc8",
+      "location": "Remote",
+      "posted_at": "2026-12-14T03:55:21+00:00",
+      "raw_source_id": "",
+      "source": "Arbeitnow",
+      "tags": [
+        "Growth EMEA",
+        "Solutions Architecture"
+      ],
+      "title": "Solutions Architect",
+      "url": "https://www.arbeitnow.com/jobs/companies/mongodb/solutions-architect-214324"
+    },
+    {
+      "company": "mongodb",
+      "description": "<h3>The team</h3> <p>MongoDB's Application Modernization Platform (AMP) organization is the front door of our modernization business. In our Data Migration practice we move production data - safely, repeatably, at enterprise scale - from relational estates (Oracle, SQL Server, PostgreSQL, MySQL) and from NoSQL platforms (Apache Cassandra, Azure Cosmos DB, Amazon DocumentDB) onto MongoDB. We do this both as standalone migration programmes and as the data workstream inside larger application-modernization engagements, using MongoDB's own tooling - Relational Migrator, Cluster-to-Cluster Sync, Atlas Stream Processing - alongside the open-source and cloud-native pipeline ecosystem.&nbsp;</p> <p>",
+      "id": "176afbc909dcaedd",
+      "location": "Remote",
+      "posted_at": "2026-12-14T03:55:21+00:00",
+      "raw_source_id": "",
+      "source": "Arbeitnow",
+      "tags": [
+        "PS Migration Factory"
+      ],
+      "title": "Senior Consulting Engineer",
+      "url": "https://www.arbeitnow.com/jobs/companies/mongodb/senior-consulting-engineer-356374"
+    },
+    {
+      "company": "Perplexity",
+      "description": "<p style=\"min-height:1.5em\"><strong>About the role</strong></p><p style=\"min-height:1.5em\">Perplexity's fraud prevention team protects our products, users, and infrastructure from fraud and abuse across the whole lifecycle: sign-up, authentication, payments, API usage, and product features. We build and operate a real-time decisioning platform together with the surrounding systems: data pipelines for detection and model training, integrations with product and payment systems, and internal tooling for investigation and response. As a software engineer on the team, you will own services end to end, from design to production operations, and work closely with fraud analysts, ML engineers, and pr",
+      "id": "228c902879cff95a",
+      "location": "London",
+      "posted_at": "2026-12-14T03:40:23+00:00",
+      "raw_source_id": "",
+      "source": "Arbeitnow",
+      "tags": [
+        "Search"
+      ],
+      "title": "Member of Technical Staff (Software Engineer, Fraud Prevention)",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/perplexity/member-of-technical-staff-software-engineer-fraud-prevention-london-253959"
+    },
+    {
+      "company": "openai",
+      "description": "About the Team Applied AI Architects help developers and enterprises safely and effectively adopt OpenAI technologies in production. They serve as trusted technical partners to customers, moving them from experimentation to durable AI applications with clear technical patterns, responsible practices, and measurable business outcomes. The Cybersecurity Specialists team focuses on helping organizations adopt OpenAI technologies across security-critical workflows. The team partners with CISOs, application security leaders, SOC teams, security engineering teams, and technical executives to understand current security posture, identify high-impact AI use cases, and implement solutions that help c",
+      "id": "10b0f0b5a9061ca7",
+      "location": "Not specified",
+      "posted_at": "2026-12-14T03:22:56.115000+00:00",
+      "raw_source_id": "f9c0b8a4-d62f-417d-9650-9cb36dd18ed2",
+      "source": "Ashby",
+      "tags": [
+        "FullTime"
+      ],
+      "title": "Applied AI Architect, Cyber | Korea",
+      "url": "https://jobs.ashbyhq.com/openai/f9c0b8a4-d62f-417d-9650-9cb36dd18ed2"
+    },
+    {
+      "company": "anthropic",
+      "description": "<div class=\"content-intro\"><h2><strong>About Anthropic</strong></h2> <p>Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems.</p></div><h2><strong>About the role:</strong></h2> <p>Anthropic is seeking a senior International Infrastructure Accounting professional to join our Infrastructure Accounting team. Based in Sydney and reporting to the Head of International Infrastructure Accounting, you will own the accounting outcomes in",
+      "id": "25d8ea2fc85ea808",
+      "location": "Sydney, Australia",
+      "posted_at": "2026-12-14T02:53:05+00:00",
+      "raw_source_id": "5508534008",
+      "source": "Greenhouse",
+      "tags": [
+        "Finance"
+      ],
+      "title": "International Infrastructure Accounting",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5508534008"
+    },
+    {
+      "company": "openai",
+      "description": "ABOUT THE TEAM Applied AI Architects help developers and enterprises safely and effectively adopt OpenAI technologies in production. They serve as trusted technical partners to customers, moving them from experimentation to durable AI applications with clear technical patterns, responsible practices, and measurable business outcomes. The Cybersecurity Specialists team focuses on helping organizations adopt OpenAI technologies across security-critical workflows. The team partners with CISOs, application security leaders, SOC teams, security engineering teams, and technical executives to understand current security posture, identify high-impact AI use cases, and implement solutions that help c",
+      "id": "f60bcdeae24f4b7f",
+      "location": "Not specified",
+      "posted_at": "2026-12-14T02:51:49.960000+00:00",
+      "raw_source_id": "eb0fb75f-82f0-4906-a815-c32f3d22ad95",
+      "source": "Ashby",
+      "tags": [
+        "FullTime"
+      ],
+      "title": "Manager, Cyber - Applied AI Architect",
+      "url": "https://jobs.ashbyhq.com/openai/eb0fb75f-82f0-4906-a815-c32f3d22ad95"
+    },
+    {
+      "company": "Twilio",
+      "description": "<div><p><strong>Who we areÂ </strong></p> <p>At Twilio, weâre shaping the future of communications, all from the comfort of our homes. We deliver innovative solutions to<a href=\"https://customers.twilio.com/\">Â hundreds of thousands of businessesÂ </a>and empower millions of developers worldwide to craft personalized customer experiences.</p> <p>Our dedication to <a href=\"https://www.twilio.com/en-us/blog/open-work\">remote-first work</a>, and strong culture of connection and global inclusion means that no matter your location, youâre part of a vibrant team with diverse experiences making a global impact each day. As we continue to revolutionize how the world interacts, weâre acquiring ",
+      "id": "3be3aa050e7d127d",
+      "location": "US Only",
+      "posted_at": "2026-12-14T01:40:09+00:00",
+      "raw_source_id": "1138915",
+      "source": "Remote OK",
+      "tags": [
+        "programming"
+      ],
+      "title": "Senior/Staff Engineer - Agent Shield",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-staff-engineer-agent-shield-twilio-1138915"
+    },
+    {
+      "company": "databricks",
+      "description": "<p data-pm-slice=\"1 1 []\">FEQ128R304</p> <p>Databricks is entering the Customer Data Platform (CDP) market with <strong>CustomerLake</strong>, an agentic CDP built into the Databricks Data Intelligence Platform. CustomerLake helps organizations unify first- and third-party customer data into governed Customer 360 profiles. They can then use identity resolution, AI agents, audience development, next-best-action recommendations and campaign activation across every marketing channel, all on the lakehouse and with no copying of data:</p> <ul> <li><strong>Profile Agents</strong> turn raw customer data into unified \"golden\" customer profiles (Customer 360, identity resolution, MDM).</li> <li><stro",
+      "id": "a9676329dc38c73c",
+      "location": "United States",
+      "posted_at": "2026-12-14T01:39:54+00:00",
+      "raw_source_id": "8980004002",
+      "source": "Greenhouse",
+      "tags": [
+        "Field Engineering - Unassigned and Exec"
+      ],
+      "title": "Director, Field Engineering – CustomerLake (AMER)",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8980004002"
+    },
+    {
+      "company": "SwissPeak Partners GmbH",
+      "description": "<p style=\"text-align:start;\">Wir rekrutieren einen Software Test Engineer (m/w/d) für ein neu formiertes Team rund um ein Dynamics 365 Projekt. Das Testing wird von Grund auf neu aufgebaut, du bist also massgeblich an der Definition des Vorgehens beteiligt.</p><p style=\"text-align:start;\">Du testest im Sprint mit und verantwortest gleichzeitig die Teststrategie, das Testkonzept und die Testplanung. Du koordinierst die UAT mit dem Fachbereich und bringst Qualitätsstandards in ein Team, das seine Testing-Reife gerade aufbaut. Der Fokus liegt überwiegend auf manuellem Testing, mit der Möglichkeit, später in die Automatisierung hineinzuwachsen.</p><p style=\"min-height: 1.7em;\"></p><p style=\"text",
+      "id": "66d63e72b2585352",
+      "location": "Remote job",
+      "posted_at": "2026-12-14T00:31:34+00:00",
+      "raw_source_id": "",
+      "source": "Arbeitnow",
+      "tags": [
+        "Remote",
+        "Software Engineering"
+      ],
+      "title": "Software Test Engineer",
+      "url": "https://www.arbeitnow.ch/jobs/companies/swisspeak-partners-gmbh/remote-software-test-engineer-bern-347797"
+    },
+    {
+      "company": "SwissPeak Partners GmbH",
+      "description": "<p class=\"font-claude-response-body break-words whitespace-normal leading-[1.7]\" style=\"text-align:start;\">We are looking for a senior Java engineer with a strong performance engineering background to join a global financial technology platform team in Zurich.</p><p style=\"min-height: 1.7em;\"></p><p class=\"font-claude-response-body break-words whitespace-normal leading-[1.7]\" style=\"text-align:start;\"><strong>What you will be doing</strong></p><p class=\"font-claude-response-body break-words whitespace-normal leading-[1.7]\" style=\"text-align:start;\">You will work within a cross-functional Scrum team on a high-throughput, enterprise-grade platform serving the global Securities Finance and Coll",
+      "id": "74148188a29bd140",
+      "location": "Zurich, Zürich, Switzerland",
+      "posted_at": "2026-12-14T00:31:34+00:00",
+      "raw_source_id": "",
+      "source": "Arbeitnow",
+      "tags": [
+        "Software Engineering"
+      ],
+      "title": "Senior Java Developer (Performance Focused)",
+      "url": "https://www.arbeitnow.ch/jobs/companies/swisspeak-partners-gmbh/senior-java-developer-performance-focused-zurich-305781"
+    },
+    {
+      "company": "SwissPeak Partners GmbH",
+      "description": "<p style=\"text-align:start;\">Wir suchen einen erfahrenen Senior .NET Developer für ein etabliertes Schweizer IT-Dienstleistungsunternehmen im Raum Bern. Du arbeitest in einem motivierten SCRUM-Team an anspruchsvollen Kundenprojekten und übernimmst Verantwortung für Architektur, Codequalität und technische Entscheidungen.</p><p style=\"text-align:start;min-height: 1.7em;\"></p><p style=\"text-align:start;\"><strong>Aufgaben</strong></p><p style=\"text-align:start;min-height: 1.7em;\"></p><ul><li><p>Entwicklung und Weiterentwicklung von Backend-Services und APIs auf Basis von .NET Core</p></li><li><p>Mitarbeit an Frontend-Komponenten mit Blazor oder Razor</p></li><li><p>Design und Umsetzung von Micr",
+      "id": "b898fda2b3e297fe",
+      "location": "Luzern, Luzern, Switzerland",
+      "posted_at": "2026-12-14T00:31:34+00:00",
+      "raw_source_id": "",
+      "source": "Arbeitnow",
+      "tags": [
+        "Software Engineering"
+      ],
+      "title": "Senior .NET Developer",
+      "url": "https://www.arbeitnow.ch/jobs/companies/swisspeak-partners-gmbh/senior-net-developer-luzern-454220"
+    },
+    {
+      "company": "Channable",
+      "description": "<p><span style=\"color:#000000\">At </span><strong><span style=\"color:#000000\">Channable</span></strong><span style=\"color:#000000\">, we're building the future of eCommerce automation - and at the core of that vision is a world-class engineering organization. We're looking for a </span><strong><span style=\"color:#000000\">Senior</span></strong><span style=\"color:#000000\"> </span><strong><span style=\"color:#000000\">Engineering Manager</span></strong><span style=\"color:#000000\"> to join our </span><strong><span style=\"color:#000000\">Core Group</span></strong><span style=\"color:#000000\">, where you'll play a key role in integrating eCommerce channels.<br></span></p><h4><strong><span style=\"color:#",
+      "id": "997694739fef1fcf",
+      "location": "Utrecht, Utrecht, Netherlands",
+      "posted_at": "2026-12-14T00:31:29+00:00",
+      "raw_source_id": "",
+      "source": "Arbeitnow",
+      "tags": [
+        "Engineering"
+      ],
+      "title": "Senior Engineering Manager - Core",
+      "url": "https://www.arbeitnow.nl/jobs/companies/channable/senior-engineering-manager-core-utrecht-406479"
+    },
+    {
+      "company": "Ensono",
+      "description": "<p><span><span></span></span></p> <p><span>At Ensono, our purpose is to be a relentless ally, disrupting the status quo and unleashing our clients to Do Great Things! We enable our clients to achieve key business outcomes that reshape how our world runs. As an expert technology adviser and managed service provider with cross-platform certifications, Ensono empowers our clients to keep up with continuous change and embrace innovation.</span><span>Â </span></p> <p><span>Developing impactful solutions is something we do together at Ensono because Ideas Start Here. Great things happen when many voices are heard, and people are supported to run with their ideas. On our teams, you will be backed b",
+      "id": "2e9e1c1b0e02362a",
+      "location": "Europe",
+      "posted_at": "2026-12-14T00:20:08+00:00",
+      "raw_source_id": "1138911",
+      "source": "Remote OK",
+      "tags": [
+        "programming"
+      ],
+      "title": "AI Software Engineer",
+      "url": "https://remoteOK.com/remote-jobs/remote-ai-software-engineer-ensono-1138911"
+    },
+    {
+      "company": "GitLab",
+      "description": "<div><p>GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the Fortune 100* trust GitLab to ship better, more secure software faster.</p> <p>The same principles built into our products are reflected in how our team works: we embrace AI as a core productivity multiplier, with all team members expected to incorporate AI into their daily workflows to drive efficiency, innovation, and impact. GitLab is where careers accelerate, innovation flourishes, and ",
+      "id": "375262fd85fb2958",
+      "location": "UK Only",
+      "posted_at": "2026-12-14T00:00:09+00:00",
+      "raw_source_id": "1138909",
+      "source": "Remote OK",
+      "tags": [
+        "programming"
+      ],
+      "title": "Staff Backend Engineer, SF Extensibility and Ecosystem",
+      "url": "https://remoteOK.com/remote-jobs/remote-staff-backend-engineer-sf-extensibility-and-ecosystem-gitlab-1138909"
+    }
+  ],
+  "source_errors": {},
+  "week": "2026-W51",
+  "week_end": "2026-12-20",
+  "week_start": "2026-12-14"
+}

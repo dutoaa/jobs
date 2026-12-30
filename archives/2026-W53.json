@@ -1,7 +1,821 @@
 {
-  "count": 94,
-  "generated_at": "2026-12-29T21:00:13.160100+00:00",
+  "count": 141,
+  "generated_at": "2026-12-30T20:29:56.046615+00:00",
   "jobs": [
+    {
+      "company": "Coreweave",
+      "description": "<div class=\"content-intro\"><div> <div> <div class=\"gmail_quote\"> <div> <div><span id=\"m_1770241969069985273m_-2746164444908759431gmail-docs-internal-guid-131e4fb0-7fff-b4e9-ff50-e8cf32449b1b\">CoreWeave is The Essential Cloud for AI™. Built for pioneers by pioneers, CoreWeave delivers a platform of technology, tools, and teams that enables innovators to build and scale AI with confidence. Trusted by leading AI labs, startups, and global enterprises, CoreWeave combines superior infrastructure performance with deep technical expertise to accelerate breakthroughs and turn compute into capability. Founded in 2017, CoreWeave became a publicly traded company (Nasdaq: CRWV) in March 2025. Learn more",
+      "id": "cc23c2c7135b5179",
+      "location": "London",
+      "posted_at": "2026-12-30T18:55:22+00:00",
+      "raw_source_id": "",
+      "source": "Arbeitnow",
+      "tags": [
+        "Technology"
+      ],
+      "title": "Senior Software Engineer, Inference",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/coreweave/senior-software-engineer-inference-london-225628"
+    },
+    {
+      "company": "Suitsupply",
+      "description": "<h6>We are looking for an experienced Software Engineering Manager to lead our dynamic engineering teams and help drive our agentic transformation as we scale up to become the global style destination. If you’re passionate about technology, agile methodologies, and empowering teams to achieve their best, this is the perfect opportunity for you!</h6> <h5>What you will do</h5> <ul> <li>Lead and Inspire: Coach, develop, and guide multiple IT development teams, fostering a culture of autonomy, collaboration, and continuous improvement.</li> <li>Ensure Quality Delivery: Oversee the delivery of high-quality software products that meet business goals and customer needs.</li> <li>Boost Team Performa",
+      "id": "7a0eb09c88369905",
+      "location": "Amsterdam",
+      "posted_at": "2026-12-30T18:55:20+00:00",
+      "raw_source_id": "",
+      "source": "Arbeitnow",
+      "tags": [
+        "IT Development"
+      ],
+      "title": "Engineering Manager",
+      "url": "https://www.arbeitnow.nl/jobs/companies/suitsupply/engineering-manager-amsterdam-27956"
+    },
+    {
+      "company": "Stream",
+      "description": "<h1>Staff Software Engineer, Infrastructure</h1><p style=\"min-height:1.5em\"></p><h1><strong>The role</strong></h1><p style=\"min-height:1.5em\">We are hiring a Staff Software Engineer to help rebuild the platform underneath Stream. Over the next year the infrastructure team is moving from AWS to GCP, moving onto Kubernetes, and relocating 35 to 40 Postgres shards off managed RDS to self-hosted, while the platform keeps serving billions of API requests a month. You will own parts of that outright.</p><p style=\"min-height:1.5em\">This is a small, senior team without the support structures of a large organisation. You will write code most of the time and make infrastructure calls on your own. Succ",
+      "id": "3377baf99c119fce",
+      "location": "Amsterdam office",
+      "posted_at": "2026-12-30T18:40:16+00:00",
+      "raw_source_id": "",
+      "source": "Arbeitnow",
+      "tags": [
+        "Engineering"
+      ],
+      "title": "Staff Software Engineer, Infrastructure",
+      "url": "https://www.arbeitnow.nl/jobs/companies/stream/staff-software-engineer-infrastructure-amsterdam-172123"
+    },
+    {
+      "company": "Causaly",
+      "description": "<p style=\"min-height:1.5em\"><strong>About us:</strong></p><p style=\"min-height:1.5em\">Causaly is redefining how humans acquire knowledge and develop insights in biomedicine. Our AI-powered platform enables researchers and decision-makers to discover and interpret evidence from millions of scientific publications, clinical trials, regulatory documents, and other complex data sources in minutes.</p><p style=\"min-height:1.5em\">We are building the world’s most advanced biomedical knowledge platform, powered by a high-precision Knowledge Graph and GenAI capabilities. Our technology is already used by leading biopharmaceutical organizations to accelerate drug discovery, improve safety, and drive b",
+      "id": "2aa06890e409bf23",
+      "location": "London",
+      "posted_at": "2026-12-30T18:40:15+00:00",
+      "raw_source_id": "",
+      "source": "Arbeitnow",
+      "tags": [
+        "Strategic Sales"
+      ],
+      "title": "Strategy & Solutions Lead",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/causaly/strategy-solutions-lead-london-222294"
+    },
+    {
+      "company": "Neuralconcept",
+      "description": "<p style=\"min-height:1.5em\"><strong>À propos du poste</strong><br />La mission de l'équipe Forward Deployed Engineering de Neural Concept est d'aider nos clients à résoudre leurs défis d'ingénierie les plus complexes en transformant leur processus de conception de bout en bout, du design des systèmes à la validation, en intégrant dès l'amont l'ensemble des contraintes, de la fabrication à la performance.</p><p style=\"min-height:1.5em\">Nous collaborons étroitement avec les équipes d'ingénierie et de conception des secteurs de l'automobile, de l'aéronautique et de l'énergie : nous comprenons leurs enjeux et co-construisons avec eux des solutions pour accélérer leur développement produit.</p><p",
+      "id": "f36ce5396cf7a658",
+      "location": "Paris",
+      "posted_at": "2026-12-30T18:40:13+00:00",
+      "raw_source_id": "",
+      "source": "Arbeitnow",
+      "tags": [
+        "Forward Deployed Engineering"
+      ],
+      "title": "Forward Deployed AI Engineer - France",
+      "url": "https://www.arbeitnow.fr/jobs/companies/neuralconcept/forward-deployed-ai-engineer-france-paris-459823"
+    },
+    {
+      "company": "Z3 Industries GmbH",
+      "description": "<h2>Data Science and Agentic Workflows</h2><h2>Location</h2><ul><li>Near Stuttgart</li></ul><h2>Work mode</h2><ul><li>Mostly on site</li></ul><h2>Start</h2><ul><li>As soon as possible</li></ul><h2>00 · About Z3</h2><p>Z3 Industries builds an autonomous robotics factory for high-mix, low-volume (HMLV) production. A customer sends us a CAD file, and we deliver the assembled product, even in batches of one.</p><p>Our robots assemble new products without per-product teach-in or training. AI agents plan the assembly from CAD, write the robot program and test it in simulation. The cell then runs the plan.</p><p>Backed by SPRIND and venture capital, we are building our first cell for mating, screwi",
+      "id": "48113ff01559b499",
+      "location": "Stuttgart",
+      "posted_at": "2026-12-30T17:30:51+00:00",
+      "raw_source_id": "",
+      "source": "Arbeitnow",
+      "tags": [
+        "Data Scientist"
+      ],
+      "title": "Founding Software Engineer -Data Science and Agentic Workflows",
+      "url": "https://www.arbeitnow.com/jobs/companies/z3-industries-gmbh/founding-software-engineer-data-science-and-agentic-workflows-stuttgart-400153"
+    },
+    {
+      "company": "Datadog",
+      "description": "<p data-renderer-start-pos=\"33\" data-local-id=\"7bdbad19d29a\"><a class=\"_ymio1r31 _ypr0glyw _zcxs1o36 _mizu194a _1ah3dkaa _ra3xnqa1 _128mdkaa _1cvmnqa1 _4davt94y _4bfu18uv _1hms8stv _ajmmnqa1 _vchhusvi _kqswh2mm _ect4ttxp _syaz13af _1a3b18uv _4fpr8stv _5goinqa1 _f8pj13af _9oik18uv _1bnxglyw _jf4cnqa1 _30l313af _1nrm18uv _c2waglyw _1iohnqa1 _9h8h12zz _10531ra0 _1ien1ra0 _n0fx1ra0 _1vhv17z1\" href=\"https://www.datadoghq.com/blog/engineering/introducing-husky/\" data-renderer-mark=\"true\" data-is-router-link=\"false\" data-testid=\"link-with-safety\"><u data-renderer-mark=\"true\">Husky</u></a> is what we call the distributed, petabyte-scale columnar event store at the heart of our Event Platform, which ",
+      "id": "5ecbb46f705db3a7",
+      "location": "Paris",
+      "posted_at": "2026-12-30T15:55:22+00:00",
+      "raw_source_id": "",
+      "source": "Arbeitnow",
+      "tags": [
+        "Leadership"
+      ],
+      "title": "Manager I, Engineering - Husky",
+      "url": "https://www.arbeitnow.fr/jobs/companies/datadog/manager-i-engineering-husky-paris-455878"
+    },
+    {
+      "company": "Autexis AG",
+      "description": "<p><strong>AUTEXIS automatisiert und digitalisiert Produktionsbetriebe und Dienstleistungsunternehmen. Die Kernkompetenzen liegen in Planung, Hardware-Software-Engineering und Services zur Stärkung der Wettbewerbsfähigkeit. Mit der «Digitale Factory Software Suite» optimieren wir Wertschöpfungsprozesse. Mit Fokus auf die Lebensmittel- und Getränkeindustrie, Energiewirtschaft, Transport- und Anlagenbaubranche ist AUTEXIS ein führender nationaler und internationaler Lösungsanbieter. Zusammen treiben wir die Automatisierung und Digitalisierung von Produktionsfirmen und Dienstleistungsunternehmen voran - deshalb brauchen wir dich!</strong></p><p style=\"min-height: 1.7em;\"></p><p>Als <strong>SPS-",
+      "id": "60e379d1f320e1a0",
+      "location": "Homeoffice",
+      "posted_at": "2026-12-30T15:51:29+00:00",
+      "raw_source_id": "",
+      "source": "Arbeitnow",
+      "tags": [
+        "Process",
+        "Remote"
+      ],
+      "title": "SPS-Software Engineer Industrieautomation 80-100% (m/w/x)",
+      "url": "https://www.arbeitnow.ch/jobs/companies/autexis-ag/remote-sps-software-engineer-industrieautomation-80-100-lenzburg-286179"
+    },
+    {
+      "company": "United Media",
+      "description": "<h1>Growth at United Media</h1> <p>Are you looking master the latest AI tools, build agents, and put them to work on real business problems? Are you the person who gets things done and gets their hands dirty? If so, now is the time to apply for the AI Implementation role at Private Equity Insights.</p> <p>You will join an exceptional entrepreneurial team with ambitious, motivated and extremely driven people working on one mission: build the world's largest network for private equity investors.</p> <p>If you want an ambitious mission, real ownership and the fastest learning curve of your career: apply.</p> <h2><strong>Why United Media</strong></h2> <p>United Media (<a href=\"https://www.united",
+      "id": "dafd484341d14a6a",
+      "location": "London, England, United Kingdom",
+      "posted_at": "2026-12-30T15:45:28+00:00",
+      "raw_source_id": "",
+      "source": "Arbeitnow",
+      "tags": [],
+      "title": "AI Engineering, Growth",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/united-media/ai-engineering-growth-london-7638"
+    },
+    {
+      "company": "United Media",
+      "description": "<h1>Growth at United Media</h1> <p>Are you looking master the latest AI tools, build agents, and put them to work on real business problems? Are you the person who gets things done and gets their hands dirty? If so, now is the time to apply for the AI Implementation role at Private Equity Insights.</p> <p>You will join an exceptional entrepreneurial team with ambitious, motivated and extremely driven people working on one mission: build the world's largest network for private equity investors.</p> <p>If you want an ambitious mission, real ownership and the fastest learning curve of your career: apply.</p> <h2><strong>Why United Media</strong></h2> <p>United Media (<a href=\"https://www.united",
+      "id": "8a5527b449ce668a",
+      "location": "London, England, United Kingdom",
+      "posted_at": "2026-12-30T15:45:28+00:00",
+      "raw_source_id": "",
+      "source": "Arbeitnow",
+      "tags": [],
+      "title": "AI Engineer, Growth",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/united-media/ai-engineer-growth-london-430580"
+    },
+    {
+      "company": "United Media",
+      "description": "<h1>Growth at United Media</h1> <p>Are you looking master the latest AI tools, build agents, and put them to work on real business problems? Are you the person who gets things done and gets their hands dirty? If so, now is the time to apply for the AI Implementation role at Private Equity Insights.</p> <p>You will join an exceptional entrepreneurial team with ambitious, motivated and extremely driven people working on one mission: build the world's largest network for private equity investors.</p> <p>If you want an ambitious mission, real ownership and the fastest learning curve of your career: apply.</p> <h2><strong>Why United Media</strong></h2> <p>United Media (<a href=\"https://www.united",
+      "id": "134a9a592b17962f",
+      "location": "London, England, United Kingdom",
+      "posted_at": "2026-12-30T15:45:28+00:00",
+      "raw_source_id": "",
+      "source": "Arbeitnow",
+      "tags": [],
+      "title": "AI Engineer",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/united-media/ai-engineer-london-263196"
+    },
+    {
+      "company": "Rivianvw.tech",
+      "description": "<h1><u>About Us</u></h1><p style=\"min-height:1.5em\">Rivian and Volkswagen Group Technologies is a joint venture between two industry leaders with a clear vision for automotive’s next chapter. From operating systems to zonal controllers to cloud and connectivity solutions, we’re addressing the challenges of electric vehicles through technology that will set the standards for software-defined vehicles around the world.</p><p style=\"min-height:1.5em\"></p><p style=\"min-height:1.5em\">The road to the future is uncharted. By combining our expertise across connectivity, AI, security and more, we’ll map a new way forward. Working together, we’ll create a future that’s more connected, more intelligent",
+      "id": "bfb51790b1f73a6f",
+      "location": "Berlin",
+      "posted_at": "2026-12-30T15:40:23+00:00",
+      "raw_source_id": "",
+      "source": "Arbeitnow",
+      "tags": [
+        "Technology and Innovation"
+      ],
+      "title": "Software Engineer II, System Integration",
+      "url": "https://www.arbeitnow.com/jobs/companies/rivianvwtech/software-engineer-ii-system-integration-berlin-184143"
+    },
+    {
+      "company": "True Talent Solutions Partners",
+      "description": "<h3>About the Role</h3><p style=\"min-height:1.5em\">Join an engineering team building an AI-powered research platform that helps organizations understand people and make informed decisions. You will contribute across product and platform work, taking on complex problems from initial design through delivery.</p><h3>What You'll Do</h3><ul style=\"min-height:1.5em\"><li><p style=\"min-height:1.5em\">Build analysis and insights capabilities, including chat features within the platform.</p></li><li><p style=\"min-height:1.5em\">Develop incentives, recruitment features, lists, and panels to support self-serve workflows.</p></li><li><p style=\"min-height:1.5em\">Contribute to the platform experience, includ",
+      "id": "9be357e94ecd2016",
+      "location": "London",
+      "posted_at": "2026-12-30T15:40:13+00:00",
+      "raw_source_id": "",
+      "source": "Arbeitnow",
+      "tags": [
+        "Client Roles"
+      ],
+      "title": "Member of Technical Staff, Platform",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/true-talent-solutions-partners/member-of-technical-staff-platform-london-417911"
+    },
+    {
+      "company": "Stratos",
+      "description": "<p style=\"min-height:1.5em\"><strong>About us</strong></p><p style=\"min-height:1.5em\">STRATOS builds the commercial digital twin that large industrial companies run on. We work with global B2B companies to synchronize strategy and execution and ensure commercial success is driven by potential, not gut feel or old data. STRATOS is a category-defining, rapidly growing startup, profitable and majority founder-owned with our Series A still ahead of us, funded by high-profile investors (e.g., Accel) and trusted by 15 global industrial leaders and Fortune 500 customers. Our software integrates complex datasets into a unified solution, combining deep data integration, best-in-class workflows, and cu",
+      "id": "4ab41c3d26f84cd5",
+      "location": "London",
+      "posted_at": "2026-12-30T15:40:13+00:00",
+      "raw_source_id": "",
+      "source": "Arbeitnow",
+      "tags": [
+        "Engineering (Product)"
+      ],
+      "title": "Product Engineer",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/stratos/product-engineer-london-156697"
+    },
+    {
+      "company": "Stratos",
+      "description": "<p style=\"min-height:1.5em\"><strong>About us</strong></p><p style=\"min-height:1.5em\">STRATOS builds the commercial digital twin that large industrial companies run on. We work with global B2B companies to synchronize strategy and execution and ensure commercial success is driven by potential, not gut feel or old data. STRATOS is a category-defining, rapidly growing startup, profitable and majority founder-owned with our Series A still ahead of us, funded by high-profile investors (e.g., Accel) and trusted by 15 global industrial leaders and Fortune 500 customers. Our software integrates complex datasets into a unified solution, combining deep data integration, best-in-class workflows, and cu",
+      "id": "591d29b1b6aa84a4",
+      "location": "London",
+      "posted_at": "2026-12-30T15:40:13+00:00",
+      "raw_source_id": "",
+      "source": "Arbeitnow",
+      "tags": [
+        "Engineering (FDE)"
+      ],
+      "title": "Forward Deployed Engineer",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/stratos/forward-deployed-engineer-london-228830"
+    },
+    {
+      "company": "Faculty",
+      "description": "<h2><strong>Why Faculty? </strong></h2><p style=\"min-height:1.5em\"><br />For the last 12 years, we have deployed AI in mission critical settings where failure is not an option, and helped leading AI labs – including OpenAI, Anthropic and Google Deepmind – to make sure their large language models are safe.</p><p style=\"min-height:1.5em\">In 2026, Faculty became Accenture’s specialist AI business so we can deliver reinvention at scale. What didn’t change is how we work. We have kept our own name, our own team and our own technical standards.</p><p style=\"min-height:1.5em\">Our mission has always remained the same too: to lead the safe widespread use of AI.</p><p style=\"min-height:1.5em\">Join our",
+      "id": "1ec0d185c7b4dd34",
+      "location": "London",
+      "posted_at": "2026-12-30T15:40:13+00:00",
+      "raw_source_id": "",
+      "source": "Arbeitnow",
+      "tags": [
+        "Engineering"
+      ],
+      "title": "Platform Engineer",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/faculty/platform-engineer-london-59809"
+    },
+    {
+      "company": "TWK",
+      "description": "<p>Manche Entscheidungen triffst du einmal – und sie laufen dann 20 Jahre in einer Maschine weiter. Ohne Bildschirm, ohne Debugger, ohne jemanden, der danebensteht. Genau darum geht es hier: Embedded Software, die auch dann noch funktioniert, wenn längst niemand mehr hinschaut. Du bringst Boards zum Laufen, entscheidest mit, wie ein Sensor mit Timing, Speicher und Störsignalen umgeht, und übernimmst Verantwortung, statt auf Freigaben zu warten. Für unser Entwicklungsteam in Wedel bei Hamburg suchen wir gleich zwei neue Senior-Kolleg*innen mit genau diesem Anspruch.</p><p><strong>Wir bei TWK</strong> entwickeln und produzieren seit über 60 Jahren im Wachstumsmarkt der Mess- und Automatisierun",
+      "id": "0877b73bf4f610d9",
+      "location": "Wedel",
+      "posted_at": "2026-12-30T14:47:22+00:00",
+      "raw_source_id": "",
+      "source": "Arbeitnow",
+      "tags": [
+        "Embedded Systems",
+        "Firmware Development"
+      ],
+      "title": "Senior Entwicklungsingenieur*in im Bereich Embedded Software/ Senior Embedded Software Engineer",
+      "url": "https://www.arbeitnow.com/jobs/companies/twk/senior-embedded-software-engineer-wedel-381129"
+    },
+    {
+      "company": "Cfoinsights",
+      "description": "<h1>Growth at CFO Insights</h1> <p>Are you looking master the latest AI tools, build agents, and put them to work on real business problems? Are you the person who gets things done and gets their hands dirty? If so, now is the time to apply for the AI Implementation role at Private Equity Insights.</p> <p>You will join an exceptional entrepreneurial team with ambitious, motivated and extremely driven people working on one mission: build the world's largest network for private equity investors.</p> <p>If you want an ambitious mission, real ownership and the fastest learning curve of your career: apply.</p> <h2><strong>Why CFO Insights</strong></h2> <p>CFO Insights is Northern Europe’s largest",
+      "id": "2b525e23ad8e11d9",
+      "location": "London",
+      "posted_at": "2026-12-30T12:55:16+00:00",
+      "raw_source_id": "",
+      "source": "Arbeitnow",
+      "tags": [
+        "Marketing"
+      ],
+      "title": "AI Engineering, Growth",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/cfoinsights/ai-engineering-growth-london-132848"
+    },
+    {
+      "company": "Cfoinsights",
+      "description": "<h1>Growth at CFO Insights</h1> <p>Are you looking master the latest AI tools, build agents, and put them to work on real business problems? Are you the person who gets things done and gets their hands dirty? If so, now is the time to apply for the AI Implementation role at Private Equity Insights.</p> <p>You will join an exceptional entrepreneurial team with ambitious, motivated and extremely driven people working on one mission: build the world's largest network for private equity investors.</p> <p>If you want an ambitious mission, real ownership and the fastest learning curve of your career: apply.</p> <h2><strong>Why CFO Insights</strong></h2> <p>CFO Insights is Northern Europe’s largest",
+      "id": "ea7be68bb0850062",
+      "location": "London",
+      "posted_at": "2026-12-30T12:55:16+00:00",
+      "raw_source_id": "",
+      "source": "Arbeitnow",
+      "tags": [
+        "Marketing"
+      ],
+      "title": "AI Engineer, Growth",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/cfoinsights/ai-engineer-growth-london-240738"
+    },
+    {
+      "company": "Cfoinsights",
+      "description": "<h1>Growth at CFO Insights</h1> <p>Are you looking master the latest AI tools, build agents, and put them to work on real business problems? Are you the person who gets things done and gets their hands dirty? If so, now is the time to apply for the AI Implementation role at Private Equity Insights.</p> <p>You will join an exceptional entrepreneurial team with ambitious, motivated and extremely driven people working on one mission: build the world's largest network for private equity investors.</p> <p>If you want an ambitious mission, real ownership and the fastest learning curve of your career: apply.</p> <h2><strong>Why CFO Insights</strong></h2> <p>CFO Insights is Northern Europe’s largest",
+      "id": "aa7f8f9daa20bf2f",
+      "location": "London",
+      "posted_at": "2026-12-30T12:55:16+00:00",
+      "raw_source_id": "",
+      "source": "Arbeitnow",
+      "tags": [
+        "Marketing"
+      ],
+      "title": "AI Engineer",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/cfoinsights/ai-engineer-london-455799"
+    },
+    {
+      "company": "Luware",
+      "description": "Founded in 2010, Luware is a leading SaaS provider specializing in innovative contact center and conversation recording solutions. Our Microsoft-certified solutions are designed to streamline customer interactions. We're committed to innovation and growth, fostering a culture that embraces agile methodologies and flexible work arrangements.<br><br><strong>We speak fluent AI - and we’re hiring!</strong><br><br>Our AI services power multi-agent assistants that answer questions, act on customer data with the user's explicit confirmation, and guide users through their tasks. You will work across the whole stack: the Python AI services, the .NET platform services that call them, and the third-par",
+      "id": "7d02d516261794d4",
+      "location": "Zürich",
+      "posted_at": "2026-12-30T12:32:24+00:00",
+      "raw_source_id": "",
+      "source": "Arbeitnow",
+      "tags": [
+        "Software Development"
+      ],
+      "title": "Senior Software Engineer (f/m/d)- AI Services",
+      "url": "https://www.arbeitnow.ch/jobs/companies/luware/senior-software-engineer-ai-services-zurich-428346"
+    },
+    {
+      "company": "IT Nunweiler GmbH",
+      "description": "<figure><img style=\"width:720px\" src=\"https://recruitee-main.s3.eu-central-1.amazonaws.com/uploads/eb1bndk6v3tykmgda6u11hv6mcyn81/Teamfoto_ITN.jpg\"></figure><p><strong>Dein Nebenprojekt hat mehr mit KI zu tun als dein aktueller Job? Dann komm zu uns.</strong></p><p>Du kannst programmieren und willst mit Sprachmodellen arbeiten. Bei uns entwickelst du KI-Agenten und Tools, die wirklich eingesetzt werden, und lernst dabei, was es vom Prototyp bis zum stabilen Betrieb braucht.</p><p>Die IT-Nunweiler GmbH ist ein Systemhaus für Cyber Security & AI in Hannover. Seit 2015 haben wir über 2.600 Unternehmen betreut. Unsere Kunden sind Unternehmen aus allen Branchen mit 10 bis 250 IT-Arbeitsplätzen.</",
+      "id": "de8ad15cdc07f4ea",
+      "location": "Hannover, Niedersachsen, Deutschland",
+      "posted_at": "2026-12-30T12:31:28+00:00",
+      "raw_source_id": "",
+      "source": "Arbeitnow",
+      "tags": [
+        "IT-Systemintegration"
+      ],
+      "title": "Junior AI Engineer (m/w/d) | Vollzeit",
+      "url": "https://www.arbeitnow.com/jobs/companies/it-nunweiler-gmbh/junior-ai-engineer-vollzeit-hannover-27822"
+    },
+    {
+      "company": "ANGEHEUERT GmbH Personalberatung",
+      "description": "<p></p><p>Du möchtest als<strong> Forward Deployed AI Engineer</strong> künstliche Intelligenz nicht nur technisch implementieren, sondern ihren konkreten Mehrwert im Unternehmensalltag sichtbar machen? Du verbindest deine Begeisterung für moderne KI-Technologien mit technischer Expertise und Freude an der Zusammenarbeit mit unterschiedlichen Unternehmen?</p><p>Dann könnte diese Position genau die richtige Herausforderung für dich sein!</p><p>Unser Kunde ist eine <strong>schnell wachsende, börsennotierte Unternehmensgruppe</strong> mit rund 55 Softwareunternehmen im Portfolio. Der Fokus liegt auf hochspezialisierten B2B Softwarelösungen, insbesondere in sicherheitskritischen, öffentlichen un",
+      "id": "95ac17e91c7f48ab",
+      "location": "Berlin",
+      "posted_at": "2026-12-30T10:30:56+00:00",
+      "raw_source_id": "",
+      "source": "Arbeitnow",
+      "tags": [
+        "Remote",
+        "System and Network Administration"
+      ],
+      "title": "Forward Deployed AI Engineer (m/w/d)",
+      "url": "https://www.arbeitnow.com/jobs/companies/angeheuert-gmbh-personalberatung/forward-deployed-ai-engineer-berlin-235448"
+    },
+    {
+      "company": "virtual7 GmbH",
+      "description": "<p>Als IT-Dienstleister treiben wir die Digitalisierung des öffentlichen Sektors voran und schaffen echten Mehrwert für Millionen Menschen in Deutschland. Wir können vieles richtig gut, aber eben noch nicht alles. Darum suchen wir immer wieder neue Kolleg:innen, die mit ihren Ideen, ihrem Können und Engagement etwas bewegen wollen. Fühlst du dich angesprochen? Dann gestalte Deine Welt zum Besseren und werde Teil unseres Customer Clusters Finance.</p><p style=\"min-height: 1.7em;\"></p><h3><span style=\"color:#a9c23f\">DEINE MISSION</span></h3><p>Als <strong>Senior Oracle Data Engineer (m/w/d)</strong> übernimmst du fachliche Verantwortung für anspruchsvolle Datenbanklösungen und gestaltest perfo",
+      "id": "72a88561f9f9bd9c",
+      "location": "Homeoffice",
+      "posted_at": "2026-12-30T09:51:58+00:00",
+      "raw_source_id": "",
+      "source": "Arbeitnow",
+      "tags": [
+        "Customer Cluster Finance",
+        "Remote"
+      ],
+      "title": "Senior Oracle Data Engineer (m/w/d)",
+      "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-senior-oracle-data-engineer-karlsruhe-192686"
+    },
+    {
+      "company": "virtual7 GmbH",
+      "description": "<p>Als IT-Dienstleister treiben wir die Digitalisierung des öffentlichen Sektors voran und schaffen echten Mehrwert für Millionen Menschen in Deutschland. Wir können vieles richtig gut, aber eben noch nicht alles. Darum suchen wir immer wieder neue Kolleg:innen, die mit ihren Ideen, ihrem Können und Engagement etwas bewegen wollen. Fühlst du dich angesprochen? Dann gestalte Deine Welt zum Besseren und werde Teil unseres Customer Cluster Environment, Transportation & Energy.</p><p style=\"min-height: 1.7em;\"></p><h3><span style=\"color:#a9c23f\">DEINE MISSION</span></h3><p>Als AI Solution Architect (m/w/d) gestaltest Du die KI-/ML-Gesamtarchitektur für komplexe Enterprise-Umgebungen in der Cloud",
+      "id": "61664ec1cc69867f",
+      "location": "Homeoffice",
+      "posted_at": "2026-12-30T09:51:58+00:00",
+      "raw_source_id": "",
+      "source": "Arbeitnow",
+      "tags": [
+        "Customer Cluster Environment",
+        "Remote",
+        "Transportation & Energy"
+      ],
+      "title": "AI Solution Architect (m/w/d)",
+      "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-ai-solution-architect-nurnberg-mittelfranken-283613"
+    },
+    {
+      "company": "CCS Connects",
+      "description": "<p class=\"MsoNormal\"><strong>Your Mission</strong></p><p class=\"MsoNormal\"><br>As a Software Engineer at CCS, you'll play a key role in our modernization journey—bridging legacy systems with future-ready solutions. You’ll help deliver innovative, high-quality software that transforms how our clients operate. Modernization is not just about adopting new technologies—it’s about continuously improving how we build, learn, and grow. You love experimenting, learning by doing, and inspiring others to raise the bar.</p><p style=\"min-height: 1.7em;\"></p><p class=\"MsoNormal\"><strong>What You’ll Do</strong></p><p style=\"min-height: 1.7em;\"></p><p class=\"MsoNormal\">You’ll join a team focused on moderni",
+      "id": "9543e20f922bf3ce",
+      "location": "Woerden, Utrecht, Nederland",
+      "posted_at": "2026-12-30T09:51:58+00:00",
+      "raw_source_id": "",
+      "source": "Arbeitnow",
+      "tags": [
+        "Development"
+      ],
+      "title": "Software Engineer (.NET)",
+      "url": "https://www.arbeitnow.nl/jobs/companies/ccs-connects/software-engineer-net-woerden-213896"
+    },
+    {
+      "company": "Vocca",
+      "description": "<h2><strong>Our team shared’s mission is deploy AI agents to transform how patients and doctors connect</strong></h2><p style=\"min-height:1.5em\">We believe healthcare shouldn’t be defined by missed calls, endless waiting lines, and overwhelmed staff. Patients and professionals deserve better.</p><p style=\"min-height:1.5em\">Vocca builds AI voice agents that answer every call instantly, schedule and reschedule appointments, and free up staff to focus on what matters most: care.</p><p style=\"min-height:1.5em\">Already trusted by 15 000+ providers, we’re transforming the patient–provider relationship, one call at a time.</p><p style=\"min-height:1.5em\">Want to shape the future of healthcare?</p><p",
+      "id": "66ce1baf44f9c16e",
+      "location": "Paris",
+      "posted_at": "2026-12-30T06:40:16+00:00",
+      "raw_source_id": "",
+      "source": "Arbeitnow",
+      "tags": [
+        "Product & Engineering"
+      ],
+      "title": "Lead Software Engineer, Integrations (TypeScript) - €70-90K package + BSPCE",
+      "url": "https://www.arbeitnow.fr/jobs/companies/vocca/lead-software-engineer-integrations-typescript-eur70-90k-package-bspce-paris-387083"
+    },
+    {
+      "company": "Radiant",
+      "description": "<h2>About Us</h2><p style=\"min-height:1.5em\">We’re a fast-growing GPU-as-a-Service provider, delivering scalable, high-performance compute infrastructure purpose-built for AI and HPC workloads. Operating across global data centres, we run mission-critical environments where uptime, throughput, and ultra-low latency are non-negotiable.</p><p style=\"min-height:1.5em\"></p><h2>Role Overview</h2><p style=\"min-height:1.5em\">We are seeking an Infrastructure Tooling & Observability Engineer to act as a key engineering force within our global Infrastructure Operations organisation. Working closely with our SRE teams, you will translate high-level reliability objectives into scalable, production-ready",
+      "id": "ecbe282f1285341d",
+      "location": "Gloucester",
+      "posted_at": "2026-12-30T06:40:14+00:00",
+      "raw_source_id": "",
+      "source": "Arbeitnow",
+      "tags": [
+        "Infrastructure Operations"
+      ],
+      "title": "Infrastructure Tooling & Observability Engineer (UK)",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/radiant/infrastructure-tooling-observability-engineer-uk-gloucester-344023"
+    },
+    {
+      "company": "Proxima Fusion GmbH",
+      "description": "<p style=\"min-height:1.5em\"><strong>WHO WE ARE</strong> </p><p style=\"min-height:1.5em\">Proxima Fusion is Europe’s fastest-growing fusion company and the continent’s best-funded fusion player, as well as the first spin-out from the Max Planck Institute for Plasma Physics (IPP). Backed by over €650M and powered by a growing team across Munich, Zurich, and Oxford, we are developing the hardware and infrastructure needed to deliver the world’s first commercial stellarator fusion power plant.</p><p style=\"min-height:1.5em\">Our concept advances the most mature fusion technology out there, the Wendelstein 7-X stellarator, through two next-generation machines: Alpha and Stellaris. Our work combines",
+      "id": "150febdeaad1903d",
+      "location": "Munich",
+      "posted_at": "2026-12-30T06:40:13+00:00",
+      "raw_source_id": "",
+      "source": "Arbeitnow",
+      "tags": [
+        "Numerical Optimization",
+        "Plasma Modelling & Research",
+        "Stellarator Architecture"
+      ],
+      "title": "Software Engineer - Simulation Platform",
+      "url": "https://www.arbeitnow.com/jobs/companies/proxima-fusion-gmbh/software-engineer-simulation-platform-munich-53324"
+    },
+    {
+      "company": "Bjak",
+      "description": "<h2><strong>About BJAK</strong></h2><p style=\"min-height:1.5em\">The original mission of BJAK is we believe people deserve smarter ways to plan, save and grow their money. This is the origin of our name.<br /><br />Started in 2019, we built the first mobile-first, insurance platform, enabling insurance to be accessible online by millions in the region. Today, its the leading insurance platform in Southeast Asia.<br /><br />Today, we are expanding ways to help people in the region — this includes spending, saving, investing, exchanging, travelling, and more. Our mission is help people get more from their money every day.<br /><br />We have teams working around the world, with over 20 nationali",
+      "id": "58027d507b524a2c",
+      "location": "Germany",
+      "posted_at": "2026-12-30T06:40:11+00:00",
+      "raw_source_id": "",
+      "source": "Arbeitnow",
+      "tags": [
+        "Engineering"
+      ],
+      "title": "iOS Developer - AI Finance Agent",
+      "url": "https://www.arbeitnow.com/jobs/companies/bjak/ios-developer-ai-finance-agent-germany-19092"
+    },
+    {
+      "company": "Bjak",
+      "description": "<h2><strong>About BJAK</strong></h2><p style=\"min-height:1.5em\">The original mission of BJAK is we believe people deserve smarter ways to plan, save and grow their money. This is the origin of our name.<br /><br />Started in 2019, we built the first mobile-first, insurance platform, enabling insurance to be accessible online by millions in the region. Today, its the leading insurance platform in Southeast Asia.<br /><br />Today, we are expanding ways to help people in the region — this includes spending, saving, investing, exchanging, travelling, and more. Our mission is help people get more from their money every day.<br /><br />We have teams working around the world, with over 20 nationali",
+      "id": "a01e8897742c8ac1",
+      "location": "Germany",
+      "posted_at": "2026-12-30T06:40:11+00:00",
+      "raw_source_id": "",
+      "source": "Arbeitnow",
+      "tags": [
+        "Engineering"
+      ],
+      "title": "iOS Developer",
+      "url": "https://www.arbeitnow.com/jobs/companies/bjak/ios-developer-germany-178398"
+    },
+    {
+      "company": "Bjak",
+      "description": "<p style=\"min-height:1.5em\"><strong>About BJAK</strong></p><p style=\"min-height:1.5em\">The original mission of BJAK is we believe people deserve smarter ways to plan, save and grow their money. This is the origin of our name.<br /><br />Started in 2019, we built the first mobile-first, insurance platform, enabling insurance to be accessible online by millions in the region. Today, its the leading insurance platform in Southeast Asia.<br /><br />Today, we are expanding ways to help people in the region — this includes spending, saving, investing, exchanging, travelling, and more. Our mission is help people get more from their money every day.<br /><br />We have teams working around the world,",
+      "id": "773b549cd183ba7b",
+      "location": "Germany",
+      "posted_at": "2026-12-30T06:40:11+00:00",
+      "raw_source_id": "",
+      "source": "Arbeitnow",
+      "tags": [
+        "Engineering"
+      ],
+      "title": "Full Stack Software Engineer - AI Finance Agent",
+      "url": "https://www.arbeitnow.com/jobs/companies/bjak/full-stack-software-engineer-ai-finance-agent-germany-38935"
+    },
+    {
+      "company": "Bjak",
+      "description": "<h2><strong>About BJAK</strong></h2><p style=\"min-height:1.5em\">The original mission of BJAK is we believe people deserve smarter ways to plan, save and grow their money. This is the origin of our name.<br /><br />Started in 2019, we built the first mobile-first, insurance platform, enabling insurance to be accessible online by millions in the region. Today, its the leading insurance platform in Southeast Asia.<br /><br />Today, we are expanding ways to help people in the region — this includes spending, saving, investing, exchanging, travelling, and more. Our mission is help people get more from their money every day.<br /><br />We have teams working around the world, with over 20 nationali",
+      "id": "29a1ecc38efdd74d",
+      "location": "Germany",
+      "posted_at": "2026-12-30T06:40:11+00:00",
+      "raw_source_id": "",
+      "source": "Arbeitnow",
+      "tags": [
+        "Engineering"
+      ],
+      "title": "Full Stack Engineer",
+      "url": "https://www.arbeitnow.com/jobs/companies/bjak/full-stack-engineer-germany-139064"
+    },
+    {
+      "company": "Bjak",
+      "description": "<h2><strong>About BJAK</strong></h2><p style=\"min-height:1.5em\">The original mission of BJAK is we believe people deserve smarter ways to plan, save and grow their money. This is the origin of our name.<br /><br />Started in 2019, we built the first mobile-first, insurance platform, enabling insurance to be accessible online by millions in the region. Today, its the leading insurance platform in Southeast Asia.<br /><br />Today, we are expanding ways to help people in the region — this includes spending, saving, investing, exchanging, travelling, and more. Our mission is help people get more from their money every day.<br /><br />We have teams working around the world, with over 20 nationali",
+      "id": "c2a5290735735a0e",
+      "location": "Germany",
+      "posted_at": "2026-12-30T06:40:11+00:00",
+      "raw_source_id": "",
+      "source": "Arbeitnow",
+      "tags": [
+        "Engineering"
+      ],
+      "title": "Backend Software Engineer - AI Finance Agent",
+      "url": "https://www.arbeitnow.com/jobs/companies/bjak/backend-software-engineer-ai-finance-agent-germany-61475"
+    },
+    {
+      "company": "Bjak",
+      "description": "<h2><strong>About BJAK</strong></h2><p style=\"min-height:1.5em\">The original mission of BJAK is we believe people deserve smarter ways to plan, save and grow their money. This is the origin of our name.<br /><br />Started in 2019, we built the first mobile-first, insurance platform, enabling insurance to be accessible online by millions in the region. Today, its the leading insurance platform in Southeast Asia.<br /><br />Today, we are expanding ways to help people in the region — this includes spending, saving, investing, exchanging, travelling, and more. Our mission is help people get more from their money every day.<br /><br />We have teams working around the world, with over 20 nationali",
+      "id": "726659d123883762",
+      "location": "Germany",
+      "posted_at": "2026-12-30T06:40:11+00:00",
+      "raw_source_id": "",
+      "source": "Arbeitnow",
+      "tags": [
+        "Engineering"
+      ],
+      "title": "Applied AI Engineer - AI Finance Agent",
+      "url": "https://www.arbeitnow.com/jobs/companies/bjak/applied-ai-engineer-ai-finance-agent-germany-419228"
+    },
+    {
+      "company": "Bjak",
+      "description": "<h2><strong>About BJAK</strong></h2><p style=\"min-height:1.5em\">The original mission of BJAK is we believe people deserve smarter ways to plan, save and grow their money. This is the origin of our name.<br /><br />Started in 2019, we built the first mobile-first, insurance platform, enabling insurance to be accessible online by millions in the region. Today, its the leading insurance platform in Southeast Asia.<br /><br />Today, we are expanding ways to help people in the region — this includes spending, saving, investing, exchanging, travelling, and more. Our mission is help people get more from their money every day.<br /><br />We have teams working around the world, with over 20 nationali",
+      "id": "9b125e6aeadee098",
+      "location": "Germany",
+      "posted_at": "2026-12-30T06:40:11+00:00",
+      "raw_source_id": "",
+      "source": "Arbeitnow",
+      "tags": [
+        "Engineering"
+      ],
+      "title": "Applied AI Engineer",
+      "url": "https://www.arbeitnow.com/jobs/companies/bjak/applied-ai-engineer-germany-332783"
+    },
+    {
+      "company": "Bjak",
+      "description": "<h2><strong>About BJAK</strong></h2><p style=\"min-height:1.5em\">The original mission of BJAK is we believe people deserve smarter ways to plan, save and grow their money. This is the origin of our name.<br /><br />Started in 2019, we built the first mobile-first, insurance platform, enabling insurance to be accessible online by millions in the region. Today, its the leading insurance platform in Southeast Asia.<br /><br />Today, we are expanding ways to help people in the region — this includes spending, saving, investing, exchanging, travelling, and more. Our mission is help people get more from their money every day.<br /><br />We have teams working around the world, with over 20 nationali",
+      "id": "a6149875072f8e5c",
+      "location": "Germany",
+      "posted_at": "2026-12-30T06:40:11+00:00",
+      "raw_source_id": "",
+      "source": "Arbeitnow",
+      "tags": [
+        "Engineering"
+      ],
+      "title": "Android Software Engineer - AI Finance Agent",
+      "url": "https://www.arbeitnow.com/jobs/companies/bjak/android-software-engineer-ai-finance-agent-germany-158209"
+    },
+    {
+      "company": "Bjak",
+      "description": "<h2><strong>About BJAK</strong></h2><p style=\"min-height:1.5em\">The original mission of BJAK is we believe people deserve smarter ways to plan, save and grow their money. This is the origin of our name.<br /><br />Started in 2019, we built the first mobile-first, insurance platform, enabling insurance to be accessible online by millions in the region. Today, its the leading insurance platform in Southeast Asia.<br /><br />Today, we are expanding ways to help people in the region — this includes spending, saving, investing, exchanging, travelling, and more. Our mission is help people get more from their money every day.<br /><br />We have teams working around the world, with over 20 nationali",
+      "id": "4a25aa4b22aed244",
+      "location": "Germany",
+      "posted_at": "2026-12-30T06:40:11+00:00",
+      "raw_source_id": "",
+      "source": "Arbeitnow",
+      "tags": [
+        "Engineering"
+      ],
+      "title": "Android Software Engineer",
+      "url": "https://www.arbeitnow.com/jobs/companies/bjak/android-software-engineer-germany-43215"
+    },
+    {
+      "company": "Bjak",
+      "description": "<h2><strong>About BJAK</strong></h2><p style=\"min-height:1.5em\">The original mission of BJAK is we believe people deserve smarter ways to plan, save and grow their money. This is the origin of our name.<br /><br />Started in 2019, we built the first mobile-first, insurance platform, enabling insurance to be accessible online by millions in the region. Today, its the leading insurance platform in Southeast Asia.<br /><br />Today, we are expanding ways to help people in the region — this includes spending, saving, investing, exchanging, travelling, and more. Our mission is help people get more from their money every day.<br /><br />We have teams working around the world, with over 20 nationali",
+      "id": "256f7571d48a0b93",
+      "location": "Germany",
+      "posted_at": "2026-12-30T06:40:11+00:00",
+      "raw_source_id": "",
+      "source": "Arbeitnow",
+      "tags": [
+        "Engineering"
+      ],
+      "title": "Android Developer - AI Finance Agent",
+      "url": "https://www.arbeitnow.com/jobs/companies/bjak/android-developer-ai-finance-agent-germany-463109"
+    },
+    {
+      "company": "Bjak",
+      "description": "<h2><strong>About BJAK</strong></h2><p style=\"min-height:1.5em\">The original mission of BJAK is we believe people deserve smarter ways to plan, save and grow their money. This is the origin of our name.<br /><br />Started in 2019, we built the first mobile-first, insurance platform, enabling insurance to be accessible online by millions in the region. Today, its the leading insurance platform in Southeast Asia.<br /><br />Today, we are expanding ways to help people in the region — this includes spending, saving, investing, exchanging, travelling, and more. Our mission is help people get more from their money every day.<br /><br />We have teams working around the world, with over 20 nationali",
+      "id": "271a8a127aa4c5b1",
+      "location": "Germany",
+      "posted_at": "2026-12-30T06:40:11+00:00",
+      "raw_source_id": "",
+      "source": "Arbeitnow",
+      "tags": [
+        "Engineering"
+      ],
+      "title": "Android Developer",
+      "url": "https://www.arbeitnow.com/jobs/companies/bjak/android-developer-germany-149046"
+    },
+    {
+      "company": "databricks",
+      "description": "<p>FEQ425R220</p> <p>As a Solutions Architect part of a conglomerates focused Field Engineering team, you will shape the future of the Data and AI landscape by working with the most sophisticated Data and AI teams in the world, including Fortune 500 enterprises and global AI-forward SaaS customers operating globally. In this role, you will be deeply embedded with our named strategic accounts, serving as a trusted long-term technical advisor while also collaborating with internal sales, product, and engineering teams.</p> <p>You will help our customers achieve tangible data-driven outcomes through the Databricks Data Intelligence Platform, helping data teams complete projects and integrate ou",
+      "id": "431348fc31e5ad34",
+      "location": "Mumbai, India",
+      "posted_at": "2026-12-30T05:02:25+00:00",
+      "raw_source_id": "8637779002",
+      "source": "Greenhouse",
+      "tags": [
+        "Field Engineering - Other"
+      ],
+      "title": "Solutions Architect",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8637779002"
+    },
+    {
+      "company": "Manygroup",
+      "description": "<div class=\"content-intro\"><h2>About us</h2> <p>We love pets - which is why we’re on a mission to make the world a better place for pets and their parents.&nbsp; We offer pet insurance policies with generous pet health benefits that are designed with their needs in mind. We’ve helped half a million pets stay happy and healthy since 2017 - and many more customers throughout the world are joining us every day.&nbsp; Our company is respectful, fun-loving and passionate about pets and their wellbeing.&nbsp; Throughout our business you'll meet people who think differently, aim for impact, and love to try new things.&nbsp; Want to join our pack?&nbsp; Join us. Love every moment. Love ManyPets.</p>",
+      "id": "b17ff53ec49ce496",
+      "location": "London",
+      "posted_at": "2026-12-30T03:55:18+00:00",
+      "raw_source_id": "",
+      "source": "Arbeitnow",
+      "tags": [
+        "Engineering"
+      ],
+      "title": "Data Engineering Lead / Manager",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/manygroup/data-engineering-lead-manager-london-64003"
+    },
+    {
+      "company": "Zilch",
+      "description": "<p style=\"min-height:1.5em\"><strong>Who we are:</strong></p><p style=\"min-height:1.5em\">We're one of Europe's fastest-growing fintech companies – on a mission to create the world's most empowering way to pay.</p><p style=\"min-height:1.5em\">We launched the product in 2020 and achieved double unicorn status, valued at $2 billion, and since then have taken on more than 6 million customers.</p><p style=\"min-height:1.5em\">Our mission is to become the best way to pay for anything, anywhere and say goodbye to credit costs for everyone. This is huge. Want to join us?</p><h2>About the job.</h2><p style=\"min-height:1.5em\">As a Level 2 Security Engineer at Zilch, you’ll help secure the applications, mo",
+      "id": "0b00481ce916f59d",
+      "location": "Zilch UK",
+      "posted_at": "2026-12-30T03:40:15+00:00",
+      "raw_source_id": "",
+      "source": "Arbeitnow",
+      "tags": [
+        "Technology"
+      ],
+      "title": "Security Engineer II",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/zilch/security-engineer-ii-london-322716"
+    },
+    {
+      "company": "freiheit.com technologies",
+      "description": "<p><strong>ÜBER UNSERE COMPANY</strong></p> <p>freiheit.com wurde 1999 in Hamburg gegründet und entwickelt seitdem custom large-scale Softwareprodukte. Unsere Mission ist: “Ship great software”.</p> <p>In mehr als zwei Jahrzehnten haben wir immer das ausgeliefert, was wir versprochen haben – “always on time, on budget, on target and on quality”.</p> <p>85% unserer Members sind Software Engineers mit Abschlüssen in Informatik, Physik oder Mathematik, viele auch mit fundierten Kenntnissen in Maschinellem Lernen und Künstlicher Intelligenz. </p> <p>Seit über einem Vierteljahrhundert arbeiten wir für das „Who’s Who“ der deutschen und europäischen Industrie- und Handelsunternehmen. <br>Retail, Au",
+      "id": "2fae87eb085a5b6b",
+      "location": "Hamburg",
+      "posted_at": "2026-12-30T03:08:04+00:00",
+      "raw_source_id": "",
+      "source": "Arbeitnow",
+      "tags": [
+        "Security"
+      ],
+      "title": "Security Engineer",
+      "url": "https://www.arbeitnow.com/jobs/companies/freiheitcom-technologies/security-engineer-hamburg-419627"
+    },
+    {
+      "company": "CesiumAstro",
+      "description": "<div>At <b>CesiumAstro</b>, we are developers and pioneers of out-of-the-box communication systems for satellites, UAVs, launch vehicles, and other space and airborne platforms. We take pride in our dynamic and cross-functional work environment, which allows us to learn, develop, and engage across our organization. If you are looking for hands-on, interactive, and autonomous work, CesiumAstro is the place for you. We are actively seeking passionate, collaborative, energetic, and forward-thinking individuals to join our team.</div><div><br></div><div><span style=\"font-size: 16px;\">In this position, you will be responsible for low-level and high-level software in CesiumAstro’s products through",
+      "id": "3c0baa9e640ae681",
+      "location": "Milton Keynes, United Kingdom",
+      "posted_at": "2026-12-30T03:08:04+00:00",
+      "raw_source_id": "",
+      "source": "Arbeitnow",
+      "tags": [
+        "Engineering"
+      ],
+      "title": "Senior Embedded Software Engineer",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/cesiumastro/senior-embedded-software-engineer-milton-keynes-united-kingdom-401631"
+    },
+    {
+      "company": "SFEIR",
+      "description": "<p><span style=\"color: #000000;\"><strong>SFEIR</strong> est un cabinet d'expertise technologique spécialisé dans la conception, l'architecture et l'industrialisation de solutions numériques sur-mesure. Nous accompagnons les organisations dans leurs transformations les plus complexes en combinant la rigueur du <strong>Software Craftsmanship</strong> avec la maîtrise des technologies d'avenir. Convaincus que la souveraineté numérique est un enjeu stratégique majeur, nous concevons des architectures sécurisées, performantes et indépendantes, portées par des partenariats solides avec des acteurs clés comme <strong>SENS</strong> et <strong>Scaleway</strong>. Acteur de référence sur l'intelligence",
+      "id": "5db298b896fa5631",
+      "location": "Bordeaux",
+      "posted_at": "2026-12-30T03:08:03+00:00",
+      "raw_source_id": "",
+      "source": "Arbeitnow",
+      "tags": [
+        "Data"
+      ],
+      "title": "Data Engineer (F/H/NB)",
+      "url": "https://www.arbeitnow.fr/jobs/companies/sfeir/data-engineer-b-bordeaux-239157"
+    },
+    {
+      "company": "Tomtom",
+      "description": "<div> <p><span data-contrast=\"auto\">You’ll join the </span><strong><span data-contrast=\"auto\">Traffic Control Features team</span></strong><span data-contrast=\"auto\"> within TomTom’s <strong>Automated Driving organization</strong>. The team builds the technology that turns real-world observations into reliable map information about </span><span data-contrast=\"auto\">traffic signs, traffic lights, stop lines and road markings</span><span data-contrast=\"auto\">.</span><span data-ccp-props=\"{\"134233117\":false,\"134233118\":false,\"335559738\":240,\"335559739\":240}\"> </span></p> </div> <div> <p><span data-contrast=\"auto\">You’ll work with applied scientists and software engineers to develop algorithms a",
+      "id": "e67d4b2b77e880a0",
+      "location": "Amsterdam, The Netherlands",
+      "posted_at": "2026-12-30T03:07:58+00:00",
+      "raw_source_id": "",
+      "source": "Arbeitnow",
+      "tags": [
+        "AD Maps"
+      ],
+      "title": "Senior Applied Scientist",
+      "url": "https://www.arbeitnow.nl/jobs/companies/tomtom/senior-applied-scientist-amsterdam-the-netherlands-109643"
+    },
+    {
+      "company": "Tomtom",
+      "description": "<div>We’re looking for a Software Engineer to join our team and help us build a production-ready AI/data product for TomTom. The work is covering everything from new feature development to infrastructure, and data Engineering.</div><br><strong>Responsibilities:</strong><br><div> <li> <p>Build AI systems: Design, develop and maintain production AI solutions, including LLM-based applications, retrieval-augmented generation (RAG) pipelines, agentic workflows and ML model services.</p> </li> <li> <p>Productionize models: Take models and prototypes from applied scientists and turn them into robust, low-latency, cost-efficient services that scale to global traffic.</p> </li> <li> <p>Evaluation and",
+      "id": "0f0022dd30eeb566",
+      "location": "Amsterdam, The Netherlands",
+      "posted_at": "2026-12-30T03:07:58+00:00",
+      "raw_source_id": "",
+      "source": "Arbeitnow",
+      "tags": [
+        "Navigation Intelligence"
+      ],
+      "title": "Senior AI Engineer",
+      "url": "https://www.arbeitnow.nl/jobs/companies/tomtom/senior-ai-engineer-amsterdam-the-netherlands-447060"
+    },
+    {
+      "company": "Coeo",
+      "description": "<p>&nbsp;</p> <p>&nbsp;</p> <p><strong>Job Title: Senior Consultant (Data Engineer)</strong></p> <p><strong>Location: Reading, UK (Hybrid)</strong></p> <p><strong>Company:</strong> <strong>Coeo Ltd</strong></p> <p><strong>Please Note</strong>: You must have a UK passport or be able to live and work in the UK without employer sponsorship.</p> <p>At Coeo, we believe data has the power to transform organizations. As one of the UK's leading Microsoft Data &amp; AI consultancies, we help our clients unlock the full value of their data by combining deep technical expertise with business-focused consulting.</p> <p>Our mission is simple: <strong>to help our clients predict their future</strong>.</p>",
+      "id": "6fa296cce6522d0c",
+      "location": "Reading",
+      "posted_at": "2026-12-30T00:55:28+00:00",
+      "raw_source_id": "",
+      "source": "Arbeitnow",
+      "tags": [
+        "Consulting Services"
+      ],
+      "title": "Senior Consultant (Data Engineer)",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/coeo/senior-consultant-data-engineer-reading-195946"
+    },
+    {
+      "company": "openai",
+      "description": "About the Role OpenAI is seeking a senior individual contributor to support revenue growth across the Americas (AMER) by helping sales teams structure and close commercially sound deals. You will balance speed and responsiveness with pricing discipline, consistent processes, and appropriate financial and commercial controls. In this role, you will be the day-to-day Deal Operations partner for AMER account teams, reviewing pricing, discounts, and commercial terms across new business, renewals, and expansions. You will guide sellers through deal requirements, evaluate non-standard requests, and coordinate the approvals needed to move opportunities through contracting and closure. You will also",
+      "id": "3e351143296d7618",
+      "location": "Not specified",
+      "posted_at": "2026-12-29T23:21:03.392000+00:00",
+      "raw_source_id": "f05882b9-9e4c-403a-84ce-3afc0a4c55ca",
+      "source": "Ashby",
+      "tags": [
+        "FullTime"
+      ],
+      "title": "Deal Operations, AMER",
+      "url": "https://jobs.ashbyhq.com/openai/f05882b9-9e4c-403a-84ce-3afc0a4c55ca"
+    },
+    {
+      "company": "databricks",
+      "description": "<p>SLSQ427R771<br><br>Candidates in the listed location(s) are encouraged for this role</p> <ul> <li>Remote - Dallas&nbsp;</li> <li>Remote-Atlanta</li> <li>Remote- New Jersey</li> </ul> <p>As an Enterprise Account Executive at Databricks, you are a sales professional experienced in leading go-to-market campaigns in Fortune 500 accounts, specifically in the TELCO space. You know how to sell innovation and change through customer vision expansion and can guide deals forward to compress decision cycles. You love understanding a product in depth and are passionate about communicating value to Customers and System Integrators.</p> <p>Databricks operates at the leading edge of the Unified Data Ana",
+      "id": "607c51223e7c0e48",
+      "location": "Dallas, Texas; New Jersey; New York",
+      "posted_at": "2026-12-29T23:18:39+00:00",
+      "raw_source_id": "8872880002",
+      "source": "Greenhouse",
+      "tags": [
+        "Enterprise Sales"
+      ],
+      "title": "Sr. Strategic Core Account Executive - Telco",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8872880002"
+    },
+    {
+      "company": "databricks",
+      "description": "<p data-pm-slice=\"1 1 []\">SLSQ328R44</p> <div class=\"p-rich_text_section\">As an Account Executive at Databricks, you have a strong command of the SaaS sales process. You know how to sell innovation and change through customer vision expansion and can guide deals forward to compress decision cycles. You love understanding a product in-depth and are passionate about communicating its value to prospective customers and partners. Always prospecting for new opportunities, you will target net-new accounts. Along with the chance to close exciting deals, we also offer accelerators for exceeding 100% of quota. You will report to a regional sales manager.</div> <div class=\"p-rich_text_section\"><br><st",
+      "id": "d4317e175134f7d8",
+      "location": "United States",
+      "posted_at": "2026-12-29T22:41:00+00:00",
+      "raw_source_id": "8977382002",
+      "source": "Greenhouse",
+      "tags": [
+        "Enterprise Sales"
+      ],
+      "title": "Geo Core Account Executive- Sports Vertical",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8977382002"
+    },
+    {
+      "company": "Lithic",
+      "description": "<div class=\"content-intro\"><p>Lithic is the modern card issuing and processing platform empowering ambitious financial companies to build the future of payments.</p> <p>Our infrastructure powers card programs for 100+ innovative clients, from fintechs reimagining credit and digital banking to platforms transforming disbursements and spend management. Companies like Mercury, Flex, and Novo rely on Lithic's developer-friendly APIs, direct network connections, and flawless reconciliation to launch and scale card programs in weeks, not years.</p> <p>We're building a future where access to better financial products materially improves people's lives, free from the constraints of 30-year-old mainf",
+      "id": "05d18a65ac9d2219",
+      "location": "Remote - USA, Canada (British Columbia or Ontario), or Europe (Czech Republic, or Poland)",
+      "posted_at": "2026-12-29T21:55:35+00:00",
+      "raw_source_id": "",
+      "source": "Arbeitnow",
+      "tags": [
+        "Engineering"
+      ],
+      "title": "Senior Software Engineer, Card Authorization",
+      "url": "https://www.arbeitnow.nl/jobs/companies/lithic/remote-senior-software-engineer-card-authorization-54063"
+    },
+    {
+      "company": "isaraerospace",
+      "description": "<p><strong>Mission Brief</strong></p> <p><span data-contrast=\"auto\">Isar Aerospace builds and launches rockets, owning the full value chain from design and production to testing and launch. We are scaling fast: we expect to more than double our team by the end of 2027, while ramping launch cadence and bringing new product categories online.</span><span data-ccp-props=\"{&quot;335559739&quot;:120}\">&nbsp;</span></p> <p><span data-contrast=\"auto\">The AI &amp; Data Transformation department exists to make Isar an AI- and data-first company. We own the digital backbone that lets engineering, production, test and launch move at the speed the mission demands: enterprise systems, the digital thread,",
+      "id": "f81e50e8d33e38ca",
+      "location": "Parsdorf, Bavaria",
+      "posted_at": "2026-12-29T21:55:30+00:00",
+      "raw_source_id": "",
+      "source": "Arbeitnow",
+      "tags": [
+        "AI & Data Transformation"
+      ],
+      "title": "Data Platform & BI Lead (f/m/d)",
+      "url": "https://www.arbeitnow.com/jobs/companies/isaraerospace/data-platform-bi-lead-parsdorf-bavaria-489896"
+    },
+    {
+      "company": "thinkcellsoftware",
+      "description": "<p><strong>What you will do</strong>&nbsp;</p> <p><span data-contrast=\"auto\">thinkcell provides graphics software that performs most of the painstaking work of creating data-driven slides for professional Excel and PowerPoint users. As a Test Automation Engineer, you will continue developing our internal test automation product.</span><span data-ccp-props=\"{&quot;134233117&quot;:false,&quot;134233118&quot;:false,&quot;335551550&quot;:0,&quot;335551620&quot;:0,&quot;335559738&quot;:0,&quot;335559739&quot;:0}\">&nbsp;</span></p> <p><span data-contrast=\"auto\">You are expected to be curious, able to teach yourself subjects in depth through experimentation when documentation is unavailable, and to",
+      "id": "ed792446b0b30652",
+      "location": "Remote",
+      "posted_at": "2026-12-29T21:55:28+00:00",
+      "raw_source_id": "",
+      "source": "Arbeitnow",
+      "tags": [
+        "Product Development"
+      ],
+      "title": "Software Engineer in Test (f/m/d)",
+      "url": "https://www.arbeitnow.com/jobs/companies/thinkcellsoftware/software-engineer-in-test-191783"
+    },
+    {
+      "company": "Akur8",
+      "description": "<div style=\"text-align:left\"><img style=\"max-width:100%\" src=\"https://app.ashbyhq.com/api/images/user-content/fc964a19-e84c-4cf0-aa52-768667eee898/ede5c416-ce7c-4835-a9b5-a4fd2de196d1/1%20-%20About%20Us.png\" /></div><p style=\"min-height:1.5em\"></p><p style=\"min-height:1.5em\">Akur8 is one of the leading providers of insurance pricing and rating technology. Our mission is to modernize how insurers assess, price, and manage risk.</p><p style=\"min-height:1.5em\"></p><p style=\"min-height:1.5em\">Our SaaS platform combines transparent machine learning, predictive analytics, and rating technology to turn complex insurance workflows into scalable, data-driven systems. Insurers use it to model and rate",
+      "id": "94449c65dd7c1126",
+      "location": "Paris",
+      "posted_at": "2026-12-29T21:40:17+00:00",
+      "raw_source_id": "",
+      "source": "Arbeitnow",
+      "tags": [
+        "Engineering"
+      ],
+      "title": "Product Engineer",
+      "url": "https://www.arbeitnow.fr/jobs/companies/akur8/product-engineer-paris-43108"
+    },
+    {
+      "company": "Fastned",
+      "description": "<p><strong><span style=\"color:#121317\">Join a fast-growing, listed company with a purpose! Fastned owns and operates a network of 400+ fast charging stations across 10 European countries, allowing electric vehicle drivers to charge their car with 100% green energy in just 15 minutes. Our goal is a European network of 1000 fast charging stations in prime locations, where all electric vehicles can charge with renewable energy from the sun and wind. We have recently been voted best charging network in the UK, France and the Netherlands. If you want to make a difference and work in an informal, international scale-up environment with future prospects, then read on!</span></strong></p><h3><strong",
+      "id": "7a0e0b759e2fa17e",
+      "location": "Amsterdam, Noord-Holland, Netherlands",
+      "posted_at": "2026-12-29T21:31:48+00:00",
+      "raw_source_id": "",
+      "source": "Arbeitnow",
+      "tags": [
+        "Software Engineering"
+      ],
+      "title": "Backend Engineer - Payments Team",
+      "url": "https://www.arbeitnow.nl/jobs/companies/fastned/backend-engineer-payments-team-amsterdam-26365"
+    },
+    {
+      "company": "Whitevision B.V.",
+      "description": "<p style=\"text-align:center;\"><strong>Weet jij hoe een goed engineeringteam eruitziet, en bouw je er graag aan? Heb je zelf code geschreven, maar krijg je nu meer energie van engineers helpen groeien en resultaat boeken? Dan leren we je graag kennen.</strong></p><p><strong><br>Jouw rol</strong></p><p>Als Software Engineering Manager leid je onze engineers in Nederland: een groep van 10 tot 15 mensen. Je bouwt een sterk team, helpt mensen groeien en zorgt dat het team goede software oplevert.</p><p>Je werkt nauw samen met je collega-manager in Southampton en met engineers op onze andere locaties. Samen delen jullie kennis en bouwen jullie aan één manier van werken. Soms reis je daarvoor naar ",
+      "id": "43f23e771909b73e",
+      "location": "Breda, Noord-Brabant, Nederland",
+      "posted_at": "2026-12-29T21:31:46+00:00",
+      "raw_source_id": "",
+      "source": "Arbeitnow",
+      "tags": [
+        "Development"
+      ],
+      "title": "Software Engineer Manager | Breda of Zoetermeer | € 7.000 - € 8.250,-",
+      "url": "https://www.arbeitnow.nl/jobs/companies/whitevision-bv/software-engineer-manager-breda-of-zoetermeer-eur-7000-eur-8250-200951"
+    },
     {
       "company": "sumup",
       "description": "<p><span style=\"text-decoration: underline;\">Onsite Role - Office First</span></p> <h2><strong>Team description</strong></h2> <p>As part of the Platform tribe, we're building a self-service, AI-ready <strong>Data Platform</strong> that powers SumUp's next big bets: data, AI, and real-time analytics. Our team designs and runs the infrastructure that lets data engineers, analysts, and ML teams across the business ship reliable pipelines and products without reinventing the wheel each time. This role sits at the centre of that work, giving you a genuine chance to shape how thousands of SumUppers build with data every day.</p> <h2><strong>What you'll do</strong></h2> <ul> <li>Build and evolve th",
@@ -127,6 +941,82 @@
       ],
       "title": "Forward Deployed AI Engineer (m/w/d) – Multi-Agent Systems & AI Venture Building",
       "url": "https://www.arbeitnow.com/jobs/companies/advanced-engineering-gmbh/forward-deployed-ai-engineer-multi-agent-systems-ai-venture-building-munich-232597"
+    },
+    {
+      "company": "Neuroscale AI",
+      "description": "<h2>About Neuroscale</h2><p style=\"min-height:1.5em\">Neuroscale is building Arbi, the AI recruiting platform: one system for an entire talent organization, from first touch to hired. Jobs and career pages, applications, sourcing and contact enrichment, sequences, interviews and AI interviews, meetings and a notetaker, all run by AI agents that work across every step. Teams run Arbi as their ATS or CRM, or sync the ATS they already have and use Arbi alongside it.</p><p style=\"min-height:1.5em\">We're backed by top operators and investors, and we're growing fast. Our momentum is helped by blue-chip partners and programs, including our active DoD SBIR Phase II award and contract.</p><p style=\"mi",
+      "id": "3bfeb675716cb3df",
+      "location": "Remote",
+      "posted_at": "2026-12-29T16:01:06+00:00",
+      "raw_source_id": "1139578",
+      "source": "Remote OK",
+      "tags": [
+        "api",
+        "customer support",
+        "design",
+        "dev",
+        "digital nomad",
+        "engineer",
+        "exec",
+        "hr",
+        "infosec",
+        "javascript",
+        "marketing",
+        "react",
+        "recruiter",
+        "redis",
+        "saas",
+        "sys admin",
+        "technical",
+        "typescript",
+        "web dev"
+      ],
+      "title": "Founding Software Engineer",
+      "url": "https://remoteOK.com/remote-jobs/remote-founding-software-engineer-neuroscale-ai-1139578"
+    },
+    {
+      "company": "Ad Hoc",
+      "description": "<p style=\"min-height:1.5em\">Ad Hoc is a technology company that empowers organizations to deliver scalable, impactful digital services. Using modern, agile methods, our team creates products that meet peopleâs needs and transform their experience of government.</p><p style=\"min-height:1.5em\"><strong>Work on things that matter</strong></p><p style=\"min-height:1.5em\">Our collaborations have shaped some of the defining moments in public-sector service delivery. Weâve helped build products that connect Veterans to tailored services, help millions access affordable health care, and support important programs like Head Start. As we work with agencies to deliver critical services, weâre also ",
+      "id": "3419e1840d968da9",
+      "location": "Mc Lean",
+      "posted_at": "2026-12-29T16:00:59+00:00",
+      "raw_source_id": "1139577",
+      "source": "Remote OK",
+      "tags": [
+        "ansible",
+        "cloud",
+        "customer support",
+        "design",
+        "dev",
+        "devops",
+        "digital nomad",
+        "education",
+        "engineer",
+        "exec",
+        "infosec",
+        "medical",
+        "ops",
+        "recruiter",
+        "sys admin",
+        "technical",
+        "travel"
+      ],
+      "title": "Staff DevOps Eng",
+      "url": "https://remoteOK.com/remote-jobs/remote-staff-devops-eng-ad-hoc-1139577"
+    },
+    {
+      "company": "NVIDIA",
+      "description": "<p><span>Sr Software Engineer - Distributed Systems Engineer, EDA Infrastructure</span></p><p><span>NVIDIA is hiring engineers to build and scale the infrastructure that supports our Electronic Design Automation (EDA) workloads. We are looking for engineers with strong programming skills, a deep understanding of distributed systems, experience operating large-scale production infrastructure, and excellent communication and planning abilities. You will help design reliable automation and platform services that manage large fleets of GPU-based and CPU-based compute systems used by engineering teams across NVIDIA.</span></p><p></p><p><span>The ideal candidate is comfortable working across softw",
+      "id": "4f4bb5280148fa05",
+      "location": "US Only",
+      "posted_at": "2026-12-29T16:00:04+00:00",
+      "raw_source_id": "1139576",
+      "source": "Remote OK",
+      "tags": [
+        "devops"
+      ],
+      "title": "Senior Software Engineer - Distributed Systems Engineer, EDA Infrastructure",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-software-engineer-distributed-systems-engineer-eda-infrastructure-nvidia-1139576"
     },
     {
       "company": "Sitsgroup",
@@ -295,6 +1185,20 @@
       ],
       "title": "Program Manager - Field CTOs - EMEA",
       "url": "https://www.arbeitnow.co.uk/jobs/companies/cognition/program-manager-field-ctos-emea-london-125415"
+    },
+    {
+      "company": "NVIDIA",
+      "description": "<p>NVIDIA has been transforming computer graphics, PC gaming, and accelerated computing for more than 25 years. Itâs a unique legacy of innovation thatâs fueled by great technologyâand amazing people. Today, weâre tapping into the unlimited potential of AI to define the next era of computing. An era in which our GPU acts as the brains of computers, robots, and self-driving cars that can understand the world. Doing whatâs never been done before takes vision, innovation, and the worldâs best talent. As an NVIDIAN, youâll be immersed in an inclusive, supportive environment where everyone is inspired to do their best work. Come join the team and see how you can make a lasting impac",
+      "id": "837c19e131bbd897",
+      "location": "US Only",
+      "posted_at": "2026-12-29T15:15:03+00:00",
+      "raw_source_id": "1139573",
+      "source": "Remote OK",
+      "tags": [
+        "programming"
+      ],
+      "title": "System Software Engineer",
+      "url": "https://remoteOK.com/remote-jobs/remote-system-software-engineer-nvidia-1139573"
     },
     {
       "company": "samedi GmbH",
@@ -924,62 +1828,6 @@
       "url": "https://www.arbeitnow.co.uk/jobs/companies/lawadvisor-ventures-ltd/associate-product-manager-london-158741"
     },
     {
-      "company": "Cirrus",
-      "description": "<div><span style=\"font-size: 16px;\">For over four decades, Cirrus Logic has been propelled by the top engineers in mixed-signal processing. Our rockstar team thrives on solving complex challenges with innovative end-user solutions for the world's top consumer brands. Cirrus Logic is also known for its award-winning culture, built on a foundation of inclusion and fairness, meaningful community engagement, and delivering enjoyable employee experiences at every turn. But we couldn’t do it without our extraordinary workforce – and that’s where you come in. Join our team and help us continue to make Cirrus Logic an exceptional place to grow your career! </span></div><div><br></div><div><span styl",
-      "id": "52634c48451cb672",
-      "location": "Newbury, England",
-      "posted_at": "2026-12-28T18:08:59+00:00",
-      "raw_source_id": "",
-      "source": "Arbeitnow",
-      "tags": [
-        "Software"
-      ],
-      "title": "Embedded Software Engineer (NWB)",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/cirrus/embedded-software-engineer-nwb-newbury-england-422053"
-    },
-    {
-      "company": "Cirrus",
-      "description": "<div><span style=\"font-size: 16px;\">For over four decades, Cirrus Logic has been propelled by the top engineers in mixed-signal processing. Our rockstar team thrives on solving complex challenges with innovative end-user solutions for the world's top consumer brands. Cirrus Logic is also known for its award-winning culture, built on a foundation of inclusion and fairness, meaningful community engagement, and delivering enjoyable employee experiences at every turn. But we couldn’t do it without our extraordinary workforce – and that’s where you come in. Join our team and help us continue to make Cirrus Logic an exceptional place to grow your career! </span></div><div><br></div><div><span styl",
-      "id": "0ca4d9d94e66f733",
-      "location": "London",
-      "posted_at": "2026-12-28T18:08:59+00:00",
-      "raw_source_id": "",
-      "source": "Arbeitnow",
-      "tags": [
-        "Software"
-      ],
-      "title": "Embedded Software Engineer (LDN)",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/cirrus/embedded-software-engineer-ldn-london-128809"
-    },
-    {
-      "company": "Octopus Energy Group",
-      "description": "<h3>About Octopus Electroverse</h3> <p>We’re making electric vehicle ownership as smart and as simple as possible, by building the giant, virtual charging platform of the future.</p> <p>In just five years, Octopus Electroverse has grown to become one of the largest eMobility players globally, with over 1,400,000 connected electric vehicle chargers and a customer ecosystem spanning web, iOS, Android, CarPlay, Android Auto & Automotive OS, and more. </p> <p>But it’s just the start: we’re busy expanding internationally, working with more automotive and tech partners, building exciting new features at scale, and creating the integrated charging experiences of the future. We are working to make p",
-      "id": "782a7a2a2fa61a33",
-      "location": "London (GB)",
-      "posted_at": "2026-12-28T18:08:58+00:00",
-      "raw_source_id": "",
-      "source": "Arbeitnow",
-      "tags": [
-        "Software Engineering"
-      ],
-      "title": "Senior Software Engineer (Backend, Python)",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/octopus-energy-group/senior-software-engineer-backend-python-london-gb-261585"
-    },
-    {
-      "company": "Octopus Energy Group",
-      "description": "<div><strong style=\"font-size: 18px;\">What we do. </strong><span style=\"font-size: 18px;\">Electric Car Leasing </span></div> <div> </div> <div><strong style=\"font-size: 18px;\">Why we do it.</strong><span style=\"font-size: 18px;\"> Greener. Fairer. Future.</span></div> <div> </div><div><br></div><div>We’re looking for a Senior Fullstack Software Engineer (Python and React) to join our product and engineering team building the systems that power our ability to revolutionize the electric car leasing industry. </div> <div> </div> <div>Our tech stack is Python with GraphQL, React with <a rel=\"noopener noreferrer\" href=\"http://Next.js\">Next.js</a>, PostgreSQL and noSQL databases, running on AWS.</d",
-      "id": "25c55ed6674b9b0c",
-      "location": "London (GB)",
-      "posted_at": "2026-12-28T18:08:58+00:00",
-      "raw_source_id": "",
-      "source": "Arbeitnow",
-      "tags": [
-        "Product & Technology"
-      ],
-      "title": "Senior Full Stack Software Engineer",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/octopus-energy-group/senior-full-stack-software-engineer-london-gb-7973"
-    },
-    {
       "company": "Malt",
       "description": "<div><strong style=\"font-size: 18px;\">🪐 Discover our galaxy</strong></div> <div> </div> <div><span style=\"font-size: 12pt;\">Join the Future of Work ! Malt is Europe's leading freelance marketplace, connecting over 1,000,000 talented freelancers with 100,000+ companies. Founded in 2013, we're transforming how work gets done through our tech-powered, human-centered platform. What makes us different:</span></div> <div> </div> <div><span style=\"font-size: 12pt;\">- A diverse team of 600 Malters across 6 European countries</span></div> <div><span style=\"font-size: 12pt;\">- A culture that champions equality (50% of our Comex are women) and inclusive growth</span></div> <div><span style=\"font-size: ",
       "id": "5ea24f8714a4e7ee",
@@ -1022,34 +1870,6 @@
       "url": "https://www.arbeitnow.fr/jobs/companies/datadog/software-engineering-intern-paris-483815"
     },
     {
-      "company": "Synthesia",
-      "description": "<p style=\"min-height:1.5em\">Synthesia is the world’s leading AI video platform for business, used by over 90% of the Fortune 100. Founded in 2017, the company is headquartered in London, with offices and teams across Europe and the US. </p><p style=\"min-height:1.5em\">As AI continues to shape the way we live and work, Synthesia develops products to enhance visual communication and enterprise skill development, helping people work better and stay at the center of successful organizations.</p><p style=\"min-height:1.5em\">Following our recent Series E funding round, where we raised $200 million, our valuation stands at $4 billion. Our total funding exceeds $530 million from premier investors incl",
-      "id": "7a31bbdf664369f3",
-      "location": "London",
-      "posted_at": "2026-12-28T15:40:14+00:00",
-      "raw_source_id": "",
-      "source": "Arbeitnow",
-      "tags": [
-        "Marketing"
-      ],
-      "title": "Senior Frontend Engineer, Marketing Website",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/synthesia/senior-frontend-engineer-marketing-website-london-263616"
-    },
-    {
-      "company": "Omnea",
-      "description": "<h2>Our Mission:</h2><p style=\"min-height:1.5em\">Omnea is the agentic operating system for procurement.</p><p style=\"min-height:1.5em\">Procurement touches every pound a business spends, yet requests still stall for weeks and approvals get lost in inboxes. Our AI-first platform changes that: our agents capture requests, route approvals, onboard suppliers, flag risk and track every renewal, while anyone in the business can ask a question and get an answer grounded in their own company’s data. Buying becomes painless for everyone, procurement gets a seat at the table, and our customers have saved more than 100,000 hours of manual work so far.</p><p style=\"min-height:1.5em\">Companies like Spotif",
-      "id": "ef9479c8b366f46e",
-      "location": "London",
-      "posted_at": "2026-12-28T15:40:12+00:00",
-      "raw_source_id": "",
-      "source": "Arbeitnow",
-      "tags": [
-        "Tech"
-      ],
-      "title": "Software Engineer, Engineering Acceleration",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/omnea/software-engineer-engineering-acceleration-london-164756"
-    },
-    {
       "company": "BANSE Objektverwaltung Süd GmbH",
       "description": "<p><strong>Immobilienverwaltung 2.0 – gestalte mit uns die Zukunft der Branche.</strong></p><p>Wir wollen aus einer klassischen Hausverwaltung ein technologiegetriebenes Immobilienunternehmen machen. Und dafür suchen wir dich.</p><p>Bei der BANSE Objektverwaltung entwickeln wir eigene Software, digitalisieren unsere Prozesse und wollen künstliche Intelligenz nicht einfach nur nutzen, sondern fest in unsere tägliche Arbeit integrieren. Unsere Vision ist es, Immobilienmanagement grundlegend neu zu denken.</p><p>Wir suchen jemanden, der für Technologie brennt, eigene Ideen einbringt und Lust hat, gemeinsam mit uns etwas aufzubauen.</p><h2>DEINE AUFGABEN</h2><ul><li><p>Weiterentwicklung unserer ",
       "id": "5d497abcedb43134",
@@ -1074,20 +1894,6 @@
       "tags": [],
       "title": "Senior Software Engineer, Backend Frameworks",
       "url": "https://www.arbeitnow.com/jobs/companies/wolt-english/senior-software-engineer-backend-frameworks-berlin-485125"
-    },
-    {
-      "company": "Fanaticsfbg",
-      "description": "<div class=\"content-intro\"><h2 class=\"job-details__description-header text-color-secondary font-family-secondary\" data-bind=\"i18n: 'job-details.employer-description-title'\">About Us</h2> <div class=\"job-details__description-content basic-formatter\" data-bind=\"html: pageData().job.corporateDescription\"> <p>Fanatics is a leading global sports platform redefining how fans connect with the teams, players and moments they love. Our businesses — Fanatics Commerce, Fanatics Collectibles, Fanatics Betting &amp; Gaming, Fanatics Events, Fanatics Advertising, Fanatics Markets and Fanatics Studios — maximize the presence and reach for hundreds of partners globally and create a one-stop experience that ",
-      "id": "7947b7108a8de164",
-      "location": "London",
-      "posted_at": "2026-12-28T12:55:20+00:00",
-      "raw_source_id": "",
-      "source": "Arbeitnow",
-      "tags": [
-        "Gaming - Core Engineering"
-      ],
-      "title": "Senior Platform Engineer",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/fanaticsfbg/senior-platform-engineer-london-164082"
     },
     {
       "company": "PDI Technologies",
@@ -1175,34 +1981,6 @@
       "url": "https://www.arbeitnow.com/jobs/companies/presales-unleashed-gmbh/ai-engineer-berlin-389152"
     },
     {
-      "company": "Graphcore",
-      "description": "<p><strong><span data-contrast=\"auto\">About us</span></strong><span data-ccp-props=\"{}\">&nbsp;</span></p> <p><span data-contrast=\"auto\">Graphcore is one of the world’s leading innovators in Artificial Intelligence compute. It is developing hardware, software and systems infrastructure that will unlock the next generation of AI breakthroughs and power the widespread adoption of AI solutions across every industry.</span><span data-ccp-props=\"{}\">&nbsp;</span></p> <p><span data-contrast=\"auto\">As part of the SoftBank Group, Graphcore is a member of a family of companies responsible for some of the world’s most transformative technologies. Together, they share a bold vision: to enable Artificial",
-      "id": "75e4638d119beaf8",
-      "location": "Bristol",
-      "posted_at": "2026-12-28T09:55:26+00:00",
-      "raw_source_id": "",
-      "source": "Arbeitnow",
-      "tags": [
-        "Data & Strategic Projects"
-      ],
-      "title": "Staff Data Analyst",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/graphcore/staff-data-analyst-bristol-161225"
-    },
-    {
-      "company": "Coreweaveu",
-      "description": "<div class=\"content-intro\"><div> <div> <div class=\"gmail_quote\"> <div> <div><span id=\"m_-113912706363268805m_-2746164444908759431gmail-docs-internal-guid-131e4fb0-7fff-b4e9-ff50-e8cf32449b1b\">CoreWeave is The Essential Cloud for AI™. Built for pioneers by pioneers, CoreWeave delivers a platform of technology, tools, and teams that enables innovators to build and scale AI with confidence. Trusted by leading AI labs, startups, and global enterprises, CoreWeave combines superior infrastructure performance with deep technical expertise to accelerate breakthroughs and turn compute into capability. Founded in 2017, CoreWeave became a publicly traded company (Nasdaq: CRWV) in March 2025. Learn more",
-      "id": "e82eb622fd7ac25f",
-      "location": "London",
-      "posted_at": "2026-12-28T09:55:25+00:00",
-      "raw_source_id": "",
-      "source": "Arbeitnow",
-      "tags": [
-        "Monolith T&I"
-      ],
-      "title": "Staff Software Engineer, Runtime Systems",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/coreweaveu/staff-software-engineer-runtime-systems-london-475397"
-    },
-    {
       "company": "databricks",
       "description": "<p data-pm-slice=\"1 1 []\">SLSQ128R112</p> <p>As part of our accelerating APJ growth, Databricks is looking for a dynamic Named Hunter Account Executive to join our rapidly growing team. This is an exciting Sales role that will make an important impact on the revenue and expansion of our business in Malaysia. The role is based in Singapore. You will report to the Enterprise Director of Sales.</p> <p>As a Named Hunter Account Executive in Databricks, you are an enterprise sales professional experienced in selling to Enterprise accounts in Malaysia. You know how to sell innovation and change through customer vision expansion and can guide deals forward to compress decision cycles. You love unde",
       "id": "aaafe3e1f5ee56cf",
@@ -1215,80 +1993,6 @@
       ],
       "title": "Enterprise Hunter Account Executive - Malaysia",
       "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8910828002"
-    },
-    {
-      "company": "Samsara",
-      "description": "<div class=\"content-intro\"><p><span style=\"font-family: arial, helvetica, sans-serif;\"><strong>Who we are</strong></span></p> <p><span style=\"font-weight: 300; font-family: arial, helvetica, sans-serif;\">Samsara (NYSE: IOT) is the pioneer of the Connected Operations™ Cloud, which is a platform that enables organizations that depend on physical operations to harness Internet of Things (IoT) data to develop actionable insights and improve their operations. At Samsara, we are helping improve the safety, efficiency and sustainability of the physical operations that power our global economy. Representing more than 40% of global GDP, these industries are the infrastructure of our planet, including",
-      "id": "44d8dc9822f43853",
-      "location": "Bolton, England, United Kingdom",
-      "posted_at": "2026-12-28T08:45:29+00:00",
-      "raw_source_id": "",
-      "source": "Arbeitnow",
-      "tags": [],
-      "title": "Staff Software Engineer, Cloud Platform",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/samsara/staff-software-engineer-cloud-platform-bolton-352683"
-    },
-    {
-      "company": "Samsara",
-      "description": "<div class=\"content-intro\"><p><span style=\"font-family: arial, helvetica, sans-serif;\"><strong>Who we are</strong></span></p> <p><span style=\"font-weight: 300; font-family: arial, helvetica, sans-serif;\">Samsara (NYSE: IOT) is the pioneer of the Connected Operations™ Cloud, which is a platform that enables organizations that depend on physical operations to harness Internet of Things (IoT) data to develop actionable insights and improve their operations. At Samsara, we are helping improve the safety, efficiency and sustainability of the physical operations that power our global economy. Representing more than 40% of global GDP, these industries are the infrastructure of our planet, including",
-      "id": "e43e15ef89a8dca4",
-      "location": "Bradford, England, United Kingdom",
-      "posted_at": "2026-12-28T08:45:29+00:00",
-      "raw_source_id": "",
-      "source": "Arbeitnow",
-      "tags": [],
-      "title": "Staff Software Engineer, Cloud Platform",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/samsara/staff-software-engineer-cloud-platform-bradford-354803"
-    },
-    {
-      "company": "Samsara",
-      "description": "<div class=\"content-intro\"><p><span style=\"font-family: arial, helvetica, sans-serif;\"><strong>Who we are</strong></span></p> <p><span style=\"font-weight: 300; font-family: arial, helvetica, sans-serif;\">Samsara (NYSE: IOT) is the pioneer of the Connected Operations™ Cloud, which is a platform that enables organizations that depend on physical operations to harness Internet of Things (IoT) data to develop actionable insights and improve their operations. At Samsara, we are helping improve the safety, efficiency and sustainability of the physical operations that power our global economy. Representing more than 40% of global GDP, these industries are the infrastructure of our planet, including",
-      "id": "7e9b11fbbf6b6c9b",
-      "location": "Leeds, England, United Kingdom",
-      "posted_at": "2026-12-28T08:45:29+00:00",
-      "raw_source_id": "",
-      "source": "Arbeitnow",
-      "tags": [],
-      "title": "Staff Software Engineer, Cloud Platform",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/samsara/staff-software-engineer-cloud-platform-leeds-175894"
-    },
-    {
-      "company": "Samsara",
-      "description": "<div class=\"content-intro\"><p><span style=\"font-family: arial, helvetica, sans-serif;\"><strong>Who we are</strong></span></p> <p><span style=\"font-weight: 300; font-family: arial, helvetica, sans-serif;\">Samsara (NYSE: IOT) is the pioneer of the Connected Operations™ Cloud, which is a platform that enables organizations that depend on physical operations to harness Internet of Things (IoT) data to develop actionable insights and improve their operations. At Samsara, we are helping improve the safety, efficiency and sustainability of the physical operations that power our global economy. Representing more than 40% of global GDP, these industries are the infrastructure of our planet, including",
-      "id": "0812296b8ffe8a44",
-      "location": "Manchester, England, United Kingdom",
-      "posted_at": "2026-12-28T08:45:29+00:00",
-      "raw_source_id": "",
-      "source": "Arbeitnow",
-      "tags": [],
-      "title": "Staff Software Engineer, Cloud Platform",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/samsara/staff-software-engineer-cloud-platform-manchester-319995"
-    },
-    {
-      "company": "Samsara",
-      "description": "<div class=\"content-intro\"><p><span style=\"font-family: arial, helvetica, sans-serif;\"><strong>Who we are</strong></span></p> <p><span style=\"font-weight: 300; font-family: arial, helvetica, sans-serif;\">Samsara (NYSE: IOT) is the pioneer of the Connected Operations™ Cloud, which is a platform that enables organizations that depend on physical operations to harness Internet of Things (IoT) data to develop actionable insights and improve their operations. At Samsara, we are helping improve the safety, efficiency and sustainability of the physical operations that power our global economy. Representing more than 40% of global GDP, these industries are the infrastructure of our planet, including",
-      "id": "4805b69583f11424",
-      "location": "London, London, United Kingdom",
-      "posted_at": "2026-12-28T08:45:29+00:00",
-      "raw_source_id": "",
-      "source": "Arbeitnow",
-      "tags": [],
-      "title": "Staff Software Engineer, Cloud Platform",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/samsara/staff-software-engineer-cloud-platform-london-311321"
-    },
-    {
-      "company": "Monday.com",
-      "description": "<p style=\"min-height:1.5em\">At <a target=\"_blank\" rel=\"noopener noreferrer nofollow\" href=\"http://monday.com\">monday.com</a>, we help teams get more work done. We are the best AI work platform that empowers teams to automate, build, and scale their impact end-to-end with tools that actually execute the work for you. With over $1B in ARR, 250,000+ customers, and a global team, we’re serious about building a product people love to use and giving our employees the same ownership and flexibility to shape the way the world works.</p><div style=\"min-height:1.2em;margin-top:0px;margin-bottom:0px\"> </div><p style=\"min-height:1.5em\">We care about the impact you make, not the hours you clock, so we en",
-      "id": "b8a1ce53d9dbc9be",
-      "location": "London",
-      "posted_at": "2026-12-28T06:40:11+00:00",
-      "raw_source_id": "",
-      "source": "Arbeitnow",
-      "tags": [
-        "R&D"
-      ],
-      "title": "Software Engineer - Tech Lead - Enterprise",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/mondaycom/software-engineer-tech-lead-enterprise-london-433824"
     },
     {
       "company": "databricks",
